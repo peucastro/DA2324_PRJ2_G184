@@ -46,3 +46,33 @@ Graph<Node> *TSP::getNetworkGraph() const
 {
     return network;
 }
+
+void TSP::tspBacktracking(Graph<Node> network, int currPos, int n, int count, int cost, int& ans) const{
+
+    Node currentNode(to_string(currPos));
+    Vertex<Node> *curNode = network.findVertex(currentNode);
+
+    if (count == n && !curNode->isVisited()) {
+        for (auto edge : curNode->getAdj()){
+            if (edge->getDest()->getInfo().getId() == "0"){
+                ans = min(ans, int(cost + edge->getDistance()));
+                return;
+            }
+        }
+    }
+
+    for (int i = 0; i < n; i++) {
+        if (!curNode->isVisited()) {
+            for (auto edge : curNode->getAdj()) {
+                if (edge->getDest()->getInfo().getId() == "0") {
+                    // Mark as visited
+                    curNode->setVisited(true);
+                    tspBacktracking(network, i, n, count + 1, cost + edge->getDistance(), ans);
+
+                    // Mark ith node as unvisited
+                    curNode->setVisited(false);
+                }
+            }
+        }
+    }
+}

@@ -69,5 +69,24 @@ void Menu::mainMenu()
 }
 
 void Menu::callBacktracking(){
-    cout << "To be implemented" << endl;
+    Graph<Node> *smallGraph = tspNetwork.getNetworkGraph();
+    Vertex<Node> *current_node = smallGraph->findVertex(to_string(0));
+
+    int n = smallGraph->getNumVertex();
+
+    vector<bool> v(n);
+    for (int i = 0; i < n; i++)
+        v[i] = false;
+
+    for(auto element : smallGraph->getVertexSet()){
+        element->setVisited(false);
+    }
+
+    // Mark 0th node as visited
+    current_node->setVisited(true);
+    int ans = INT_MAX;
+
+    tspNetwork.tspBacktracking(*smallGraph, 0, n, 1, 0, ans);
+
+    cout << ans << endl;
 }

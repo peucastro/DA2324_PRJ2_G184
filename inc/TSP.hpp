@@ -41,6 +41,11 @@ public:
      */
     Graph<Node> *getNetworkGraph() const;
 
+    /**
+     * @brief Implementation of the TSP backtracking approach
+     */
+    void tspBacktracking(Graph<Node> network, int currPos, int n, int count, int cost, int& ans) const;
+
 private:
     Graph<Node> *network;
 
