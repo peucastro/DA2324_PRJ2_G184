@@ -10,9 +10,8 @@ void clearScreen()
 #endif
 }
 
-Menu::Menu(TSP &tspNetwork)
+Menu::Menu()
 {
-    this->tspNetwork = tspNetwork;
     clearScreen();
     mainMenu();
 }
@@ -27,8 +26,6 @@ std::string Menu::upperCase(const std::string &str)
     return s;
 }
 
-
-
 void Menu::mainMenu()
 {
     unsigned int option;
@@ -37,7 +34,7 @@ void Menu::mainMenu()
          << "Let's explore the Travel Salesman Problem together" << endl
          << "Please enter your option:" << endl
          << endl
-         << "[1] Check the backtracking algorithmic approach to the TSP." << endl
+         << "[1] Check the backtracking algorithmic approach to the TSP for the small graphs." << endl
          << "[2] Do not click." << endl
          << "[0] Exit" << endl
          << "=================================================================================================" << endl
@@ -47,27 +44,38 @@ void Menu::mainMenu()
 
     switch (option)
     {
-        case 1:
-        {
-            clearScreen();
-            callBacktracking();
-            break;
-        }
-        case 2:
-        {
-            clearScreen();
-            break;
-        }
-        default:
-        {
-            clearScreen();
-            cout << "Invalid option! Please try again:" << endl
-                 << endl;
-            mainMenu();
-        }
+    case 1:
+    {
+        clearScreen();
+        backtrackingToy();
+        break;
+    }
+    case 2:
+    {
+        clearScreen();
+        break;
+    }
+    default:
+    {
+        clearScreen();
+        cout << "Invalid option! Please try again:" << endl
+             << endl;
+        mainMenu();
+    }
     }
 }
 
-void Menu::callBacktracking(){
+void Menu::backtrackingToy()
+{
+    cout << "To be implemented" << endl;
+}
+void Menu::triangularApproximationToy()
+
+{
+    cout << "To be implemented" << endl;
+}
+
+void Menu::triangularApproximationRealWorld()
+{
     cout << "To be implemented" << endl;
 }

@@ -6,13 +6,15 @@
 class Menu
 {
 public:
-    Menu(TSP &tspNetwork);
+    Menu();
     std::string upperCase(const std::string &str);
     void mainMenu();
-    void callBacktracking();
+    void backtrackingToy();
+    void triangularApproximationToy();
+    void triangularApproximationRealWorld();
 
 private:
     TSP tspNetwork;
 };
 
-#endif //PROJ2_MENU_HPP
+#endif // PROJ2_MENU_HPP

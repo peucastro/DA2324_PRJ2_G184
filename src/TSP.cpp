@@ -37,6 +37,32 @@ TSP::TSP(const std::string graph_filename)
     graph_file.close();
 }
 
+TSP::TSP(const std::string nodes_filename, const std::string edges_filename)
+{
+    network = new Graph<Node>();
+    string line;
+
+    ifstream nodes_file(nodes_filename);
+    if (!nodes_file.is_open())
+        throw runtime_error("Nodes file does not exist!");
+    ifstream edges_file(edges_filename);
+    if (!edges_file.is_open())
+        throw runtime_error("Edges file does not exist!");
+    getline(nodes_file, line);
+    getline(edges_file, line);
+
+    while (getline(nodes_file, line))
+    {
+        istringstream iss(line);
+        string id, latitude, longitude;
+        getline(getline(getline(iss, id, ','), latitude, ','), longitude, '\r');
+
+        float lat = stof(latitude);
+        float lon = stof(longitude);
+        // TODO
+    }
+}
+
 TSP::~TSP()
 {
     delete network;

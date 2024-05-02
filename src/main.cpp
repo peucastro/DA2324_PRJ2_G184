@@ -7,8 +7,7 @@ int main()
 {
     try
     {
-        TSP tspNetwork("../data/Toy-Graphs/shipping.csv");
-        Menu menu(tspNetwork);
+        Menu menu();
     }
     catch (const std::exception &e)
     {
