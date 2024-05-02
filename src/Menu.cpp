@@ -1,0 +1,73 @@
+#include "../inc/Menu.hpp"
+using namespace std;
+
+void clearScreen()
+{
+#ifdef _WIN32
+    system("cls");
+#else
+    system("clear");
+#endif
+}
+
+Menu::Menu(TSP &tspNetwork)
+{
+    this->tspNetwork = tspNetwork;
+    clearScreen();
+    mainMenu();
+}
+
+std::string Menu::upperCase(const std::string &str)
+{
+    string s;
+    for (char c : str)
+    {
+        s += toupper(c);
+    }
+    return s;
+}
+
+
+
+void Menu::mainMenu()
+{
+    unsigned int option;
+    cout << "=================================================================================================" << endl
+         << "Welcome dear user, it is nice to have you here!" << endl
+         << "Let's explore the Travel Salesman Problem together" << endl
+         << "Please enter your option:" << endl
+         << endl
+         << "[1] Check the backtracking algorithmic approach to the TSP." << endl
+         << "[2] Do not click." << endl
+         << "[0] Exit" << endl
+         << "=================================================================================================" << endl
+         << "-> ";
+    cin >> option;
+    clearScreen();
+
+    switch (option)
+    {
+        case 1:
+        {
+            clearScreen();
+            callBacktracking();
+            break;
+        }
+        case 2:
+        {
+            clearScreen();
+            break;
+        }
+        default:
+        {
+            clearScreen();
+            cout << "Invalid option! Please try again:" << endl
+                 << endl;
+            mainMenu();
+        }
+    }
+}
+
+void Menu::callBacktracking(){
+    cout << "To be implemented" << endl;
+}
