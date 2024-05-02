@@ -1,18 +1,20 @@
-#ifndef PROJ2_MENU_HPP
-#define PROJ2_MENU_HPP
+#ifndef MENU_HPP
+#define MENU_HPP
 
 #include "TSP.hpp"
 
 class Menu
 {
 public:
-    Menu(TSP &tspNetwork);
+    Menu();
     std::string upperCase(const std::string &str);
     void mainMenu();
-    void callBacktracking();
+    void backtrackingToy();
+    void triangularApproximationToy();
+    void triangularApproximationRealWorld();
 
 private:
     TSP tspNetwork;
 };
 
-#endif //PROJ2_MENU_HPP
+#endif // MENU_HPP

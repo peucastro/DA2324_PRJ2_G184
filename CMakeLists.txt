@@ -1,11 +1,15 @@
-cmake_minimum_required(VERSION 3.26)
-project(proj2)
+cmake_minimum_required(VERSION 3.10)
+project(DA2324_PRJ1_G184)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(proj2 src/Main.cpp
-        inc/Node.hpp
+set(SOURCE_FILES
+        src/Menu.cpp
         src/Node.cpp
         src/TSP.cpp
-        inc/Menu.hpp
-        src/Menu.cpp)
+        src/main.cpp
+)
+
+include_directories(inc)
+
+add_executable(DA2324_PRJ2_G184 ${SOURCE_FILES})

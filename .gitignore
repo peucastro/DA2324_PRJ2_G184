@@ -1,6 +1,8 @@
-build/
-cmake-build-debug/
-out/
-.vscode/
-.idea/
-doxygen/
+build/*
+cmake-build-debug/*
+out/*
+.vscode/*
+.idea/*
+doxygen/*
+test/*
+!test/*.cpp
