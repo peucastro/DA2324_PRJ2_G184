@@ -67,21 +67,19 @@ void Menu::mainMenu()
 
 
 void Menu::backtrackingToy() {
-    Graph<Node> *smallGraph = tspNetwork.getNetworkGraph();
-    Vertex<Node> *current_node = smallGraph->findVertex(to_string(0));
+    TSP shipping_graph("../data/Toy-Graphs/shipping.csv");
+    Graph<Node> *smallGraph = shipping_graph.getNetworkGraph();
 
-    int n = smallGraph->getNumVertex();
-
-    vector<bool> v(n);
-    for (int i = 0; i < n; i++)
-        v[i] = false;
+    int n = shipping_graph.getNetworkGraph()->getNumVertex();
+    cout << "n: " << n << endl;
 
     for (auto element: smallGraph->getVertexSet()) {
-        element->setVisited(false);
+        if(element->getInfo().getId() == "0")
+            element->setVisited(true);
+        else
+            element->setVisited(false);
     }
 
-    // Mark 0th node as visited
-    current_node->setVisited(true);
     int ans = INT_MAX;
 
     tspNetwork.tspBacktracking(*smallGraph, 0, n, 1, 0, ans);

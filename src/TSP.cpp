@@ -30,7 +30,6 @@ TSP::TSP(const std::string graph_filename)
 
         network->addEdge(source_node, target_node, dist);
     }
-
     graph_file.close();
 }
 
@@ -93,7 +92,7 @@ void TSP::tspBacktracking(Graph<Node> network, int currPos, int n, int count, in
     Node currentNode(to_string(currPos));
     Vertex<Node> *curNode = network.findVertex(currentNode);
 
-    if (count == n && !curNode->isVisited()) {
+    if (count == n){
         for (auto edge : curNode->getAdj()){
             if (edge->getDest()->getInfo().getId() == "0"){
                 ans = min(ans, int(cost + edge->getDistance()));
@@ -103,11 +102,14 @@ void TSP::tspBacktracking(Graph<Node> network, int currPos, int n, int count, in
     }
 
     for (int i = 0; i < n; i++) {
-        if (!curNode->isVisited()) {
+        Node iNode(to_string(i));
+        Vertex<Node> *i_Node = network.findVertex(iNode);
+        if (!i_Node->isVisited()) {
             for (auto edge : curNode->getAdj()) {
-                if (edge->getDest()->getInfo().getId() == "0") {
+                if (edge->getDest()->getInfo().getId() == to_string(i)) {
                     // Mark as visited
                     curNode->setVisited(true);
+                    cout << count << endl;
                     tspBacktracking(network, i, n, count + 1, cost + edge->getDistance(), ans);
 
                     // Mark ith node as unvisited
