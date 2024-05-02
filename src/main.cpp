@@ -7,7 +7,7 @@ int main()
 {
     try
     {
-        Menu menu();
+        Menu menu;
     }
     catch (const std::exception &e)
     {

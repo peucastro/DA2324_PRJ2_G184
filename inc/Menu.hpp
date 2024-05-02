@@ -1,5 +1,5 @@
-#ifndef PROJ2_MENU_HPP
-#define PROJ2_MENU_HPP
+#ifndef MENU_HPP
+#define MENU_HPP
 
 #include "TSP.hpp"
 
@@ -17,4 +17,4 @@ private:
     TSP tspNetwork;
 };
 
-#endif // PROJ2_MENU_HPP
+#endif // MENU_HPP

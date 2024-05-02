@@ -12,4 +12,4 @@ set(SOURCE_FILES
 
 include_directories(inc)
 
-add_executable(DA2324_PRJ"_G184 ${SOURCE_FILES})
+add_executable(DA2324_PRJ2_G184 ${SOURCE_FILES})

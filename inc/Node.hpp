@@ -1,5 +1,5 @@
-#ifndef NODE_H
-#define NODE_H
+#ifndef NODE_HPP
+#define NODE_HPP
 
 #include <string>
 
@@ -18,12 +18,20 @@ public:
      * @param id The id of the node.
      * @param latitude The latitude of the node.
      * @param longitude The longitude of the node.
-     * @param label The name of the node.
      */
-    Node(const std::string &id, const std::string &label, const float &latitude, const float &longitude);
+    Node(const std::string &id, const double &latitude, const double &longitude);
 
     /**
-     * @brief Constructor to simple Toy-Graphs files.
+     * @brief
+     * @param id The id of the node.
+     * @param label The name of the node.
+     * @param latitude The latitude of the node.
+     * @param longitude The longitude of the node.
+     */
+    Node(const std::string &id, const std::string &label, const double &latitude, const double &longitude);
+
+    /**
+     * @brief Constructor to find vertices.
      * @param id The id associated with the node.
      */
     Node(const std::string &id);
@@ -45,13 +53,13 @@ public:
      * @brief Get the latitude associated with the node.
      * @return The latitude associated with the node.
      */
-    float getLatitude() const;
+    double getLatitude() const;
 
     /**
      * @brief Get the longitude associated with the node.
      * @return The longitude associated with the node.
      */
-    float getLongitude() const;
+    double getLongitude() const;
 
     // Operators overload
     /**
@@ -62,10 +70,10 @@ public:
     bool operator==(const Node &other);
 
 private:
-    std::string id;   //**< The node id */
-    std::string label;   //**< The node id */
-    float latitude;
-    float longitude;
+    std::string id;    //**< The node id */
+    std::string label; //**< The node label */
+    double latitude;   //**< The node latitude */
+    double longitude;  //**< The node longitude */
 };
 
-#endif //NODE_H
+#endif // NODE_HPP

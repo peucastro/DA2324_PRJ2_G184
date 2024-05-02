@@ -1,24 +1,17 @@
-#ifndef TSP_H
-#define TSP_H
+#ifndef TSP_HPP
+#define TSP_HPP
 
+#include "Graph.hpp"
+#include "Node.hpp"
 #include <fstream>
 #include <sstream>
 #include <filesystem>
 
-#include "Graph.hpp"
-#include "Node.hpp"
-
-/**
- * @brief Class representing a water supply network.
- *
- * This class provides functionality to model and analyze a water supply network, including methods
- * for calculating maximum flow, evaluating network metrics, and managing network components.
- */
 class TSP
 {
 public:
     /**
-     * @brief Default constructor for the WaterNetwork class.
+     * @brief Default constructor for the TSP class.
      */
     TSP();
 
@@ -40,7 +33,7 @@ public:
     TSP(const std::string nodes_filename, const std::string edges_filename);
 
     /**
-     * @brief Destructor for the WaterNetwork class.
+     * @brief Destructor for the TSP class.
      */
     ~TSP();
 
@@ -54,4 +47,4 @@ private:
     Graph<Node> *network;
 };
 
-#endif // TSP_H
+#endif // TSP_HPP
