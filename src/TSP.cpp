@@ -111,7 +111,7 @@ Graph<Node> *TSP::getNetworkGraph() const
 
 double TSP::backtracking(vector<vector<double>> dists, unsigned int n, vector<unsigned int> &path)
 {
-    vector<unsigned int> currPath;
+    vector<unsigned int> currPath(n);
     double minDist = INF;
     currPath[0] = 0;
 
