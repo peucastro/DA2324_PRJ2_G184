@@ -34,7 +34,6 @@ TSP::TSP(const string &graph_filename)
         network->addEdge(Node(origin), Node(dest), dist);
         network->addEdge(Node(dest), Node(origin), dist);
     }
-
     graph_file.close();
 }
 
@@ -99,31 +98,33 @@ Graph<Node> *TSP::getNetworkGraph() const
     return network;
 }
 
-void TSP::tspBacktracking(Graph<Node> network, int currPos, int n, int count, int cost, int& ans) const{
+void TSP::tspBacktracking(unsigned int dist[][14], int n, int curI, int curDist, unsigned int currentPath[], int& ans, unsigned int path[]) const{
 
-    Node currentNode(to_string(currPos));
-    Vertex<Node> *curNode = network.findVertex(currentNode);
-
-    if (count == n && !curNode->isVisited()) {
-        for (auto edge : curNode->getAdj()){
-            if (edge->getDest()->getInfo().getId() == "0"){
-                ans = min(ans, int(cost + edge->getDistance()));
-                return;
+    if (curI == n) {
+        curDist += dist[currentPath[n - 1]][0];
+            if (curDist < ans) {
+                ans = curDist;
+                for(int i = 0; i < n; i++) {
+                    path[i] = currentPath[i];
+                }
             }
-        }
+        return;
     }
 
-    for (int i = 0; i < n; i++) {
-        if (!curNode->isVisited()) {
-            for (auto edge : curNode->getAdj()) {
-                if (edge->getDest()->getInfo().getId() == "0") {
-                    // Mark as visited
-                    curNode->setVisited(true);
-                    tspBacktracking(network, i, n, count + 1, cost + edge->getDistance(), ans);
-
-                    // Mark ith node as unvisited
-                    curNode->setVisited(false);
+    for (unsigned int i = 0; i < n; i++) {
+        if(curDist + dist[currentPath[curI - 1]][i] <= ans){
+            bool isNewNode = true;
+            for(int j = 1; j < curI; j++) {
+                if (currentPath[j] == i) {
+                    isNewNode = false;
+                    break;
                 }
+            }
+
+            if(isNewNode){
+                currentPath[curI] = i;
+                tspBacktracking(dist, n, curI + 1, curDist + dist[currentPath[curI - 1]][currentPath[curI]], currentPath, ans, path);
+
             }
         }
     }

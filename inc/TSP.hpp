@@ -47,7 +47,7 @@ public:
     /**
      * @brief Implementation of the TSP backtracking approach
      */
-    void tspBacktracking(Graph<Node> network, int currPos, int n, int count, int cost, int& ans) const;
+    void tspBacktracking(unsigned int dist[][14], int n, int currI, int curDist, unsigned int currentPath[], int& ans, unsigned int path[]) const;
 
 private:
     Graph<Node> *network;
