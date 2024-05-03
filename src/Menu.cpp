@@ -67,24 +67,36 @@ void Menu::mainMenu()
 
 
 void Menu::backtrackingToy() {
-    TSP shipping_graph("../data/Toy-Graphs/shipping.csv");
-    Graph<Node> *smallGraph = shipping_graph.getNetworkGraph();
+    TSP tsp("../data/Toy-Graphs/shipping.csv");
+    Graph<Node> *smallGraph = tsp.getNetworkGraph();
 
-    int n = shipping_graph.getNetworkGraph()->getNumVertex();
-    cout << "n: " << n << endl;
+    int n = smallGraph->getNumVertex();
 
-    for (auto element: smallGraph->getVertexSet()) {
-        if(element->getInfo().getId() == "0")
-            element->setVisited(true);
-        else
-            element->setVisited(false);
+    unsigned int dists[14][14]{};
+    unsigned int currentPath[n];
+    unsigned int path[n];
+
+    for (int i = 0; i < n; ++i) {
+        for (int j = 0; j < n; ++j) {
+            dists[i][j] = std::numeric_limits<unsigned int>::max();
+        }
     }
 
+    for (auto element : smallGraph->getVertexSet()){
+        for (auto edge : element->getAdj())
+            dists[stoi(element->getInfo().getId())][stoi(edge->getDest()->getInfo().getId())] = edge->getDistance();
+    }
+
+    // Mark 0th node as visited
+    currentPath[0] = 0;
     int ans = INT_MAX;
 
-    tspNetwork.tspBacktracking(*smallGraph, 0, n, 1, 0, ans);
+    tspNetwork.tspBacktracking(dists, n, 1, 0, currentPath, ans, path);
 
     cout << ans << endl;
+    for(int i = 0; i < n - 1; i++){
+        cout << path[i] << " " << path[i + 1] << " : " << dists[path[i]][path[i + 1]] << endl;
+    }
 }
 
 void Menu::triangularApproximationToy()

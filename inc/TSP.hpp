@@ -3,6 +3,7 @@
 
 #include "Graph.hpp"
 #include "Node.hpp"
+#include <unordered_map>
 #include <fstream>
 #include <sstream>
 #include <filesystem>
@@ -21,7 +22,7 @@ public:
      *
      * @param graph_filename The filename of the CSV file containing our graph data.
      */
-    TSP(const std::string graph_filename);
+    TSP(const std::string &graph_filename);
 
     /**
      * @brief Constructor for the TSP class.
@@ -30,7 +31,7 @@ public:
      * @param nodes_filename The filename of the CSV file containing the graph nodes.
      * @param edges_filename The filename of the CSV file containing the graph esges.
      */
-    TSP(const std::string nodes_filename, const std::string edges_filename);
+    TSP(const std::string &nodes_filename, const std::string &edges_filename);
 
     /**
      * @brief Destructor for the TSP class.
@@ -46,7 +47,7 @@ public:
     /**
      * @brief Implementation of the TSP backtracking approach
      */
-    void tspBacktracking(Graph<Node> network, int currPos, int n, int count, int cost, int& ans) const;
+    void tspBacktracking(unsigned int dist[][14], int n, int currI, int curDist, unsigned int currentPath[], int& ans, unsigned int path[]) const;
 
 private:
     Graph<Node> *network;
