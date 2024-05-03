@@ -19,7 +19,7 @@ public:
      * @param latitude The latitude of the node.
      * @param longitude The longitude of the node.
      */
-    Node(const std::string &id, const double &latitude, const double &longitude);
+    Node(const unsigned int &id, const double &latitude, const double &longitude);
 
     /**
      * @brief
@@ -28,20 +28,20 @@ public:
      * @param latitude The latitude of the node.
      * @param longitude The longitude of the node.
      */
-    Node(const std::string &id, const std::string &label, const double &latitude, const double &longitude);
+    Node(const unsigned int &id, const std::string &label, const double &latitude, const double &longitude);
 
     /**
      * @brief Constructor to find vertices.
      * @param id The id associated with the node.
      */
-    Node(const std::string &id);
+    Node(const unsigned int &id);
 
     // Methods for common attributes
     /**
      * @brief Get the id associated with the node.
      * @return The id associated with the node.
      */
-    std::string getId() const;
+    unsigned int getId() const;
 
     /**
      * @brief Get the label associated with the node.
@@ -70,7 +70,7 @@ public:
     bool operator==(const Node &other);
 
 private:
-    std::string id;    //**< The node id */
+    unsigned int id;    //**< The node id */
     std::string label; //**< The node label */
     double latitude;   //**< The node latitude */
     double longitude;  //**< The node longitude */

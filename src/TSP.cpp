@@ -17,16 +17,20 @@ TSP::TSP(const string &graph_filename)
     getline(graph_file, line);
 
     // Temporary storage for node values
-    string origin, dest, dist_str;
+    string origin_str, dest_str, dist_str;
+    unsigned int origin, dest;
     double dist;
 
     // Parse edges line by line
     while (getline(graph_file, line))
     {
         istringstream iss(line);
-        getline(iss, origin, ',');
-        getline(iss, dest, ',');
+        getline(iss, origin_str, ',');
+        getline(iss, dest_str, ',');
         getline(iss, dist_str, '\r');
+
+        origin = stoi(origin_str);
+        dest = stoi(dest_str);
         dist = stod(dist_str);
 
         network->addVertex(Node(origin));
@@ -56,16 +60,19 @@ TSP::TSP(const string &nodes_filename, const string &edges_filename)
     getline(edges_file, line);
 
     // Temporary storage for node and edge values
-    string id, lon_str, lat_str, origin, dest, dist_str;
+    string id_str, lon_str, lat_str, origin_str, dest_str, dist_str;
+    unsigned int id, origin, dest;
     double dist, lon, lat;
 
     // Parse nodes
     while (getline(nodes_file, line))
     {
         istringstream iss(line);
-        getline(iss, id, ',');
+        getline(iss, id_str, ',');
         getline(iss, lon_str, ',');
         getline(iss, lat_str, '\r');
+
+        id = stoi(id_str);
         lon = stod(lon_str);
         lat = stod(lat_str);
 
@@ -76,9 +83,12 @@ TSP::TSP(const string &nodes_filename, const string &edges_filename)
     while (getline(edges_file, line))
     {
         istringstream iss(line);
-        getline(iss, origin, ',');
-        getline(iss, dest, ',');
+        getline(iss, origin_str, ',');
+        getline(iss, dest_str, ',');
         getline(iss, dist_str, '\r');
+
+        origin = stoi(origin_str);
+        dest = stoi(dest_str);
         dist = stod(dist_str);
 
         network->addEdge(Node(origin), Node(dest), dist);
@@ -97,4 +107,15 @@ TSP::~TSP()
 Graph<Node> *TSP::getNetworkGraph() const
 {
     return network;
+}
+
+double TSP::backtracking(vector<vector<double>> dists, unsigned int n, vector<unsigned int> &path)
+{
+    vector<unsigned int> currPath;
+    double minDist = INF;
+    currPath[0] = 0;
+
+    tspRec(dists, n, 1, 0, currPath, minDist, path);
+
+    return minDist;
 }

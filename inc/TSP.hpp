@@ -3,10 +3,11 @@
 
 #include "Graph.hpp"
 #include "Node.hpp"
-#include <unordered_map>
+#include "Utils.hpp"
 #include <fstream>
 #include <sstream>
 #include <filesystem>
+#include <climits>
 
 class TSP
 {
@@ -43,6 +44,11 @@ public:
      * @return A pointer to the network graph.
      */
     Graph<Node> *getNetworkGraph() const;
+
+    /**
+     * @brief TSP backtracking.
+     */
+    double backtracking(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
 private:
     Graph<Node> *network;

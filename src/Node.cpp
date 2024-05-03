@@ -2,13 +2,13 @@
 
 Node::Node() {}
 
-Node::Node(const std::string &id, const double &latitude, const double &longitude) : id(id), latitude(latitude), longitude(longitude) { label = "NO_LABEL"; }
+Node::Node(const unsigned int &id, const double &latitude, const double &longitude) : id(id), latitude(latitude), longitude(longitude) { label = "NO_LABEL"; }
 
-Node::Node(const std::string &id, const std::string &label, const double &latitude, const double &longitude) : id(id), label(label), latitude(latitude), longitude(longitude) {}
+Node::Node(const unsigned int &id, const std::string &label, const double &latitude, const double &longitude) : id(id), label(label), latitude(latitude), longitude(longitude) {}
 
-Node::Node(const std::string &id) : id(id) {}
+Node::Node(const unsigned int &id) : id(id) {}
 
-std::string Node::getId() const
+unsigned int Node::getId() const
 {
     return id;
 }
