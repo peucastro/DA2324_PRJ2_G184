@@ -3,75 +3,86 @@ using namespace std;
 
 TSP::TSP() {}
 
-TSP::TSP(const std::string graph_filename)
+TSP::TSP(const string &graph_filename)
 {
     network = new Graph<Node>();
-    string line;
 
-    // Parse file
     ifstream graph_file(graph_filename);
     if (!graph_file.is_open())
         throw runtime_error("Graph file does not exist!");
 
+    string line;
+
+    // Skip header line
     getline(graph_file, line);
+
+    // Temporary storage for node values
+    string origin, dest, dist_str;
+    double dist;
+
+    // Parse edges line by line
     while (getline(graph_file, line))
     {
         istringstream iss(line);
-        string origin, dest, dist_str;
-        getline(getline(getline(iss, origin, ','), dest, ','), dist_str, '\r');
+        getline(iss, origin, ',');
+        getline(iss, dest, ',');
+        getline(iss, dist_str, '\r');
+        dist = stod(dist_str);
 
-        double dist = stod(dist_str);
-
-        Node source_node(origin);
-        Node target_node(dest);
-
-        network->addVertex(source_node);
-        network->addVertex(target_node);
-
-        network->addEdge(source_node, target_node, dist);
+        network->addVertex(Node(origin));
+        network->addVertex(Node(dest));
+        network->addEdge(Node(origin), Node(dest), dist);
+        network->addEdge(Node(dest), Node(origin), dist);
     }
 
     graph_file.close();
 }
 
-TSP::TSP(const std::string nodes_filename, const std::string edges_filename)
+TSP::TSP(const string &nodes_filename, const string &edges_filename)
 {
     network = new Graph<Node>();
-    string line;
 
     ifstream nodes_file(nodes_filename);
     if (!nodes_file.is_open())
         throw runtime_error("Nodes file does not exist!");
+
     ifstream edges_file(edges_filename);
     if (!edges_file.is_open())
         throw runtime_error("Edges file does not exist!");
+
+    // Skip header lines
+    string line;
     getline(nodes_file, line);
     getline(edges_file, line);
 
+    // Temporary storage for node and edge values
+    string id, lon_str, lat_str, origin, dest, dist_str;
+    double dist, lon, lat;
+
+    // Parse nodes
     while (getline(nodes_file, line))
     {
         istringstream iss(line);
-        string id, latitude, longitude;
-        getline(getline(getline(iss, id, ','), latitude, ','), longitude, '\r');
+        getline(iss, id, ',');
+        getline(iss, lon_str, ',');
+        getline(iss, lat_str, '\r');
+        lon = stod(lon_str);
+        lat = stod(lat_str);
 
-        double lat = stod(latitude);
-        double lon = stod(longitude);
-
-        Node new_node(id, lat, lon);
-        network->addVertex(new_node);
+        network->addVertex(Node(id, lon, lat));
     }
 
+    // Parse edges
     while (getline(edges_file, line))
     {
         istringstream iss(line);
-        string origin, dest, dist_str;
-        getline(getline(getline(iss, origin, ','), dest, ','), dist_str, '\r');
+        getline(iss, origin, ',');
+        getline(iss, dest, ',');
+        getline(iss, dist_str, '\r');
+        dist = stod(dist_str);
 
-        Node origin_node(origin);
-        Node dest_node(dest);
-        double dist = stod(dist_str);
-
-        network->addEdge(origin_node, dest_node, dist);
+        network->addEdge(Node(origin), Node(dest), dist);
+        network->addEdge(Node(dest), Node(origin), dist);
     }
 
     nodes_file.close();

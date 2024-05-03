@@ -3,6 +3,7 @@
 
 #include "Graph.hpp"
 #include "Node.hpp"
+#include <unordered_map>
 #include <fstream>
 #include <sstream>
 #include <filesystem>
@@ -21,7 +22,7 @@ public:
      *
      * @param graph_filename The filename of the CSV file containing our graph data.
      */
-    TSP(const std::string graph_filename);
+    TSP(const std::string &graph_filename);
 
     /**
      * @brief Constructor for the TSP class.
@@ -30,7 +31,7 @@ public:
      * @param nodes_filename The filename of the CSV file containing the graph nodes.
      * @param edges_filename The filename of the CSV file containing the graph esges.
      */
-    TSP(const std::string nodes_filename, const std::string edges_filename);
+    TSP(const std::string &nodes_filename, const std::string &edges_filename);
 
     /**
      * @brief Destructor for the TSP class.
