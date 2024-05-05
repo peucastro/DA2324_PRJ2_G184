@@ -24,6 +24,10 @@ int main()
         cout << "stadiums:\n";
         TSP tspStadiums("../data/Toy-Graphs/stadiums.csv");
         bt(tspStadiums);
+        cout << "tourism:\n";
+        TSP tspTourism("../data/Toy-Graphs/tourism.csv");
+        bt(tspTourism);
+
     }
     catch (const exception &e)
     {
