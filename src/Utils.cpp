@@ -53,3 +53,19 @@ void tspRec(vector<vector<double>> dists, unsigned int n, unsigned int curI, dou
         }
     }
 }
+
+double haversineDistance(double lat1, double lon1, double lat2, double lon2)
+{
+    const double earthRadius = 6371.0;
+
+    double diffLat = (lat2 - lat1) * M_PI / 180.0;
+    double diffLon = (lon2 - lon1) * M_PI / 180.0;
+
+    lat1 = (lat1)*M_PI / 180.0;
+    lat2 = (lat2)*M_PI / 180.0;
+
+    double a = pow(sin(diffLat / 2), 2) + pow(sin(diffLon / 2), 2) * cos(lat1) * cos(lat2);
+    double c = 2 * asin(sqrt(a));
+
+    return earthRadius * c;
+}
