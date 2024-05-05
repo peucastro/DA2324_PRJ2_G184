@@ -119,3 +119,11 @@ double TSP::backtracking(vector<vector<double>> dists, unsigned int n, vector<un
 
     return minDist;
 }
+double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)
+{
+    vector<unsigned int> currPath(n);
+    double minDist = INF;
+    currPath[0] = 0;
+    //fazer MST a partir de 0;
+    return minDist;
+}
