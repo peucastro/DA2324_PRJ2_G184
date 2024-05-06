@@ -9,10 +9,10 @@ void approx(TSP &tsp)
     vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
     double cost = tsp.t_Approximation(dists, tsp.getNetworkGraph()->getNumVertex(), path);
     cout << "COST = " << cost << '\n';
-    for (unsigned int i : path)
-        cout << i << " -> ";
-    cout << '\n';
-}
+    for (int i=0; i< (path.size() - 1); i++)
+        cout << path[i] << " -> ";
+    cout << path[0] << '\n';
+}  
 
 int main()
 {

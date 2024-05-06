@@ -127,10 +127,9 @@ double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int
 
     vector<Vertex<Node> *> mst = prim(network);
 
-    vector<Node> preOrder = network->dfs(0);
 
     // Construir o caminho TSP a partir do pre-order
-    
+    vector<Node> preOrder = network->dfs(0);    
 
     // Redefinir o estado de visitação de todos os vértices
     for (auto v : network->getVertexSet()) {
