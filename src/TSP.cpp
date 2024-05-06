@@ -119,11 +119,37 @@ double TSP::backtracking(vector<vector<double>> dists, unsigned int n, vector<un
 
     return minDist;
 }
-double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)
+double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)
 {
-    vector<unsigned int> currPath(n);
-    double minDist = INF;
-    currPath[0] = 0;
-    //fazer MST a partir de 0;
+    path.clear();
+    double minDist = 0;
+    path[0] = 0;
+
+    vector<Vertex<Node> *> mst = prim(network);
+
+    vector<Node> preOrder = network->dfs(0);
+
+    // Construir o caminho TSP a partir do pre-order
+    
+
+    // Redefinir o estado de visitação de todos os vértices
+    for (auto v : network->getVertexSet()) {
+        v->setVisited(false);
+    }
+
+    // Construir o caminho TSP a partir do pre-order
+    for (const auto& node : preOrder) {
+        auto curV = network->findVertex(node);
+        if (!curV->isVisited()) {
+            path.push_back(curV->getInfo().getId());
+            curV->setVisited(true); // Marcar como visitado
+        }
+    }
+    path.push_back(0);
+
+    for (unsigned int i = 1; i < path.size(); ++i) {
+        minDist += dists[path[i - 1]][path[i]];
+    }
+
     return minDist;
 }
