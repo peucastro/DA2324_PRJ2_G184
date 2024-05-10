@@ -69,9 +69,12 @@ double haversineDistance(double lat1, double lon1, double lat2, double lon2)
 
     return earthRadius * c;
 }
+
 std::vector<Vertex<Node> *> prim(Graph<Node> *g) {
     if (g->getVertexSet().empty())
         return g->getVertexSet();
+
+    std::map<Node, Vertex<Node> *> vertexMap;
 
     for (Vertex<Node> *v: g->getVertexSet()) {
         v->setDist(INF);
@@ -79,7 +82,7 @@ std::vector<Vertex<Node> *> prim(Graph<Node> *g) {
         v->setVisited(false);
     }
 
-    Vertex<Node> *r = g->getVertexSet().front();
+    Vertex<Node> *r = vertexMap.begin()->second;
     r->setDist(0.0);
 
     MutablePriorityQueue<Vertex<Node>> q;
@@ -102,5 +105,10 @@ std::vector<Vertex<Node> *> prim(Graph<Node> *g) {
         }
     }
 
-    return g->getVertexSet();
+    std::vector<Vertex<Node> *> result;
+    for (const auto &pair : vertexMap) {
+        result.push_back(pair.second);
+    }
+
+    return result;
 }

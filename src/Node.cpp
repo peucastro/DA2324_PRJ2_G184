@@ -32,3 +32,8 @@ bool Node::operator==(const Node &other)
 {
     return this->id == other.id;
 }
+
+bool Node::operator<(const Node &other) const
+{
+    return this->id < other.id;
+}

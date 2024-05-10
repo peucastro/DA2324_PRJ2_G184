@@ -69,6 +69,13 @@ public:
      */
     bool operator==(const Node &other);
 
+    /**
+    * @brief Overloaded less than operator.
+    * @param other The other node to compare.
+    * @return True if the node id is less than the other one, false otherwise.
+    */
+    bool operator<(const Node &other) const;
+
 private:
     unsigned int id;    //**< The node id */
     std::string label; //**< The node label */

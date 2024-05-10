@@ -13,7 +13,7 @@ void bt(TSP &tsp)
         cout << i << " -> ";
     cout << path[0] << '\n';
 }
-
+/*
 int main()
 {
     try
@@ -36,4 +36,4 @@ int main()
     }
 
     return 0;
-}
+}*/

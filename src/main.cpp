@@ -3,6 +3,7 @@
 #include "../inc/TSP.hpp"
 #include "../inc/Menu.hpp"
 
+/*
 int main()
 {
     try
@@ -16,4 +17,4 @@ int main()
     }
 
     return 0;
-}
+}*/

@@ -9,6 +9,8 @@
 #include <queue>
 #include <limits>
 #include <algorithm>
+#include <unordered_map>
+#include <map>
 #include "MutablePriority.hpp"
 
 template <class T>
@@ -51,7 +53,7 @@ public:
     friend class MutablePriorityQueue<Vertex>;
 protected:
     T info;                     // info node
-    std::vector<Edge<T> *> adj; // outgoing edges
+    std::unordered_map<Vertex<T>*, Edge<T>*> adj;; // outgoing edges
 
     // auxiliary fields
     bool visited = false;    // used by DFS, BFS, Prim ...
@@ -62,7 +64,7 @@ protected:
     double usedDelivery = 0;
     Edge<T> *path = nullptr;
 
-    std::vector<Edge<T> *> incoming; // incoming edges
+    std::unordered_map<Vertex<T>*, Edge<T>*> incoming; // incoming edges
 
     int queueIndex = 0; 		// required by MutablePriorityQueue and UFDS
 
@@ -144,7 +146,7 @@ public:
     std::vector<T> topsort() const;
 
 protected:
-    std::vector<Vertex<T> *> vertexSet; // vertex set
+    std::map<T, Vertex<T> *> vertexMap; // vertex map
 
     /*
      * Finds the index of the vertex with a given content.
@@ -164,8 +166,12 @@ template <class T>
 Edge<T> *Vertex<T>::addEdge(Vertex<T> *d, double w)
 {
     auto newEdge = new Edge<T>(this, d, w);
-    adj.push_back(newEdge);
-    d->incoming.push_back(newEdge);
+    adj[d] = newEdge;
+
+    if (incoming.find(d) == incoming.end()) {
+        incoming[d] = newEdge;
+    }
+
     return newEdge;
 }
 
@@ -177,24 +183,22 @@ Edge<T> *Vertex<T>::addEdge(Vertex<T> *d, double w)
 template <class T>
 bool Vertex<T>::removeEdge(T in)
 {
-    bool removedEdge = false;
-    auto it = adj.begin();
-    while (it != adj.end())
+    auto it = adj.find(in);
+    if (it != adj.end())
     {
-        Edge<T> *edge = *it;
+        Edge<T> *edge = it->second;
         Vertex<T> *dest = edge->getDest();
-        if (dest->getInfo() == in)
-        {
-            it = adj.erase(it);
-            deleteEdge(edge);
-            removedEdge = true; // allows for multiple edges to connect the same pair of vertices (multigraph)
+        adj.erase(it);
+        deleteEdge(edge);
+
+        auto incoming_it = dest->incoming.find(this);
+        if (incoming_it != dest->incoming.end()) {
+            dest->incoming.erase(incoming_it);
         }
-        else
-        {
-            it++;
-        }
+
+        return true;
     }
-    return removedEdge;
+    return false;
 }
 
 /*
@@ -203,14 +207,15 @@ bool Vertex<T>::removeEdge(T in)
 template <class T>
 void Vertex<T>::removeOutgoingEdges()
 {
-    auto it = adj.begin();
-    while (it != adj.end())
+
+    for (auto it = adj.begin(); it != adj.end(); ++it)
     {
-        Edge<T> *edge = *it;
-        it = adj.erase(it);
+        Edge<T> *edge = it->second;
         deleteEdge(edge);
     }
+    adj.clear();
 }
+
 template <class T>
 bool Vertex<T>::operator<(Vertex<T> & vertex) const {
     return this->dist < vertex.dist;
@@ -244,7 +249,12 @@ void Vertex<T>::setUsedDelivery(const double &used)
 template <class T>
 std::vector<Edge<T> *> Vertex<T>::getAdj() const
 {
-    return this->adj;
+    std::vector<Edge<T> *> adjVector;
+    for (auto it = adj.begin(); it != adj.end(); ++it)
+    {
+        adjVector.push_back(it->second);
+    }
+    return adjVector;
 }
 
 template <class T>
@@ -280,7 +290,12 @@ Edge<T> *Vertex<T>::getPath() const
 template <class T>
 std::vector<Edge<T> *> Vertex<T>::getIncoming() const
 {
-    return this->incoming;
+    std::vector<Edge<T> *> incomingVector;
+    for (auto it = incoming.begin(); it != incoming.end(); ++it)
+    {
+        incomingVector.push_back(it->second);
+    }
+    return incomingVector;
 }
 
 template <class T>
@@ -420,13 +435,17 @@ void Edge<T>::setFlow(double flow)
 template <class T>
 int Graph<T>::getNumVertex() const
 {
-    return vertexSet.size();
+    return vertexMap.size();
 }
 
 template <class T>
 std::vector<Vertex<T> *> Graph<T>::getVertexSet() const
 {
-    return vertexSet;
+    std::vector<Vertex<T> *> vertices;
+    for (const auto &pair : vertexMap) {
+        vertices.push_back(pair.second);
+    }
+    return vertices;
 }
 
 /*
@@ -435,9 +454,10 @@ std::vector<Vertex<T> *> Graph<T>::getVertexSet() const
 template <class T>
 Vertex<T> *Graph<T>::findVertex(const T &in) const
 {
-    for (auto v : vertexSet)
-        if (v->getInfo() == in)
-            return v;
+    auto it = vertexMap.find(in);
+    if (it != vertexMap.end()) {
+        return it->second;
+    }
     return nullptr;
 }
 
@@ -447,9 +467,7 @@ Vertex<T> *Graph<T>::findVertex(const T &in) const
 template <class T>
 int Graph<T>::findVertexIdx(const T &in) const
 {
-    for (unsigned i = 0; i < vertexSet.size(); i++)
-        if (vertexSet[i]->getInfo() == in)
-            return i;
+    // not being used as we work with maps
     return -1;
 }
 /*
@@ -461,7 +479,7 @@ bool Graph<T>::addVertex(const T &in)
 {
     if (findVertex(in) != nullptr)
         return false;
-    vertexSet.push_back(new Vertex<T>(in));
+    vertexMap[in] = new Vertex<T>(in);
     return true;
 }
 
@@ -473,20 +491,18 @@ bool Graph<T>::addVertex(const T &in)
 template <class T>
 bool Graph<T>::removeVertex(const T &in)
 {
-    for (auto it = vertexSet.begin(); it != vertexSet.end(); it++)
+    auto it = vertexMap.find(in);
+    if (it != vertexMap.end())
     {
-        if ((*it)->getInfo() == in)
+        auto v = it->second;
+        v->removeOutgoingEdges();
+        for (auto &pair : vertexMap)
         {
-            auto v = *it;
-            v->removeOutgoingEdges();
-            for (auto u : vertexSet)
-            {
-                u->removeEdge(v->getInfo());
-            }
-            vertexSet.erase(it);
-            delete v;
-            return true;
+            pair.second->removeEdge(in);
         }
+        delete v;
+        vertexMap.erase(it);
+        return true;
     }
     return false;
 }
@@ -547,9 +563,9 @@ template <class T>
 std::vector<T> Graph<T>::dfs() const
 {
     std::vector<T> res;
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
         v->setVisited(false);
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
         if (!v->isVisited())
             dfsVisit(v, res);
     return res;
@@ -563,6 +579,7 @@ template <class T>
 std::vector<T> Graph<T>::dfs(const T &source) const
 {
     std::vector<T> res;
+    /*
     // Get the source vertex
     auto s = findVertex(source);
     if (s == nullptr)
@@ -570,13 +587,13 @@ std::vector<T> Graph<T>::dfs(const T &source) const
         return res;
     }
     // Set that no vertex has been visited yet
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         v->setVisited(false);
     }
     // Perform the actual DFS using recursion
     dfsVisit(s, res);
-
+*/
     return res;
 }
 
@@ -614,7 +631,7 @@ std::vector<T> Graph<T>::bfs(const T &source) const
     }
 
     // Set that no vertex has been visited yet
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         v->setVisited(false);
     }
@@ -653,12 +670,12 @@ std::vector<T> Graph<T>::bfs(const T &source) const
 template <class T>
 bool Graph<T>::isDAG() const
 {
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         v->setVisited(false);
         v->setProcesssing(false);
     }
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         if (!v->isVisited())
         {
@@ -706,11 +723,11 @@ std::vector<T> Graph<T>::topsort() const
 {
     std::vector<T> res;
 
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         v->setIndegree(0);
     }
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         for (auto e : v->getAdj())
         {
@@ -720,7 +737,7 @@ std::vector<T> Graph<T>::topsort() const
     }
 
     std::queue<Vertex<T> *> q;
-    for (auto v : vertexSet)
+    for (auto v : vertexMap)
     {
         if (v->getIndegree() == 0)
         {
@@ -744,7 +761,7 @@ std::vector<T> Graph<T>::topsort() const
         }
     }
 
-    if (res.size() != vertexSet.size())
+    if (res.size() != vertexMap.size())
     {
         // std::cout << "Impossible topological ordering!" << std::endl;
         res.clear();
