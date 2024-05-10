@@ -17,16 +17,20 @@ TSP::TSP(const string &graph_filename)
     getline(graph_file, line);
 
     // Temporary storage for node values
-    string origin, dest, dist_str;
+    string origin_str, dest_str, dist_str;
+    unsigned int origin, dest;
     double dist;
 
     // Parse edges line by line
     while (getline(graph_file, line))
     {
         istringstream iss(line);
-        getline(iss, origin, ',');
-        getline(iss, dest, ',');
+        getline(iss, origin_str, ',');
+        getline(iss, dest_str, ',');
         getline(iss, dist_str, '\r');
+
+        origin = stoi(origin_str);
+        dest = stoi(dest_str);
         dist = stod(dist_str);
 
         network->addVertex(Node(origin));
@@ -55,16 +59,19 @@ TSP::TSP(const string &nodes_filename, const string &edges_filename)
     getline(edges_file, line);
 
     // Temporary storage for node and edge values
-    string id, lon_str, lat_str, origin, dest, dist_str;
+    string id_str, lon_str, lat_str, origin_str, dest_str, dist_str;
+    unsigned int id, origin, dest;
     double dist, lon, lat;
 
     // Parse nodes
     while (getline(nodes_file, line))
     {
         istringstream iss(line);
-        getline(iss, id, ',');
+        getline(iss, id_str, ',');
         getline(iss, lon_str, ',');
         getline(iss, lat_str, '\r');
+
+        id = stoi(id_str);
         lon = stod(lon_str);
         lat = stod(lat_str);
 
@@ -75,9 +82,12 @@ TSP::TSP(const string &nodes_filename, const string &edges_filename)
     while (getline(edges_file, line))
     {
         istringstream iss(line);
-        getline(iss, origin, ',');
-        getline(iss, dest, ',');
+        getline(iss, origin_str, ',');
+        getline(iss, dest_str, ',');
         getline(iss, dist_str, '\r');
+
+        origin = stoi(origin_str);
+        dest = stoi(dest_str);
         dist = stod(dist_str);
 
         network->addEdge(Node(origin), Node(dest), dist);
@@ -98,34 +108,46 @@ Graph<Node> *TSP::getNetworkGraph() const
     return network;
 }
 
-void TSP::tspBacktracking(unsigned int dist[][14], int n, int curI, int curDist, unsigned int currentPath[], int& ans, unsigned int path[]) const{
+double TSP::backtracking(vector<vector<double>> dists, unsigned int n, vector<unsigned int> &path)
+{
+    vector<unsigned int> currPath(n);
+    double minDist = INF;
+    currPath[0] = 0;
 
-    if (curI == n) {
-        curDist += dist[currentPath[n - 1]][0];
-            if (curDist < ans) {
-                ans = curDist;
-                for(int i = 0; i < n; i++) {
-                    path[i] = currentPath[i];
-                }
-            }
-        return;
+    tspRec(dists, n, 1, 0, currPath, minDist, path);
+
+    return minDist;
+}
+double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)
+{
+    path.clear();
+    double minDist = 0;
+    path[0] = 0;
+
+    vector<Vertex<Node> *> mst = prim(network);
+
+
+    // Construir o caminho TSP a partir do pre-order
+    vector<Node> preOrder = network->dfs(0);    
+
+    // Redefinir o estado de visitação de todos os vértices
+    for (auto v : network->getVertexSet()) {
+        v->setVisited(false);
     }
 
-    for (unsigned int i = 0; i < n; i++) {
-        if(curDist + dist[currentPath[curI - 1]][i] <= ans){
-            bool isNewNode = true;
-            for(int j = 1; j < curI; j++) {
-                if (currentPath[j] == i) {
-                    isNewNode = false;
-                    break;
-                }
-            }
-
-            if(isNewNode){
-                currentPath[curI] = i;
-                tspBacktracking(dist, n, curI + 1, curDist + dist[currentPath[curI - 1]][currentPath[curI]], currentPath, ans, path);
-
-            }
+    // Construir o caminho TSP a partir do pre-order
+    for (const auto& node : preOrder) {
+        auto curV = network->findVertex(node);
+        if (!curV->isVisited()) {
+            path.push_back(curV->getInfo().getId());
+            curV->setVisited(true); // Marcar como visitado
         }
     }
+    path.push_back(0);
+
+    for (unsigned int i = 1; i < path.size(); ++i) {
+        minDist += dists[path[i - 1]][path[i]];
+    }
+
+    return minDist;
 }

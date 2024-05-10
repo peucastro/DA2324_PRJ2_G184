@@ -9,6 +9,7 @@
 #include <queue>
 #include <limits>
 #include <algorithm>
+#include "MutablePriority.hpp"
 
 template <class T>
 class Edge;
@@ -23,6 +24,7 @@ class Vertex
 public:
     Vertex(T in);
 
+    bool operator<(Vertex<T> & vertex) const; // // required by MutablePriorityQueue
     T getInfo() const;
     std::vector<Edge<T> *> getAdj() const;
     bool isVisited() const;
@@ -46,6 +48,7 @@ public:
     bool removeEdge(T in);
     void removeOutgoingEdges();
 
+    friend class MutablePriorityQueue<Vertex>;
 protected:
     T info;                     // info node
     std::vector<Edge<T> *> adj; // outgoing edges
@@ -60,6 +63,8 @@ protected:
     Edge<T> *path = nullptr;
 
     std::vector<Edge<T> *> incoming; // incoming edges
+
+    int queueIndex = 0; 		// required by MutablePriorityQueue and UFDS
 
     void deleteEdge(Edge<T> *edge);
 };
@@ -131,7 +136,7 @@ public:
 
     std::vector<T> dfs() const;
     std::vector<T> dfs(const T &source) const;
-    void dfsVisit(Vertex<T> *v, std::vector<Vertex<T> *> &res) const;
+    void dfsVisit(Vertex<T> *v, std::vector<T> &res) const;
     std::vector<T> bfs(const T &source) const;
 
     bool isDAG() const;
@@ -205,6 +210,10 @@ void Vertex<T>::removeOutgoingEdges()
         it = adj.erase(it);
         deleteEdge(edge);
     }
+}
+template <class T>
+bool Vertex<T>::operator<(Vertex<T> & vertex) const {
+    return this->dist < vertex.dist;
 }
 
 template <class T>
@@ -537,7 +546,7 @@ bool Graph<T>::addBidirectionalEdge(const T &sourc, const T &dest, double w)
 template <class T>
 std::vector<T> Graph<T>::dfs() const
 {
-    std::vector<Vertex<T> *> res;
+    std::vector<T> res;
     for (auto v : vertexSet)
         v->setVisited(false);
     for (auto v : vertexSet)
@@ -553,7 +562,7 @@ std::vector<T> Graph<T>::dfs() const
 template <class T>
 std::vector<T> Graph<T>::dfs(const T &source) const
 {
-    std::vector<Vertex<T> *> res;
+    std::vector<T> res;
     // Get the source vertex
     auto s = findVertex(source);
     if (s == nullptr)
@@ -576,15 +585,12 @@ std::vector<T> Graph<T>::dfs(const T &source) const
  * Updates a parameter with the list of visited node contents.
  */
 template <class T>
-void Graph<T>::dfsVisit(Vertex<T> *v, std::vector<Vertex<T> *> &res) const
-{
+void Graph<T>::dfsVisit(Vertex<T> *v, std::vector<T> & res) const {
     v->setVisited(true);
-    res.push_back(v);
-    for (auto &e : v->getAdj())
-    {
+    res.push_back(v->getInfo());
+    for (auto & e : v->getAdj()) {
         auto w = e->getDest();
-        if (!w->isVisited())
-        {
+        if (!w->isVisited()) {
             dfsVisit(w, res);
         }
     }

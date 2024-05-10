@@ -3,10 +3,11 @@
 
 #include "Graph.hpp"
 #include "Node.hpp"
-#include <unordered_map>
+#include "Utils.hpp"
 #include <fstream>
 #include <sstream>
 #include <filesystem>
+#include <climits>
 
 class TSP
 {
@@ -45,9 +46,10 @@ public:
     Graph<Node> *getNetworkGraph() const;
 
     /**
-     * @brief Implementation of the TSP backtracking approach
+     * @brief TSP backtracking.
      */
-    void tspBacktracking(unsigned int dist[][14], int n, int currI, int curDist, unsigned int currentPath[], int& ans, unsigned int path[]) const;
+    double backtracking(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
+    double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
 private:
     Graph<Node> *network;

@@ -55,6 +55,10 @@ void Menu::mainMenu()
         clearScreen();
         break;
     }
+    case 0:
+    {
+        exit(EXIT_SUCCESS);
+    }
     default:
     {
         clearScreen();
@@ -65,38 +69,62 @@ void Menu::mainMenu()
     }
 }
 
+void Menu::goBackMainMenu()
+{
+    unsigned int option;
+    cout << "[0] Go back to the main menu." << endl
+         << endl;
 
-void Menu::backtrackingToy() {
-    TSP tsp("../data/Toy-Graphs/shipping.csv");
-    Graph<Node> *smallGraph = tsp.getNetworkGraph();
-
-    int n = smallGraph->getNumVertex();
-
-    unsigned int dists[14][14]{};
-    unsigned int currentPath[n];
-    unsigned int path[n];
-
-    for (int i = 0; i < n; ++i) {
-        for (int j = 0; j < n; ++j) {
-            dists[i][j] = std::numeric_limits<unsigned int>::max();
+    while (true)
+    {
+        cout << "-> ", cin >> option;
+        if (option == 0)
+        {
+            clearScreen();
+            mainMenu();
+            break;
+        }
+        else
+        {
+            cout << "Invalid option, please try again:" << endl
+                 << endl;
         }
     }
+}
 
-    for (auto element : smallGraph->getVertexSet()){
-        for (auto edge : element->getAdj())
-            dists[stoi(element->getInfo().getId())][stoi(edge->getDest()->getInfo().getId())] = edge->getDistance();
-    }
+void printBtMenu(TSP &tsp)
+{
+    vector<vector<double>> dists = createAdjacencyMatrix(tsp.getNetworkGraph());
+    vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
+    auto t1 = chrono::high_resolution_clock::now();
+    double cost = tsp.backtracking(dists, tsp.getNetworkGraph()->getNumVertex(), path);
+    auto t2 = chrono::high_resolution_clock::now();
+    auto duration = chrono::duration_cast<chrono::microseconds>(t2 - t1);
+    cout << "COST = " << cost << '\n';
+    cout << "Tour: ";
+    for (unsigned int i : path)
+        cout << i << " -> ";
+    cout << path[0] << "\nPlot time = " << duration.count() << " µs\n\n";
+}
 
-    // Mark 0th node as visited
-    currentPath[0] = 0;
-    int ans = INT_MAX;
+void Menu::backtrackingToy()
+{
+    TSP tspShipping("../data/Toy-Graphs/shipping.csv");
+    TSP tspStadiums("../data/Toy-Graphs/stadiums.csv");
+    TSP tspTourism("../data/Toy-Graphs/stadiums.csv");
 
-    tspNetwork.tspBacktracking(dists, n, 1, 0, currentPath, ans, path);
+    cout << "=================================================================================================\n\n"
+         << "Shipping:\n\n";
+    printBtMenu(tspShipping);
+    cout << "=================================================================================================\n\n"
+         << "Stadiums:\n\n";
+    printBtMenu(tspStadiums);
+    cout << "=================================================================================================\n\n"
+         << "Tourism:\n\n";
+    printBtMenu(tspTourism);
 
-    cout << ans << endl;
-    for(int i = 0; i < n - 1; i++){
-        cout << path[i] << " " << path[i + 1] << " : " << dists[path[i]][path[i + 1]] << endl;
-    }
+    cout << "=================================================================================================\n";
+    goBackMainMenu();
 }
 
 void Menu::triangularApproximationToy()

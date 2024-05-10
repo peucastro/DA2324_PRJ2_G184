@@ -7,6 +7,7 @@ set(SOURCE_FILES
         src/Menu.cpp
         src/Node.cpp
         src/TSP.cpp
+        src/Utils.cpp
         src/main.cpp
 )
 
