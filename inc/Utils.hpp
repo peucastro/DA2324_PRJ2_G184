@@ -11,4 +11,4 @@ void tspRec(std::vector<std::vector<double>> dists, unsigned int n, unsigned int
             double &minDist, std::vector<unsigned int> &path);
 double haversineDistance(double lat1, double lon1, double lat2, double lon2);
 
-std::vector<Vertex<Node> *> prim(Graph<Node> *g);
+Graph<Node> *prim(Graph<Node> *g);

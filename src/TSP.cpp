@@ -118,36 +118,40 @@ double TSP::backtracking(vector<vector<double>> dists, unsigned int n, vector<un
 
     return minDist;
 }
+
 double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)
 {
     path.clear();
-    double minDist = 0;
-    path[0] = 0;
+    double minDist = 0.0;
 
-    vector<Vertex<Node> *> mst = prim(network);
+    Graph<Node> *mst = prim(network);
 
+    vector<Node> preOrder = mst->dfs(Node(0));
+    preOrder.push_back(Node(0));
 
-    // Construir o caminho TSP a partir do pre-order
-    vector<Node> preOrder = network->dfs(0);    
+    auto it = preOrder.begin();
+    for (it; it != preOrder.end() - 1; ++it)
+    {
+        path.push_back(it->getId());
+        double dist = INF;
+        Vertex<Node> *orig = network->findVertex(*it);
+        Vertex<Node> *dest = network->findVertex(*(it + 1));
 
-    // Redefinir o estado de visitação de todos os vértices
-    for (auto v : network->getVertexSet()) {
-        v->setVisited(false);
-    }
-
-    // Construir o caminho TSP a partir do pre-order
-    for (const auto& node : preOrder) {
-        auto curV = network->findVertex(node);
-        if (!curV->isVisited()) {
-            path.push_back(curV->getInfo().getId());
-            curV->setVisited(true); // Marcar como visitado
+        for (Edge<Node> *e : orig->getAdj())
+        {
+            if (e->getDest() == dest)
+            {
+                dist = e->getDistance();
+                break;
+            }
         }
+
+        if (dist != INF)
+            minDist += dist;
+        else
+            minDist += haversineDistance(orig->getInfo().getLatitude(), orig->getInfo().getLongitude(), dest->getInfo().getLatitude(), dest->getInfo().getLongitude());
     }
+
     path.push_back(0);
-
-    for (unsigned int i = 1; i < path.size(); ++i) {
-        minDist += dists[path[i - 1]][path[i]];
-    }
-
     return minDist;
 }

@@ -9,9 +9,6 @@ set(SOURCE_FILES
         src/TSP.cpp
         src/Utils.cpp
         src/main.cpp
-        test/parsingTest.cpp
-        test/btTest.cpp
-        test/aproxTest.cpp
 )
 
 include_directories(inc)

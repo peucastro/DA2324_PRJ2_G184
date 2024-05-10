@@ -579,7 +579,6 @@ template <class T>
 std::vector<T> Graph<T>::dfs(const T &source) const
 {
     std::vector<T> res;
-    /*
     // Get the source vertex
     auto s = findVertex(source);
     if (s == nullptr)
@@ -589,11 +588,11 @@ std::vector<T> Graph<T>::dfs(const T &source) const
     // Set that no vertex has been visited yet
     for (auto v : vertexMap)
     {
-        v->setVisited(false);
+        v.second->setVisited(false);
     }
     // Perform the actual DFS using recursion
     dfsVisit(s, res);
-*/
+
     return res;
 }
 

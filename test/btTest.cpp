@@ -13,7 +13,7 @@ void bt(TSP &tsp)
         cout << i << " -> ";
     cout << path[0] << '\n';
 }
-/*
+
 int main()
 {
     try
@@ -27,7 +27,6 @@ int main()
         cout << "tourism:\n";
         TSP tspTourism("../data/Toy-Graphs/tourism.csv");
         bt(tspTourism);
-
     }
     catch (const exception &e)
     {
@@ -36,4 +35,4 @@ int main()
     }
 
     return 0;
-}*/
+}

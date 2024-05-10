@@ -70,45 +70,55 @@ double haversineDistance(double lat1, double lon1, double lat2, double lon2)
     return earthRadius * c;
 }
 
-std::vector<Vertex<Node> *> prim(Graph<Node> *g) {
+Graph<Node> *prim(Graph<Node> *g)
+{
     if (g->getVertexSet().empty())
-        return g->getVertexSet();
+        return nullptr; // Return nullptr if the input graph is empty
 
-    std::map<Node, Vertex<Node> *> vertexMap;
+    Graph<Node> *mst = new Graph<Node>(); // Allocate memory for the MST
 
-    for (Vertex<Node> *v: g->getVertexSet()) {
+    for (Vertex<Node> *v : g->getVertexSet())
+    {
         v->setDist(INF);
         v->setPath(nullptr);
         v->setVisited(false);
     }
 
-    Vertex<Node> *r = vertexMap.begin()->second;
+    Vertex<Node> *r = g->getVertexSet().front();
     r->setDist(0.0);
 
     MutablePriorityQueue<Vertex<Node>> q;
     q.insert(r);
 
-    while (!q.empty()) {
+    while (!q.empty())
+    {
         Vertex<Node> *u = q.extractMin();
         u->setVisited(true);
 
-        for (Edge<Node> *e: u->getAdj()) {
-            Vertex<Node> *v = e->getDest();
-            if (v->getDist() == INF)
-                q.insert(v);
+        // Add vertex to MST
+        mst->addVertex(u->getInfo());
 
-            if (!v->isVisited() && e->getDistance() < v->getDist()) {
+        for (Edge<Node> *e : u->getAdj())
+        {
+            Vertex<Node> *v = e->getDest();
+            if (!v->isVisited() && e->getDistance() < v->getDist())
+            {
                 v->setPath(e);
                 v->setDist(e->getDistance());
-                q.decreaseKey(v);
+                q.insert(v);
             }
         }
     }
 
-    std::vector<Vertex<Node> *> result;
-    for (const auto &pair : vertexMap) {
-        result.push_back(pair.second);
+    // Add edges to the MST after vertices are added
+    for (Vertex<Node> *v : g->getVertexSet())
+    {
+        if (v->getPath() != nullptr)
+        {
+            Edge<Node> *e = v->getPath();
+            mst->addEdge(e->getOrig()->getInfo(), e->getDest()->getInfo(), e->getDistance());
+        }
     }
 
-    return result;
+    return mst;
 }
