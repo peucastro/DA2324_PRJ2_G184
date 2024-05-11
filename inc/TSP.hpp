@@ -50,6 +50,7 @@ public:
      */
     double backtracking(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
     double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
+    double tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
 private:
     Graph<Node> *network;

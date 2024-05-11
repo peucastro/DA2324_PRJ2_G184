@@ -155,3 +155,52 @@ double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int
     path.push_back(0);
     return minDist;
 }
+double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path) {
+    double sum = 0;
+    std::map<int, int> visitedRouteList;
+    std::vector<int> currPath;
+    int i = 0; 
+
+    visitedRouteList[0] = 1; 
+
+    currPath.push_back(0); 
+
+    while (currPath.size() < n) {
+        double j = -1;
+        double min = INT_MAX;
+
+        for (int k = 0; k < n; ++k) {
+            if (k != i && visitedRouteList[k] == 0 && dists[i][k] < min) {
+                min = dists[i][k];
+                j = k;
+            }
+        }
+
+        if (j == -1) {
+            for (int k = 0; k < n; ++k) {
+                if (visitedRouteList[k] == 0 && dists[i][k] < min) {
+                    min = dists[i][k];
+                    j = k;
+                }
+            }
+        }
+
+
+        currPath.push_back(j);
+        sum += min;
+        visitedRouteList[j] = 1;
+        i = j;
+    }
+
+
+    currPath.push_back(0);
+    sum += dists[i][0]; 
+
+
+    path.clear();
+    for (int vertex : currPath) {
+        path.push_back(vertex);
+    }
+
+    return sum;
+}
