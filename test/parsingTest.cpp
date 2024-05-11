@@ -1,7 +1,7 @@
 #include "../inc/TSP.hpp"
 using namespace std;
 
-// g++ -o parsingTest parsingTest.cpp ../src/Node.cpp ../src/TSP.cpp
+// g++ -o parsingTest parsingTest.cpp ../src/Node.cpp ../src/TSP.cpp ../src/Utils.cpp
 
 void parser1(const string graph_filename)
 {
