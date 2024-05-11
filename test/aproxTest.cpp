@@ -25,9 +25,9 @@ int main()
         TSP tspTourism("../data/Toy-Graphs/tourism.csv");
         approx(tspTourism);
         cout << "ExtraFully25:\n";
-        TSP tspExtra25("../data/Extra_Fully_Connected_Graphs/edges_25.csv");
+        TSP tspExtra25("../data/Extra_Fully_Connected_Graphs/nodes.csv", "../data/Extra_Fully_Connected_Graphs/edges_25.csv", 25);
         approx(tspExtra25);
-        TSP tspExtra50("../data/Extra_Fully_Connected_Graphs/edges_50.csv");
+        TSP tspExtra50("../data/Extra_Fully_Connected_Graphs/nodes.csv", "../data/Extra_Fully_Connected_Graphs/edges_50.csv", 50);
         approx(tspExtra50);
 
     }

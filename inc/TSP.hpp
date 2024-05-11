@@ -35,6 +35,16 @@ public:
     TSP(const std::string &nodes_filename, const std::string &edges_filename);
 
     /**
+     * @brief Constructor for the TSP class.
+     * This constructor initializes a tsp network graph by parsing data from provided files.
+     *
+     * @param nodes_filename The filename of the CSV file containing the graph nodes.
+     * @param edges_filename The filename of the CSV file containing the graph esges.
+     * @param n The amount of nodes to be parsed.
+     */
+    TSP(const std::string &nodes_filename, const std::string &edges_filename, const unsigned int &n);
+
+    /**
      * @brief Destructor for the TSP class.
      */
     ~TSP();
