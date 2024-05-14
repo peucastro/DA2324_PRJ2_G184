@@ -17,8 +17,13 @@ public:
 
 private:
     TSP tspNetwork;
+
+    bool runnedBacktrackingFlag = false;
+    std::chrono::microseconds btShippingPlot, btStadiumsPlot, btTourismPlot = std::chrono::microseconds(INT_MAX);
+    std::chrono::microseconds approxShippingPlot, approxStadiumsPlot, approxTourismPlot = std::chrono::microseconds(INT_MAX);
 };
 
-void printBtMenu(TSP &tsp);
+std::chrono::microseconds printBtMenu(TSP &tsp);
+std::chrono::microseconds printApproxMenu(TSP &tsp);
 
 #endif // MENU_HPP

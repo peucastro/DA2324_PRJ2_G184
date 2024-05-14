@@ -232,6 +232,8 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
 
         for (int k = 0; k < n; ++k)
         {
+            if (k != i && dists[i][k])
+
             if (k != i && visitedRouteList[k] == 0 && dists[i][k] < min)
             {
                 min = dists[i][k];
