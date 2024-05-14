@@ -228,12 +228,10 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
     while (currPath.size() < n)
     {
         double j = -1;
-        double min = INT_MAX;
+        double min = INF;
 
         for (int k = 0; k < n; ++k)
         {
-            if (k != i && dists[i][k])
-
             if (k != i && visitedRouteList[k] == 0 && dists[i][k] < min)
             {
                 min = dists[i][k];
@@ -253,6 +251,34 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
             }
         }
 
+        double currDist;
+        if (min == INF)
+        {
+            for (int k = 0; k < n; ++k)
+            {
+                currDist = INF;
+                if (visitedRouteList[k] == 0)
+                {
+                    Vertex<Node> *src = network->findVertex(Node(i));
+                    Vertex<Node> *dest = network->findVertex(Node(k));
+
+                    currDist = haversineDistance(src->getInfo().getLatitude(), src->getInfo().getLatitude(), dest->getInfo().getLatitude(), dest->getInfo().getLatitude());
+
+                    if (currDist < min)
+                    {
+                        min = currDist;
+                        j = k;
+                    }
+                }
+            }
+        }
+
+        if (min == INF)
+        {
+            throw runtime_error("NO SUITABLE TOUR FOUND!");
+            return -1;
+        }
+
         currPath.push_back(j);
         sum += min;
         visitedRouteList[j] = 1;
@@ -260,7 +286,15 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
     }
 
     currPath.push_back(0);
-    sum += dists[i][0];
+    if (dists[i][0] < INF)
+        sum += dists[i][0];
+    else
+    {
+        Vertex<Node> *src = network->findVertex(Node(i));
+        Vertex<Node> *dest = network->findVertex(Node(0));
+
+        sum += haversineDistance(src->getInfo().getLatitude(), src->getInfo().getLatitude(), dest->getInfo().getLatitude(), dest->getInfo().getLatitude());
+    }
 
     path.clear();
     for (int vertex : currPath)

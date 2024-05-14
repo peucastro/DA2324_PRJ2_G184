@@ -18,7 +18,6 @@ int main()
 {
     try
     {
-
         cout << "stadiums:\n";
         TSP tspStadiums("../data/Toy-Graphs/stadiums.csv");
         greedy(tspStadiums);
@@ -31,7 +30,15 @@ int main()
         cout << "ExtraFully50:\n";
         TSP tspExtra50("../data/Extra_Fully_Connected_Graphs/nodes.csv", "../data/Extra_Fully_Connected_Graphs/edges_50.csv", 50);
         greedy(tspExtra50);
-
+        cout << "real world 1:\n";
+        TSP tspRealWorld1("../data/Real-world-Graphs/graph1/nodes.csv", "../data/Real-world-Graphs/graph1/edges.csv");
+        greedy(tspRealWorld1);
+        cout << "\n\n\nreal world 2:\n";
+        TSP tspRealWorld2("../data/Real-world-Graphs/graph2/nodes.csv", "../data/Real-world-Graphs/graph2/edges.csv");
+        greedy(tspRealWorld2);
+        cout << "\n\n\nreal world 3:\n";
+        TSP tspRealWorld3("../data/Real-world-Graphs/graph3/nodes.csv", "../data/Real-world-Graphs/graph3/edges.csv");
+        greedy(tspRealWorld3);
     }
     catch (const exception &e)
     {
