@@ -211,7 +211,6 @@ double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int
             minDist += haversineDistance(orig->getInfo().getLatitude(), orig->getInfo().getLongitude(), dest->getInfo().getLatitude(), dest->getInfo().getLongitude());
     }
 
-    path.push_back(0);
     return minDist;
 }
 double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)

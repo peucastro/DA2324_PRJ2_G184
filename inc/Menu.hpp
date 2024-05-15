@@ -14,16 +14,24 @@ public:
     void backtrackingToy();
     void triangularApproximationToy();
     void triangularApproximationRealWorld();
+    void greedyToy();
+    void greedyRealWorld();
 
 private:
     TSP tspNetwork;
 
-    bool runnedBacktrackingFlag = false;
-    std::chrono::microseconds btShippingPlot, btStadiumsPlot, btTourismPlot = std::chrono::microseconds(INT_MAX);
-    std::chrono::microseconds approxShippingPlot, approxStadiumsPlot, approxTourismPlot = std::chrono::microseconds(INT_MAX);
+    bool runnedBacktrackingToyFlag = false;
+    bool runnedApproxToyFlag, runnedApproxRealWorldFlag = false;
+
+    std::pair<double, std::chrono::microseconds> btShipping, btStadiums, btTourism;
+    std::pair<double, std::chrono::microseconds> approxStadiums, approxTourism;
+    std::pair<double, std::chrono::microseconds> approxReal1, approxReal2, approxReal3;
+    std::pair<double, std::chrono::microseconds> greedyStadiums, greedyTourism;
+    std::pair<double, std::chrono::microseconds> greedyReal1, greedyReal2, greedyReal3;
 };
 
-std::chrono::microseconds printBtMenu(TSP &tsp);
-std::chrono::microseconds printApproxMenu(TSP &tsp);
+std::pair<double, std::chrono::microseconds> printBtMenu(TSP &tsp);
+std::pair<double, std::chrono::microseconds> printApproxMenu(TSP &tsp);
+std::pair<double, std::chrono::microseconds> printGreedyMenu(TSP &tsp);
 
 #endif // MENU_HPP
