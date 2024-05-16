@@ -1,4 +1,4 @@
-// Original code by Gonçalo Leão
+// Original code by Gonçalo Leão (OBRIGADA QUERIDO <3)
 // Updated by DA 2023/2024 Team
 
 #ifndef DA_TP_CLASSES_GRAPH
@@ -92,6 +92,7 @@ public:
     void setSelected(bool selected);
     void setReverse(Edge<T> *reverse);
     void setFlow(double flow);
+    bool operator<(const Edge<T> &other) const;
 
 protected:
     Vertex<T> *dest; // destination vertex
@@ -428,6 +429,12 @@ template <class T>
 void Edge<T>::setFlow(double flow)
 {
     this->flow = flow;
+}
+
+template <class T>
+bool Edge<T>::operator<(const Edge<T> &other) const
+{
+    return distance < other.distance;
 }
 
 /********************** Graph  ****************************/

@@ -8,6 +8,7 @@
 #include <sstream>
 #include <filesystem>
 #include <climits>
+#include <set>
 
 class TSP
 {
@@ -61,9 +62,11 @@ public:
     double backtracking(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
     double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
     double tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
+    Graph<Node> tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
 private:
     Graph<Node> *network;
+    std::set<Edge<Node>> edges;
 };
 
 #endif // TSP_HPP

@@ -35,6 +35,14 @@ TSP::TSP(const string &graph_filename)
 
         network->addVertex(Node(origin));
         network->addVertex(Node(dest));
+
+        Vertex<Node> *v1 = network->findVertex(Node(origin));
+        Vertex<Node> *v2 = network->findVertex(Node(dest));
+
+        Edge<Node> edge_temp(v1, v2, dist);
+        Edge<Node> edge_temp_(v2, v1, dist);
+        edges.insert(edge_temp);
+        edges.insert(edge_temp_);
         network->addEdge(Node(origin), Node(dest), dist);
         network->addEdge(Node(dest), Node(origin), dist);
     }
@@ -92,6 +100,14 @@ TSP::TSP(const string &nodes_filename, const string &edges_filename)
 
         network->addEdge(Node(origin), Node(dest), dist);
         network->addEdge(Node(dest), Node(origin), dist);
+
+        Vertex<Node> *v1 = network->findVertex(Node(origin));
+        Vertex<Node> *v2 = network->findVertex(Node(dest));
+
+        Edge<Node> edge_temp(v1, v2, dist);
+        Edge<Node> edge_temp_(v2, v1, dist);
+        edges.insert(edge_temp);
+        edges.insert(edge_temp_);
     }
 
     nodes_file.close();
@@ -302,4 +318,62 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
     }
 
     return sum;
+}
+
+Graph<Node> TSP::tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path){
+
+    Graph<Node> graph_temp;
+
+    for (auto &element : edges) {
+        graph_temp.addVertex(element.getOrig()->getInfo());
+        graph_temp.addVertex(element.getDest()->getInfo());
+
+        graph_temp.addEdge(element.getOrig()->getInfo(), element.getDest()->getInfo(), element.getDistance());
+
+        bool cycle = false;
+        for (auto& vertex: network->getVertexSet()) {
+            for (auto& edge_current: vertex->getAdj()) {
+                if (edge_current->getOrig()->getInfo() == element.getOrig()->getInfo() && edge_current->getDest()->getInfo() == element.getDest()->getInfo()){
+                    cycle = true;
+                    break;
+                }
+            }
+        }
+
+        if (cycle) continue;
+
+        Edge<Node> currentEdge = element;
+        bool visited[n];
+        bool doesCycle = false;
+        while (true){
+            if(visited[currentEdge.getDest()->getInfo().getId()]){
+                doesCycle = true;
+                break;
+            }
+            visited[currentEdge.getOrig()->getInfo().getId()] = true;
+            visited[currentEdge.getDest()->getInfo().getId()] = true;
+
+            bool found = false;
+            for (auto vertex : graph_temp.getVertexSet()){
+                for(auto edge : vertex->getAdj()){
+                    if (edge->getDest()->getInfo() == currentEdge.getDest()->getInfo()) {
+                        currentEdge = *edge;
+                        found = true;
+                        break;
+                    }
+                }
+
+            }
+            if(!found) break;
+        }
+        if(doesCycle) continue;
+    }
+
+    for (auto vertex : graph_temp.getVertexSet()){
+        for(auto edge : vertex->getAdj()){
+            cout << edge->getOrig()->getInfo().getId() << " takes " << edge->getDistance() << " to get to " << edge->getDest()->getInfo().getId() << endl;
+        }
+    }
+
+    return graph_temp;
 }

@@ -122,3 +122,5 @@ Graph<Node> *prim(Graph<Node> *g)
 
     return mst;
 }
+
+
