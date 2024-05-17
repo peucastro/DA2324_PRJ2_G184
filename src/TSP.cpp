@@ -326,17 +326,9 @@ bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>
 
     std::stack<unsigned int> copy = rote;
 
-    /*
-    cout << copy.size() << " ";
-    while(!copy.empty()){
-        cout << copy.top() << "-> ";
-        copy.pop();
-    }
-    cout << endl;*/
-
     //caso base
     if(stack_size == n){
-        //cout << "uepa" << endl;
+
         //check if connects to zero
         for(auto edge : cur_node->getAdj()) {
             if (edge->getDest()->getInfo().getId() == start_node) {
@@ -349,8 +341,6 @@ bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>
     int node_id = cur_node->getInfo().getId();
     visitedRouteList[node_id] = true;
 
-    //cout << "Let's try " << node_id << endl;
-
     int nearest_node = -1;
     double nearest_distance = INF;
 
@@ -360,10 +350,8 @@ bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>
         //if the path is available
         if (!visitedRouteList[neighbor_id]){
             //and the neighbor is not yet visited
-            //cout << "vizinho nn visitado: " << neighbor_id << endl;
             if(!edgeVisit[node_id][neighbor_id]) {
 
-                //cout << "vizinho bom: " << neighbor_id << endl;
                 double distance = dists[node_id][neighbor_id];
                 if (distance < nearest_distance) {
                     nearest_distance = distance;
@@ -374,7 +362,6 @@ bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>
     }
 
     if(nearest_node != -1) {
-        //cout << node_id << " to " << nearest_node << endl;
         edgeVisit[node_id][nearest_node] = 1;
         rote.push(nearest_node);
         Vertex<Node> *near_node = network->findVertex(nearest_node);
@@ -382,10 +369,8 @@ bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>
         if (recursive_visit(start_node ,n, edgeVisit, visitedRouteList, dists, near_node, rote)) {
             return true;
         } else {
-            //std::cout << "ops nn deu" << std::endl;
             rote.pop();
             visitedRouteList[node_id] = false;
-            //cout << "marcamos: " << nearest_node<< " como nn visitado" << endl;
             if(recursive_visit(start_node, n, edgeVisit, visitedRouteList, dists, cur_node, rote))
                 return true;
         }
@@ -417,16 +402,12 @@ double TSP::tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int 
     while(!rote.empty()){
         path[counter] = rote.top();
         counter++;
-        cout << rote.top() << "-> ";
         rote.pop();
     }
-    cout << endl;
 
     for(int i = 0; i < path.size(); ++i){
-        cout << path[i] << " ";
         total_distance += dists[i][i+1];
     }
 
-    cout << total_distance;
     return total_distance;
 }

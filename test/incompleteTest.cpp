@@ -8,7 +8,11 @@ using namespace std;
 void incomplete(TSP &tsp){
     vector<vector<double>> dists = createAdjacencyMatrix(tsp.getNetworkGraph());
     vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
-    tsp.tsp_incomplete(dists, tsp.getNetworkGraph()->getNumVertex(), path);
+    double cost  = tsp.tsp_incomplete(dists, tsp.getNetworkGraph()->getNumVertex(), path);
+    cout << "COST = " << cost << '\n';
+    for (int i=0; i< (path.size() - 1); i++)
+        cout << path[i] << " -> ";
+    cout << path[0] << '\n';
 }
 
 int main()
