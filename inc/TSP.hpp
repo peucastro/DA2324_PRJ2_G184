@@ -9,6 +9,7 @@
 #include <filesystem>
 #include <climits>
 #include <set>
+#include <stack>
 
 class TSP
 {
@@ -62,7 +63,8 @@ public:
     double backtracking(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
     double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
     double tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
-    Graph<Node> tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
+    double tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
+    bool recursive_visit(int start_node, int n, std::vector<std::vector<double>> edgeVisit, std::map<int, bool> visitedRouteList, std::vector<std::vector<double>> dists, Vertex<Node> *cur_node, std::stack <unsigned int>& rote);
 
 private:
     Graph<Node> *network;

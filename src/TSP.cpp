@@ -320,60 +320,113 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
     return sum;
 }
 
-Graph<Node> TSP::tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path){
+bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>> edgeVisit, std::map<int, bool> visitedRouteList, std::vector<std::vector<double>> dists, Vertex<Node> *cur_node, stack <unsigned int>& rote){
 
-    Graph<Node> graph_temp;
+    int stack_size = rote.size();
 
-    for (auto &element : edges) {
-        graph_temp.addVertex(element.getOrig()->getInfo());
-        graph_temp.addVertex(element.getDest()->getInfo());
+    std::stack<unsigned int> copy = rote;
 
-        graph_temp.addEdge(element.getOrig()->getInfo(), element.getDest()->getInfo(), element.getDistance());
-
-        bool cycle = false;
-        for (auto& vertex: network->getVertexSet()) {
-            for (auto& edge_current: vertex->getAdj()) {
-                if (edge_current->getOrig()->getInfo() == element.getOrig()->getInfo() && edge_current->getDest()->getInfo() == element.getDest()->getInfo()){
-                    cycle = true;
-                    break;
-                }
-            }
-        }
-
-        if (cycle) continue;
-
-        Edge<Node> currentEdge = element;
-        bool visited[n];
-        bool doesCycle = false;
-        while (true){
-            if(visited[currentEdge.getDest()->getInfo().getId()]){
-                doesCycle = true;
-                break;
-            }
-            visited[currentEdge.getOrig()->getInfo().getId()] = true;
-            visited[currentEdge.getDest()->getInfo().getId()] = true;
-
-            bool found = false;
-            for (auto vertex : graph_temp.getVertexSet()){
-                for(auto edge : vertex->getAdj()){
-                    if (edge->getDest()->getInfo() == currentEdge.getDest()->getInfo()) {
-                        currentEdge = *edge;
-                        found = true;
-                        break;
-                    }
-                }
-
-            }
-            if(!found) break;
-        }
-        if(doesCycle) continue;
+    /*
+    cout << copy.size() << " ";
+    while(!copy.empty()){
+        cout << copy.top() << "-> ";
+        copy.pop();
     }
+    cout << endl;*/
 
-    for (auto vertex : graph_temp.getVertexSet()){
-        for(auto edge : vertex->getAdj()){
-            cout << edge->getOrig()->getInfo().getId() << " takes " << edge->getDistance() << " to get to " << edge->getDest()->getInfo().getId() << endl;
+    //caso base
+    if(stack_size == n){
+        //cout << "uepa" << endl;
+        //check if connects to zero
+        for(auto edge : cur_node->getAdj()) {
+            if (edge->getDest()->getInfo().getId() == start_node) {
+                rote.push(start_node);
+                return true;
+            }
         }
     }
 
-    return graph_temp;
+    int node_id = cur_node->getInfo().getId();
+    visitedRouteList[node_id] = true;
+
+    //cout << "Let's try " << node_id << endl;
+
+    int nearest_node = -1;
+    double nearest_distance = INF;
+
+    for(auto edge : cur_node->getAdj()) {
+        int neighbor_id = edge->getDest()->getInfo().getId();
+
+        //if the path is available
+        if (!visitedRouteList[neighbor_id]){
+            //and the neighbor is not yet visited
+            //cout << "vizinho nn visitado: " << neighbor_id << endl;
+            if(!edgeVisit[node_id][neighbor_id]) {
+
+                //cout << "vizinho bom: " << neighbor_id << endl;
+                double distance = dists[node_id][neighbor_id];
+                if (distance < nearest_distance) {
+                    nearest_distance = distance;
+                    nearest_node = neighbor_id;
+                }
+            }
+        }
+    }
+
+    if(nearest_node != -1) {
+        //cout << node_id << " to " << nearest_node << endl;
+        edgeVisit[node_id][nearest_node] = 1;
+        rote.push(nearest_node);
+        Vertex<Node> *near_node = network->findVertex(nearest_node);
+
+        if (recursive_visit(start_node ,n, edgeVisit, visitedRouteList, dists, near_node, rote)) {
+            return true;
+        } else {
+            //std::cout << "ops nn deu" << std::endl;
+            rote.pop();
+            visitedRouteList[node_id] = false;
+            //cout << "marcamos: " << nearest_node<< " como nn visitado" << endl;
+            if(recursive_visit(start_node, n, edgeVisit, visitedRouteList, dists, cur_node, rote))
+                return true;
+        }
+    }
+
+    return false;
+}
+
+double TSP::tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path){
+
+    double total_distance = 0;
+    std::vector<std::vector<double>> edgeVisit(n, vector<double>(n, 0));
+    std::map<int, bool> visitedRouteList;
+    std::stack <unsigned int> rote;
+
+    unsigned int start_node = 0;
+
+    unsigned int current_node = start_node;
+    rote.push(start_node);
+
+    Vertex<Node> *cur_node = network->findVertex(current_node);
+
+    if (!recursive_visit(start_node, n, edgeVisit, visitedRouteList, dists, cur_node, rote)){
+        cout << "No viable path is available";
+        return -1;
+    }
+
+    int counter = 0;
+    while(!rote.empty()){
+        path[counter] = rote.top();
+        counter++;
+        cout << rote.top() << "-> ";
+        rote.pop();
+    }
+    cout << endl;
+
+    for(int i = 0; i < path.size(); ++i){
+        cout << path[i] << " ";
+        total_distance += dists[i][i+1];
+    }
+
+    cout << total_distance;
+    return total_distance;
 }

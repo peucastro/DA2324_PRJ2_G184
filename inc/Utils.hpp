@@ -12,5 +12,3 @@ void tspRec(std::vector<std::vector<double>> dists, unsigned int n, unsigned int
 double haversineDistance(double lat1, double lon1, double lat2, double lon2);
 
 Graph<Node> *prim(Graph<Node> *g);
-
-Graph<Node> *findShorestPath(Graph<Node> *g);
