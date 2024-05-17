@@ -8,7 +8,7 @@ set(SOURCE_FILES
         src/Node.cpp
         src/TSP.cpp
         src/Utils.cpp
-        test/incompleteTest.cpp
+        src/main.cpp
 )
 
 include_directories(inc)

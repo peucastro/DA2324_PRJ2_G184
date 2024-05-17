@@ -152,7 +152,7 @@ void Menu::backtrackingToy()
     goBackMainMenu();
 }
 
-pair<double, std::chrono::microseconds> printApproxMenu(TSP &tsp)
+pair<double, std::chrono::microseconds> printApproxMenu(TSP &tsp, bool showPath)
 {
     vector<vector<double>> dists = createAdjacencyMatrix(tsp.getNetworkGraph());
     vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
@@ -161,10 +161,12 @@ pair<double, std::chrono::microseconds> printApproxMenu(TSP &tsp)
     auto t2 = chrono::high_resolution_clock::now();
     auto duration = chrono::duration_cast<chrono::microseconds>(t2 - t1);
     cout << "COST = " << cost << '\n';
-    cout << "Tour: ";
+    if(showPath)
+    {cout << "Tour: ";
     for (unsigned int i : path)
         cout << i << " -> ";
-    cout << path[0] << "\nPlot time = " << duration.count() << " µs\n\n";
+        cout << path[0] << '\n';}
+    cout << "Plot time = " << duration.count() << " µs\n\n";
 
     return make_pair(cost, duration);
 }
@@ -185,10 +187,10 @@ void Menu::triangularApproximationToy()
 
     cout << "=================================================================================================\n\n"
          << "Stadiums:\n\n";
-    approxStadiums = printApproxMenu(tspStadiums);
+    approxStadiums = printApproxMenu(tspStadiums, true);
     cout << "=================================================================================================\n\n"
          << "Tourism:\n\n";
-    approxTourism = printApproxMenu(tspTourism);
+    approxTourism = printApproxMenu(tspTourism, true);
     cout << "\n=================================================================================================\n";
 
     cout << setw(10) << left << "Graph" << setw(25) << left << "Backtracking plot" << setw(35) << left << "Triangular Approximation plot" << setw(10) << left << "Difference\n";
@@ -213,19 +215,19 @@ void Menu::triangularApproximationRealWorld()
 
     cout << "=================================================================================================\n\n"
          << "Real World 1:\n\n";
-    approxReal1 = printApproxMenu(tspRealWorld1);
+    approxReal1 = printApproxMenu(tspRealWorld1, false);
     cout << "=================================================================================================\n\n"
          << "Real World 2:\n\n";
-    approxReal2 = printApproxMenu(tspRealWorld2);
+    approxReal2 = printApproxMenu(tspRealWorld2, false);
     cout << "=================================================================================================\n\n"
          << "Real World 3:\n\n";
-    approxReal3 = printApproxMenu(tspRealWorld3);
+    approxReal3 = printApproxMenu(tspRealWorld3, false);
     cout << "\n=================================================================================================\n";
 
     goBackMainMenu();
 }
 
-pair<double, std::chrono::microseconds> printGreedyMenu(TSP &tsp)
+pair<double, std::chrono::microseconds> printGreedyMenu(TSP &tsp, bool showPath)
 {
     vector<vector<double>> dists = createAdjacencyMatrix(tsp.getNetworkGraph());
     vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
@@ -234,10 +236,12 @@ pair<double, std::chrono::microseconds> printGreedyMenu(TSP &tsp)
     auto t2 = chrono::high_resolution_clock::now();
     auto duration = chrono::duration_cast<chrono::microseconds>(t2 - t1);
     cout << "COST = " << cost << '\n';
-    cout << "Tour: ";
+    if(showPath)
+    {cout << "Tour: ";
     for (unsigned int i : path)
         cout << i << " -> ";
-    cout << path[0] << "\nPlot time = " << duration.count() << " µs\n\n";
+        cout << path[0] << '\n';}
+    cout << "Plot time = " << duration.count() << " µs\n\n";
 
     return make_pair(cost, duration);
 }
@@ -257,10 +261,10 @@ void Menu::greedyToy()
 
     cout << "=================================================================================================\n\n"
          << "Stadiums:\n\n";
-    greedyStadiums = printGreedyMenu(tspStadiums);
+    greedyStadiums = printGreedyMenu(tspStadiums, true);
     cout << "=================================================================================================\n\n"
          << "Tourism:\n\n";
-    greedyTourism = printGreedyMenu(tspTourism);
+    greedyTourism = printGreedyMenu(tspTourism, true);
     cout << "\n=================================================================================================\n";
 
     cout << setw(10) << left << "Graph" << setw(25) << left << "Triangular approx plot" << setw(35) << left << "Greedy plot" << setw(10) << left << "Difference\n";
@@ -292,13 +296,13 @@ void Menu::greedyRealWorld()
 
     cout << "=================================================================================================\n\n"
          << "Real World 1:\n\n";
-    greedyReal1 = printGreedyMenu(tspRealWorld1);
+    greedyReal1 = printGreedyMenu(tspRealWorld1, false);
     cout << "=================================================================================================\n\n"
          << "Real World 2:\n\n";
-    greedyReal2 = printGreedyMenu(tspRealWorld2);
+    greedyReal2 = printGreedyMenu(tspRealWorld2, false);
     cout << "=================================================================================================\n\n"
          << "Real World 3:\n\n";
-    greedyReal3 = printGreedyMenu(tspRealWorld3);
+    greedyReal3 = printGreedyMenu(tspRealWorld3, false);
     cout << "\n=================================================================================================\n";
 
     cout << setw(10) << left << "Graph" << setw(25) << left << "Triangular approx plot" << setw(35) << left << "Greedy plot" << setw(10) << left << "Difference\n";
