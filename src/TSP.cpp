@@ -350,7 +350,7 @@ double TSP::tsp_incomplete(Vertex<Node> *src, vector<vector<double>> dists, unsi
     while (dists[i][src->getInfo().getId()] == INF)
     {
         currPath.pop_back();
-        --i;
+        i = currPath.back();
     }
 
     currPath.push_back(src->getInfo().getId());
