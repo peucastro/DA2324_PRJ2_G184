@@ -1,0 +1,328 @@
+\doxysection{TSP Class Reference}
+\hypertarget{classTSP}{}\label{classTSP}\index{TSP@{TSP}}
+
+
+The set of functions developed in this project.  
+
+
+
+
+{\ttfamily \#include $<$TSP.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTSP_a707519a097c28e52aebedc6132650e79}{TSP}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for the \doxylink{classTSP}{TSP} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTSP_ac6e974417292be8347c6a0d5eca26ac7}{TSP}} (const std\+::string \&graph\+\_\+filename)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classTSP}{TSP} class. This constructor initializes a tsp network graph by parsing data from provided files. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTSP_af41049bf8a34de238b1afee09fd87837}{TSP}} (const std\+::string \&nodes\+\_\+filename, const std\+::string \&edges\+\_\+filename)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classTSP}{TSP} class. This constructor initializes a tsp network graph by parsing data from provided files. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTSP_a3903da22a895eb4f979dc8002f9251f6}{TSP}} (const std\+::string \&nodes\+\_\+filename, const std\+::string \&edges\+\_\+filename, const unsigned int \&n)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classTSP}{TSP} class. This constructor initializes a tsp network graph by parsing data from provided files. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTSP_a6889d4d8f514c1a6e8474012b449b057}{\texorpdfstring{$\sim$}{\string~}\+TSP}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{classTSP}{TSP} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classTSP_a9008629b36d886388600f4f132214cce}{get\+Network\+Graph}} () const
+\begin{DoxyCompactList}\small\item\em Getter for the network graph. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classTSP_a67897d21f5dff80693d275b6caccca5c}{backtracking}} (std\+::vector$<$ std\+::vector$<$ double $>$ $>$ dists, unsigned int n, std\+::vector$<$ unsigned int $>$ \&path)
+\begin{DoxyCompactList}\small\item\em Solves the Traveling Salesman Problem (\doxylink{classTSP}{TSP}) using a backtracking algorithm. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classTSP_ad5d631a4a3cbd4b989867fc6a9cb7eb8}{t\+\_\+\+Approximation}} (std\+::vector$<$ std\+::vector$<$ double $>$ $>$ dists, unsigned int n, std\+::vector$<$ unsigned int $>$ \&path)
+\begin{DoxyCompactList}\small\item\em Implements a 2-\/approximation algorithm for the Traveling Salesman Problem (\doxylink{classTSP}{TSP}) using the triangular inequality. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classTSP_a1790e66b978d53c5443ae997ba483988}{tsp\+\_\+greedy}} (std\+::vector$<$ std\+::vector$<$ double $>$ $>$ dists, unsigned int n, std\+::vector$<$ unsigned int $>$ \&path)
+\begin{DoxyCompactList}\small\item\em Implements a greedy heuristic algorithm for the Traveling Salesman Problem (\doxylink{classTSP}{TSP}). \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classTSP_a3252427daf3c58240669874cbd0ee43b}{tsp\+\_\+incomplete}} (\mbox{\hyperlink{classVertex}{Vertex}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*}src, std\+::vector$<$ std\+::vector$<$ double $>$ $>$ dists, unsigned int n, std\+::vector$<$ unsigned int $>$ \&path)
+\begin{DoxyCompactList}\small\item\em Approximates the solution to the Traveling Salesman Problem (\doxylink{classTSP}{TSP}) for graphs that are not fully connected. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classTSP_ad6aa54b59236d74e3f0ce7599a2ea9db}{network}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The set of functions developed in this project. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classTSP_a707519a097c28e52aebedc6132650e79}\index{TSP@{TSP}!TSP@{TSP}}
+\index{TSP@{TSP}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{TSP()}{TSP()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily \label{classTSP_a707519a097c28e52aebedc6132650e79} 
+TSP\+::\+TSP (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Default constructor for the \doxylink{classTSP}{TSP} class. 
+
+\Hypertarget{classTSP_ac6e974417292be8347c6a0d5eca26ac7}\index{TSP@{TSP}!TSP@{TSP}}
+\index{TSP@{TSP}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{TSP()}{TSP()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily \label{classTSP_ac6e974417292be8347c6a0d5eca26ac7} 
+TSP\+::\+TSP (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{graph\+\_\+filename}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classTSP}{TSP} class. This constructor initializes a tsp network graph by parsing data from provided files. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em graph\+\_\+filename} & The filename of the CSV file containing our graph data.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+The complexity of this function is O(\+E), where E is the number of lines in the graph file. 
+\end{DoxyNote}
+\Hypertarget{classTSP_af41049bf8a34de238b1afee09fd87837}\index{TSP@{TSP}!TSP@{TSP}}
+\index{TSP@{TSP}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{TSP()}{TSP()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily \label{classTSP_af41049bf8a34de238b1afee09fd87837} 
+TSP\+::\+TSP (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nodes\+\_\+filename}{, }\item[{const std\+::string \&}]{edges\+\_\+filename}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classTSP}{TSP} class. This constructor initializes a tsp network graph by parsing data from provided files. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nodes\+\_\+filename} & The filename of the CSV file containing the graph nodes. \\
+\hline
+{\em edges\+\_\+filename} & The filename of the CSV file containing the graph esges.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+The complexity of this function is O(V + E), where V is the number of lines in the nodes file and E is the number of lines in the edges file. 
+\end{DoxyNote}
+\Hypertarget{classTSP_a3903da22a895eb4f979dc8002f9251f6}\index{TSP@{TSP}!TSP@{TSP}}
+\index{TSP@{TSP}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{TSP()}{TSP()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily \label{classTSP_a3903da22a895eb4f979dc8002f9251f6} 
+TSP\+::\+TSP (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{nodes\+\_\+filename}{, }\item[{const std\+::string \&}]{edges\+\_\+filename}{, }\item[{const unsigned int \&}]{n}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classTSP}{TSP} class. This constructor initializes a tsp network graph by parsing data from provided files. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nodes\+\_\+filename} & The filename of the CSV file containing the graph nodes. \\
+\hline
+{\em edges\+\_\+filename} & The filename of the CSV file containing the graph esges. \\
+\hline
+{\em n} & The amount of nodes to be parsed.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyNote}{Note}
+The complexity of this function is O(N + E), where N is the amount of nodes to be parsed and E is the number of lines in the edges file. 
+\end{DoxyNote}
+\Hypertarget{classTSP_a6889d4d8f514c1a6e8474012b449b057}\index{TSP@{TSP}!````~TSP@{\texorpdfstring{$\sim$}{\string~}TSP}}
+\index{````~TSP@{\texorpdfstring{$\sim$}{\string~}TSP}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}TSP()}{\string~TSP()}}
+{\footnotesize\ttfamily \label{classTSP_a6889d4d8f514c1a6e8474012b449b057} 
+TSP\+::\texorpdfstring{$\sim$}{\string~}\+TSP (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{classTSP}{TSP} class. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classTSP_a67897d21f5dff80693d275b6caccca5c}\index{TSP@{TSP}!backtracking@{backtracking}}
+\index{backtracking@{backtracking}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{backtracking()}{backtracking()}}
+{\footnotesize\ttfamily \label{classTSP_a67897d21f5dff80693d275b6caccca5c} 
+double TSP\+::backtracking (\begin{DoxyParamCaption}\item[{std\+::vector$<$ std\+::vector$<$ double $>$ $>$}]{dists}{, }\item[{unsigned int}]{n}{, }\item[{std\+::vector$<$ unsigned int $>$ \&}]{path}{}\end{DoxyParamCaption})}
+
+
+
+Solves the Traveling Salesman Problem (\doxylink{classTSP}{TSP}) using a backtracking algorithm. 
+
+This function calculates the minimum distance required to visit all nodes in a graph, starting and ending at the node labeled with the zero-\/identifier label. The algorithm employs a recursive backtracking approach to explore all possible tours and selects the one with the minimum distance.
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Initialize the current path with the starting node (0).
+\item Set the initial minimum distance to infinity.
+\item Call the recursive function {\ttfamily tsp\+Rec} to explore all possible paths.
+\item Return the minimum distance found by the recursive exploration.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em dists} & A 2D vector containing the distances between nodes. {\ttfamily dists\mbox{[}i\mbox{]}\mbox{[}j\mbox{]}} represents the distance from node {\ttfamily i} to node {\ttfamily j}. \\
+\hline
+{\em n} & The total number of nodes in the graph. \\
+\hline
+{\em path} & A reference to a vector that will store the optimal path found. The path will start and end at node 0. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The minimum distance of the optimal tour.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O(n!), where n is the number of nodes. This is due to the nature of the backtracking approach, which explores all possible permutations of the nodes. 
+\end{DoxyNote}
+\Hypertarget{classTSP_a9008629b36d886388600f4f132214cce}\index{TSP@{TSP}!getNetworkGraph@{getNetworkGraph}}
+\index{getNetworkGraph@{getNetworkGraph}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{getNetworkGraph()}{getNetworkGraph()}}
+{\footnotesize\ttfamily \label{classTSP_a9008629b36d886388600f4f132214cce} 
+\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*} TSP\+::get\+Network\+Graph (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Getter for the network graph. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to the network graph. 
+\end{DoxyReturn}
+\Hypertarget{classTSP_ad5d631a4a3cbd4b989867fc6a9cb7eb8}\index{TSP@{TSP}!t\_Approximation@{t\_Approximation}}
+\index{t\_Approximation@{t\_Approximation}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{t\_Approximation()}{t\_Approximation()}}
+{\footnotesize\ttfamily \label{classTSP_ad5d631a4a3cbd4b989867fc6a9cb7eb8} 
+double TSP\+::t\+\_\+\+Approximation (\begin{DoxyParamCaption}\item[{std\+::vector$<$ std\+::vector$<$ double $>$ $>$}]{dists}{, }\item[{unsigned int}]{n}{, }\item[{std\+::vector$<$ unsigned int $>$ \&}]{path}{}\end{DoxyParamCaption})}
+
+
+
+Implements a 2-\/approximation algorithm for the Traveling Salesman Problem (\doxylink{classTSP}{TSP}) using the triangular inequality. 
+
+This function approximates the solution to the \doxylink{classTSP}{TSP} using a Minimum Spanning Tree (MST) and a depth-\/first search (DFS) traversal to achieve a tour that respects the triangular inequality, ensuring a 2-\/approximation of the optimal solution. The tour starts and ends at the node with the zero-\/identifier label.
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Clear the current path.
+\item Initialize the total minimum distance to 0.
+\item Compute the MST of the input graph using Prim\textquotesingle{}s algorithm.
+\item Perform a pre-\/order DFS traversal on the MST starting from the node with the zero-\/identifier label.
+\item Add the starting node to the end of the DFS traversal to complete the tour.
+\item Iterate through the pre-\/order traversal\+:
+\begin{DoxyItemize}
+\item For each node in the traversal, find the corresponding vertex in the original graph.
+\item Find the distance to the next node in the traversal. If a direct edge exists, use its distance.
+\item If no direct edge exists, compute the Haversine distance between the nodes.
+\item Add the distance to the total minimum distance.
+\item Add the current node\textquotesingle{}s identifier to the path.
+\end{DoxyItemize}
+\item Return the total minimum distance of the approximated tour.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em dists} & A 2D vector containing the distances between nodes. {\ttfamily dists\mbox{[}i\mbox{]}\mbox{[}j\mbox{]}} represents the distance from node {\ttfamily i} to node {\ttfamily j}. \\
+\hline
+{\em n} & The total number of nodes in the graph. \\
+\hline
+{\em path} & A reference to a vector that will store the approximated path. The path will start and end at node 0. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The total minimum distance of the approximated \doxylink{classTSP}{TSP} tour.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O(V + E), where V is the number of vertices and E is the number of edges. This is due to the combination of Prim\textquotesingle{}s algorithm and the DFS traversal. 
+\end{DoxyNote}
+\Hypertarget{classTSP_a1790e66b978d53c5443ae997ba483988}\index{TSP@{TSP}!tsp\_greedy@{tsp\_greedy}}
+\index{tsp\_greedy@{tsp\_greedy}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{tsp\_greedy()}{tsp\_greedy()}}
+{\footnotesize\ttfamily \label{classTSP_a1790e66b978d53c5443ae997ba483988} 
+double TSP\+::tsp\+\_\+greedy (\begin{DoxyParamCaption}\item[{std\+::vector$<$ std\+::vector$<$ double $>$ $>$}]{dists}{, }\item[{unsigned int}]{n}{, }\item[{std\+::vector$<$ unsigned int $>$ \&}]{path}{}\end{DoxyParamCaption})}
+
+
+
+Implements a greedy heuristic algorithm for the Traveling Salesman Problem (\doxylink{classTSP}{TSP}). 
+
+This function uses a greedy approach to solve the \doxylink{classTSP}{TSP}, starting and ending the tour at the node with the zero-\/identifier label. The emphasis is on efficiency, making it feasible even for large graphs. The algorithm repeatedly selects the nearest unvisited node until all nodes are visited, forming a tour.
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Initialize the total distance sum to 0.
+\item Mark the starting node (node 0) as visited and add it to the current path.
+\item While the current path does not include all nodes\+:
+\begin{DoxyItemize}
+\item Find the nearest unvisited node from the current node.
+\item If a direct edge exists, use its distance. Otherwise, compute the Haversine distance.
+\item Update the total distance sum.
+\item Mark the nearest unvisited node as visited and add it to the current path.
+\item Move to the nearest unvisited node.
+\end{DoxyItemize}
+\item After all nodes are visited, return to the starting node (node 0).
+\item Update the total distance sum with the distance from the last visited node back to node 0.
+\item Clear the input path and populate it with the nodes in the order they were visited.
+\item Return the total distance of the tour.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em dists} & A 2D vector containing the distances between nodes. {\ttfamily dists\mbox{[}i\mbox{]}\mbox{[}j\mbox{]}} represents the distance from node {\ttfamily i} to node {\ttfamily j}. \\
+\hline
+{\em n} & The total number of nodes in the graph. \\
+\hline
+{\em path} & A reference to a vector that will store the greedy approximated path. The path will start and end at node 0. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The total distance of the approximated \doxylink{classTSP}{TSP} tour using the greedy heuristic.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O(n\texorpdfstring{$^\wedge$}{\string^}2 \texorpdfstring{$\ast$}{*} log2(2)), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node. 
+\end{DoxyNote}
+\Hypertarget{classTSP_a3252427daf3c58240669874cbd0ee43b}\index{TSP@{TSP}!tsp\_incomplete@{tsp\_incomplete}}
+\index{tsp\_incomplete@{tsp\_incomplete}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{tsp\_incomplete()}{tsp\_incomplete()}}
+{\footnotesize\ttfamily \label{classTSP_a3252427daf3c58240669874cbd0ee43b} 
+double TSP\+::tsp\+\_\+incomplete (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classVertex}{Vertex}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{std\+::vector$<$ std\+::vector$<$ double $>$ $>$}]{dists}{, }\item[{unsigned int}]{n}{, }\item[{std\+::vector$<$ unsigned int $>$ \&}]{path}{}\end{DoxyParamCaption})}
+
+
+
+Approximates the solution to the Traveling Salesman Problem (\doxylink{classTSP}{TSP}) for graphs that are not fully connected. 
+
+This function implements a heuristic approach to solve the \doxylink{classTSP}{TSP} even in graphs that are not guaranteed to be fully connected. The algorithm ensures that it provides a solution starting from a given source node by ignoring the nodes that prevent the tour from returning to the origin \doxylink{classNode}{Node}.
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Initialize the total distance sum to 0 and set the starting node (source) as visited.
+\item Add the starting node to the current path.
+\item While not all nodes have been visited\+:
+\begin{DoxyItemize}
+\item Find the nearest unvisited node from the current node.
+\item If no direct edge exists, compute the Haversine distance.
+\item Update the total distance sum.
+\item Mark the nearest unvisited node as visited and add it to the current path.
+\item Move to the nearest unvisited node.
+\end{DoxyItemize}
+\item If the last visited node cannot directly return to the starting node, backtrack until a node that can is found.
+\item Update the total distance sum with the distance from the last visited node back to the starting node.
+\item Clear the input path and populate it with the nodes in the order they were visited.
+\item Return the total distance of the approximated \doxylink{classTSP}{TSP} tour.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em src} & A pointer to the starting Vertex$<$\+Node$>$. \\
+\hline
+{\em dists} & A 2D vector containing the distances between nodes. {\ttfamily dists\mbox{[}i\mbox{]}\mbox{[}j\mbox{]}} represents the distance from node {\ttfamily i} to node {\ttfamily j}. \\
+\hline
+{\em n} & The total number of nodes in the graph. \\
+\hline
+{\em path} & A reference to a vector that will store the approximated path. The path will start and end at the source node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The total distance of the approximated \doxylink{classTSP}{TSP} tour. If no valid tour is found, it returns the distance of the incomplete tour.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O(n\texorpdfstring{$^\wedge$}{\string^}2 \texorpdfstring{$\ast$}{*} log2(n)), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node. 
+\end{DoxyNote}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classTSP_ad6aa54b59236d74e3f0ce7599a2ea9db}\index{TSP@{TSP}!network@{network}}
+\index{network@{network}!TSP@{TSP}}
+\doxysubsubsection{\texorpdfstring{network}{network}}
+{\footnotesize\ttfamily \label{classTSP_ad6aa54b59236d74e3f0ce7599a2ea9db} 
+\mbox{\hyperlink{classGraph}{Graph}}$<$\mbox{\hyperlink{classNode}{Node}}$>$\texorpdfstring{$\ast$}{*} TSP\+::network\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+inc/\mbox{\hyperlink{TSP_8hpp}{TSP.\+hpp}}\item 
+src/\mbox{\hyperlink{TSP_8cpp}{TSP.\+cpp}}\end{DoxyCompactItemize}

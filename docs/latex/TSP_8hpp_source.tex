@@ -1,0 +1,47 @@
+\doxysection{TSP.\+hpp}
+\hypertarget{TSP_8hpp_source}{}\label{TSP_8hpp_source}\index{inc/TSP.hpp@{inc/TSP.hpp}}
+\mbox{\hyperlink{TSP_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TSP\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TSP\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Graph_8hpp}{Graph.hpp}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Node_8hpp}{Node.hpp}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Utils_8hpp}{Utils.hpp}}"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <filesystem>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <climits>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <set>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <stack>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classTSP}{TSP}}}
+\DoxyCodeLine{00019\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{classTSP_a707519a097c28e52aebedc6132650e79}{TSP}}();}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{classTSP_ac6e974417292be8347c6a0d5eca26ac7}{TSP}}(\textcolor{keyword}{const}\ std::string\ \&graph\_filename);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{classTSP_af41049bf8a34de238b1afee09fd87837}{TSP}}(\textcolor{keyword}{const}\ std::string\ \&nodes\_filename,\ \textcolor{keyword}{const}\ std::string\ \&edges\_filename);}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00058\ \ \ \ \ \mbox{\hyperlink{classTSP_a3903da22a895eb4f979dc8002f9251f6}{TSP}}(\textcolor{keyword}{const}\ std::string\ \&nodes\_filename,\ \textcolor{keyword}{const}\ std::string\ \&edges\_filename,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \&n);}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00063\ \ \ \ \ \mbox{\hyperlink{classTSP_a6889d4d8f514c1a6e8474012b449b057}{\string~TSP}}();}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00069\ \ \ \ \ \mbox{\hyperlink{classGraph}{Graph<Node>}}\ *\mbox{\hyperlink{classTSP_a9008629b36d886388600f4f132214cce}{getNetworkGraph}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00093\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classTSP_a67897d21f5dff80693d275b6caccca5c}{backtracking}}(std::vector<std::vector<double>>\ dists,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ std::vector<unsigned\ int>\ \&path);}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00124\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classTSP_ad5d631a4a3cbd4b989867fc6a9cb7eb8}{t\_Approximation}}(std::vector<std::vector<double>>\ dists,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ std::vector<unsigned\ int>\ \&path);}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00154\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classTSP_a1790e66b978d53c5443ae997ba483988}{tsp\_greedy}}(std::vector<std::vector<double>>\ dists,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ std::vector<unsigned\ int>\ \&path);}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00185\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classTSP_a3252427daf3c58240669874cbd0ee43b}{tsp\_incomplete}}(\mbox{\hyperlink{classVertex}{Vertex<Node>}}\ *src,\ std::vector<std::vector<double>>\ dists,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ std::vector<unsigned\ int>\ \&path);}
+\DoxyCodeLine{00186\ }
+\DoxyCodeLine{00187\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00188\ \ \ \ \ \mbox{\hyperlink{classGraph}{Graph<Node>}}\ *\mbox{\hyperlink{classTSP_ad6aa54b59236d74e3f0ce7599a2ea9db}{network}};\ \textcolor{comment}{//**<\ The\ network\ Graph\ */}}
+\DoxyCodeLine{00189\ \};}
+\DoxyCodeLine{00190\ }
+\DoxyCodeLine{00191\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ TSP\_HPP}}
+
+\end{DoxyCode}

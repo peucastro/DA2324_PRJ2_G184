@@ -1,0 +1,232 @@
+\doxysection{Node Class Reference}
+\hypertarget{classNode}{}\label{classNode}\index{Node@{Node}}
+
+
+Represents a node in a network.  
+
+
+
+
+{\ttfamily \#include $<$Node.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classNode_ad7a34779cad45d997bfd6d3d8043c75f}{Node}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classNode_adb5b2d9a50276fdc7aee0b67fdfad42c}{Node}} (const unsigned int \&\mbox{\hyperlink{classNode_adb90577d9d796c4ccbccf41ce2efc6c9}{id}}, const double \&\mbox{\hyperlink{classNode_a18e537ee3be0b0f494e54d19486b532b}{latitude}}, const double \&\mbox{\hyperlink{classNode_af1772ed9e687d1e230f21c8fdf955ee9}{longitude}})
+\item 
+\mbox{\hyperlink{classNode_a9ebe4fb089d83d7a3ac45886549f2fd3}{Node}} (const unsigned int \&\mbox{\hyperlink{classNode_adb90577d9d796c4ccbccf41ce2efc6c9}{id}}, const std\+::string \&\mbox{\hyperlink{classNode_ac7e124dc5b232b520894171525ed6d25}{label}}, const double \&\mbox{\hyperlink{classNode_a18e537ee3be0b0f494e54d19486b532b}{latitude}}, const double \&\mbox{\hyperlink{classNode_af1772ed9e687d1e230f21c8fdf955ee9}{longitude}})
+\item 
+\mbox{\hyperlink{classNode_a2ca2ad114ff6435ddd8531646b0d0ca1}{Node}} (const unsigned int \&\mbox{\hyperlink{classNode_adb90577d9d796c4ccbccf41ce2efc6c9}{id}})
+\begin{DoxyCompactList}\small\item\em Constructor to find vertices. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{classNode_af9b4c1c72ce14b69f5e99deb4440f489}{get\+Id}} () const
+\begin{DoxyCompactList}\small\item\em Get the id associated with the node. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classNode_afd716dca64a37835a2e221b7ebe1979b}{get\+Label}} () const
+\begin{DoxyCompactList}\small\item\em Get the label associated with the node. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classNode_a6a76240688eddc8a2942618074e28c92}{get\+Latitude}} () const
+\begin{DoxyCompactList}\small\item\em Get the latitude associated with the node. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classNode_ad4a79ebbcca46dae4638ffbe4d732399}{get\+Longitude}} () const
+\begin{DoxyCompactList}\small\item\em Get the longitude associated with the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classNode_a1e6ee952ec37a5e01134cb6c4d88c873}{operator==}} (const \mbox{\hyperlink{classNode}{Node}} \&other)
+\begin{DoxyCompactList}\small\item\em Overloaded equality operator. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classNode_acbf4c424e4e58ae45491583204bd80ce}{operator$<$}} (const \mbox{\hyperlink{classNode}{Node}} \&other) const
+\begin{DoxyCompactList}\small\item\em Overloaded less than operator. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{classNode_adb90577d9d796c4ccbccf41ce2efc6c9}{id}}
+\item 
+std\+::string \mbox{\hyperlink{classNode_ac7e124dc5b232b520894171525ed6d25}{label}}
+\item 
+double \mbox{\hyperlink{classNode_a18e537ee3be0b0f494e54d19486b532b}{latitude}}
+\item 
+double \mbox{\hyperlink{classNode_af1772ed9e687d1e230f21c8fdf955ee9}{longitude}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a node in a network. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classNode_ad7a34779cad45d997bfd6d3d8043c75f}\index{Node@{Node}!Node@{Node}}
+\index{Node@{Node}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{Node()}{Node()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily \label{classNode_ad7a34779cad45d997bfd6d3d8043c75f} 
+Node\+::\+Node (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Default constructor. 
+
+\Hypertarget{classNode_adb5b2d9a50276fdc7aee0b67fdfad42c}\index{Node@{Node}!Node@{Node}}
+\index{Node@{Node}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{Node()}{Node()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily \label{classNode_adb5b2d9a50276fdc7aee0b67fdfad42c} 
+Node\+::\+Node (\begin{DoxyParamCaption}\item[{const unsigned int \&}]{id}{, }\item[{const double \&}]{latitude}{, }\item[{const double \&}]{longitude}{}\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The id of the node. \\
+\hline
+{\em latitude} & The latitude of the node. \\
+\hline
+{\em longitude} & The longitude of the node. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classNode_a9ebe4fb089d83d7a3ac45886549f2fd3}\index{Node@{Node}!Node@{Node}}
+\index{Node@{Node}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{Node()}{Node()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily \label{classNode_a9ebe4fb089d83d7a3ac45886549f2fd3} 
+Node\+::\+Node (\begin{DoxyParamCaption}\item[{const unsigned int \&}]{id}{, }\item[{const std\+::string \&}]{label}{, }\item[{const double \&}]{latitude}{, }\item[{const double \&}]{longitude}{}\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The id of the node. \\
+\hline
+{\em label} & The name of the node. \\
+\hline
+{\em latitude} & The latitude of the node. \\
+\hline
+{\em longitude} & The longitude of the node. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classNode_a2ca2ad114ff6435ddd8531646b0d0ca1}\index{Node@{Node}!Node@{Node}}
+\index{Node@{Node}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{Node()}{Node()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily \label{classNode_a2ca2ad114ff6435ddd8531646b0d0ca1} 
+Node\+::\+Node (\begin{DoxyParamCaption}\item[{const unsigned int \&}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Constructor to find vertices. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The id associated with the node. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classNode_af9b4c1c72ce14b69f5e99deb4440f489}\index{Node@{Node}!getId@{getId}}
+\index{getId@{getId}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily \label{classNode_af9b4c1c72ce14b69f5e99deb4440f489} 
+unsigned int Node\+::get\+Id (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the id associated with the node. 
+
+\begin{DoxyReturn}{Returns}
+The id associated with the node. 
+\end{DoxyReturn}
+\Hypertarget{classNode_afd716dca64a37835a2e221b7ebe1979b}\index{Node@{Node}!getLabel@{getLabel}}
+\index{getLabel@{getLabel}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{getLabel()}{getLabel()}}
+{\footnotesize\ttfamily \label{classNode_afd716dca64a37835a2e221b7ebe1979b} 
+std\+::string Node\+::get\+Label (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the label associated with the node. 
+
+\begin{DoxyReturn}{Returns}
+The code associated with the node. 
+\end{DoxyReturn}
+\Hypertarget{classNode_a6a76240688eddc8a2942618074e28c92}\index{Node@{Node}!getLatitude@{getLatitude}}
+\index{getLatitude@{getLatitude}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{getLatitude()}{getLatitude()}}
+{\footnotesize\ttfamily \label{classNode_a6a76240688eddc8a2942618074e28c92} 
+double Node\+::get\+Latitude (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the latitude associated with the node. 
+
+\begin{DoxyReturn}{Returns}
+The latitude associated with the node. 
+\end{DoxyReturn}
+\Hypertarget{classNode_ad4a79ebbcca46dae4638ffbe4d732399}\index{Node@{Node}!getLongitude@{getLongitude}}
+\index{getLongitude@{getLongitude}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{getLongitude()}{getLongitude()}}
+{\footnotesize\ttfamily \label{classNode_ad4a79ebbcca46dae4638ffbe4d732399} 
+double Node\+::get\+Longitude (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the longitude associated with the node. 
+
+\begin{DoxyReturn}{Returns}
+The longitude associated with the node. 
+\end{DoxyReturn}
+\Hypertarget{classNode_acbf4c424e4e58ae45491583204bd80ce}\index{Node@{Node}!operator$<$@{operator$<$}}
+\index{operator$<$@{operator$<$}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{operator$<$()}{operator<()}}
+{\footnotesize\ttfamily \label{classNode_acbf4c424e4e58ae45491583204bd80ce} 
+bool Node\+::operator$<$ (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classNode}{Node}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Overloaded less than operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & The other node to compare. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the node id is less than the other one, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{classNode_a1e6ee952ec37a5e01134cb6c4d88c873}\index{Node@{Node}!operator==@{operator==}}
+\index{operator==@{operator==}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily \label{classNode_a1e6ee952ec37a5e01134cb6c4d88c873} 
+bool Node\+::operator== (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classNode}{Node}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Overloaded equality operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & The other node to compare. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the nodes ids are equal, false otherwise. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classNode_adb90577d9d796c4ccbccf41ce2efc6c9}\index{Node@{Node}!id@{id}}
+\index{id@{id}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily \label{classNode_adb90577d9d796c4ccbccf41ce2efc6c9} 
+unsigned int Node\+::id\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classNode_ac7e124dc5b232b520894171525ed6d25}\index{Node@{Node}!label@{label}}
+\index{label@{label}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{label}{label}}
+{\footnotesize\ttfamily \label{classNode_ac7e124dc5b232b520894171525ed6d25} 
+std\+::string Node\+::label\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classNode_a18e537ee3be0b0f494e54d19486b532b}\index{Node@{Node}!latitude@{latitude}}
+\index{latitude@{latitude}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{latitude}{latitude}}
+{\footnotesize\ttfamily \label{classNode_a18e537ee3be0b0f494e54d19486b532b} 
+double Node\+::latitude\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classNode_af1772ed9e687d1e230f21c8fdf955ee9}\index{Node@{Node}!longitude@{longitude}}
+\index{longitude@{longitude}!Node@{Node}}
+\doxysubsubsection{\texorpdfstring{longitude}{longitude}}
+{\footnotesize\ttfamily \label{classNode_af1772ed9e687d1e230f21c8fdf955ee9} 
+double Node\+::longitude\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+inc/\mbox{\hyperlink{Node_8hpp}{Node.\+hpp}}\item 
+src/\mbox{\hyperlink{Node_8cpp}{Node.\+cpp}}\end{DoxyCompactItemize}

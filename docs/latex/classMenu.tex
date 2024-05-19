@@ -1,0 +1,299 @@
+\doxysection{Menu Class Reference}
+\hypertarget{classMenu}{}\label{classMenu}\index{Menu@{Menu}}
+
+
+{\ttfamily \#include $<$Menu.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMenu_ad466dd83355124a6ed958430450bfe94}{Menu}} ()
+\item 
+std\+::string \mbox{\hyperlink{classMenu_ad1f72a0a3a1a07b5e7aedfb62ca88ed0}{upper\+Case}} (const std\+::string \&str)
+\item 
+void \mbox{\hyperlink{classMenu_aef9edee86d2ea460606361c92e061583}{main\+Menu}} ()
+\item 
+void \mbox{\hyperlink{classMenu_a03c553539620a55cccdbe8490a442c3c}{go\+Back\+Main\+Menu}} ()
+\item 
+void \mbox{\hyperlink{classMenu_a8cc733599a53dbf31e3086936e4cc70a}{backtracking\+Toy}} ()
+\item 
+void \mbox{\hyperlink{classMenu_aa8918c0cf26eec9cd395177a13627dda}{triangular\+Approximation\+Toy}} ()
+\item 
+void \mbox{\hyperlink{classMenu_a267a5024f00482319357adac1dde4d6e}{triangular\+Approximation\+Real\+World}} ()
+\item 
+void \mbox{\hyperlink{classMenu_aa475abcd1590094db5701417d6407fcc}{greedy\+Toy}} ()
+\item 
+void \mbox{\hyperlink{classMenu_a7647a87beafbf234226118461fbf4a59}{greedy\+Real\+World}} ()
+\item 
+void \mbox{\hyperlink{classMenu_ace2e06bba7d441a3f27168a009f5ec04}{incomplete\+Toy}} (unsigned int src)
+\item 
+void \mbox{\hyperlink{classMenu_a0b498daef23177200861cfa952f582f9}{incomplete\+Real\+World}} (unsigned int src)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTSP}{TSP}} \mbox{\hyperlink{classMenu_aa48c12c1301ed0e406e1381489b9852d}{tsp\+Network}}
+\item 
+bool \mbox{\hyperlink{classMenu_a357587c799a2dd258794f60892d6e1a8}{runned\+Backtracking\+Toy\+Flag}} = false
+\item 
+bool \mbox{\hyperlink{classMenu_a881092964cbc1fa6036c1f843c356bae}{runned\+Approx\+Toy\+Flag}}
+\item 
+bool \mbox{\hyperlink{classMenu_a4a8f723b17984e3b9000fecf77ca780b}{runned\+Approx\+Real\+World\+Flag}} = false
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a11b100e719943b0cb8604f69756e0233}{bt\+Shipping}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a22276319bf7feddb069b1274b2c9b07c}{bt\+Stadiums}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a98a428ea6426b0e37d76685fc0a4ac11}{bt\+Tourism}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_acaaf03e71547dacba46f77d4bf2d0b39}{approx\+Stadiums}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_aa0df27e8b4be05cbedc5dc0a6595be4d}{approx\+Tourism}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a28382fd395c0090686463a57fe930695}{approx\+Real1}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_afc7e0788ce09ed3ae9dd3826049f7fe6}{approx\+Real2}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a30132cb1b334eef8dd88b79e6cee48f2}{approx\+Real3}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a4399bcffd6dcf4dc94945b82b0fe1be8}{greedy\+Stadiums}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_aaa5490037b93283f9bb4e3f00ed6a057}{greedy\+Tourism}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_ae6664dc984c15df62fedbcd3a34edcee}{greedy\+Real1}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_ad07e63e6cd90d61cc96dc738c2ec2892}{greedy\+Real2}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a00e9c66d1e05d793c65e198977aeda13}{greedy\+Real3}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a475621e80777390529d8808398f89775}{incomplete\+Stadiums}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_af463e7b7ef107d4edbfb92c5628c4103}{incomplete\+Tourism}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a2e95990beec54ae383f3d5e831665fff}{incomplete\+Shipping}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_aa35f029418b599ee583e0f8c7f66588d}{incomplete\+Real1}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a5f72521ac2dcdc54c7e9a44f49ae599a}{incomplete\+Real2}}
+\item 
+std\+::pair$<$ double, std\+::chrono\+::microseconds $>$ \mbox{\hyperlink{classMenu_a529d77e2147f0813eb204970a7d787bd}{incomplete\+Real3}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMenu_ad466dd83355124a6ed958430450bfe94}\index{Menu@{Menu}!Menu@{Menu}}
+\index{Menu@{Menu}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{Menu()}{Menu()}}
+{\footnotesize\ttfamily \label{classMenu_ad466dd83355124a6ed958430450bfe94} 
+Menu\+::\+Menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMenu_a8cc733599a53dbf31e3086936e4cc70a}\index{Menu@{Menu}!backtrackingToy@{backtrackingToy}}
+\index{backtrackingToy@{backtrackingToy}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{backtrackingToy()}{backtrackingToy()}}
+{\footnotesize\ttfamily \label{classMenu_a8cc733599a53dbf31e3086936e4cc70a} 
+void Menu\+::backtracking\+Toy (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_a03c553539620a55cccdbe8490a442c3c}\index{Menu@{Menu}!goBackMainMenu@{goBackMainMenu}}
+\index{goBackMainMenu@{goBackMainMenu}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{goBackMainMenu()}{goBackMainMenu()}}
+{\footnotesize\ttfamily \label{classMenu_a03c553539620a55cccdbe8490a442c3c} 
+void Menu\+::go\+Back\+Main\+Menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_a7647a87beafbf234226118461fbf4a59}\index{Menu@{Menu}!greedyRealWorld@{greedyRealWorld}}
+\index{greedyRealWorld@{greedyRealWorld}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyRealWorld()}{greedyRealWorld()}}
+{\footnotesize\ttfamily \label{classMenu_a7647a87beafbf234226118461fbf4a59} 
+void Menu\+::greedy\+Real\+World (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_aa475abcd1590094db5701417d6407fcc}\index{Menu@{Menu}!greedyToy@{greedyToy}}
+\index{greedyToy@{greedyToy}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyToy()}{greedyToy()}}
+{\footnotesize\ttfamily \label{classMenu_aa475abcd1590094db5701417d6407fcc} 
+void Menu\+::greedy\+Toy (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_a0b498daef23177200861cfa952f582f9}\index{Menu@{Menu}!incompleteRealWorld@{incompleteRealWorld}}
+\index{incompleteRealWorld@{incompleteRealWorld}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteRealWorld()}{incompleteRealWorld()}}
+{\footnotesize\ttfamily \label{classMenu_a0b498daef23177200861cfa952f582f9} 
+void Menu\+::incomplete\+Real\+World (\begin{DoxyParamCaption}\item[{unsigned int}]{src}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_ace2e06bba7d441a3f27168a009f5ec04}\index{Menu@{Menu}!incompleteToy@{incompleteToy}}
+\index{incompleteToy@{incompleteToy}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteToy()}{incompleteToy()}}
+{\footnotesize\ttfamily \label{classMenu_ace2e06bba7d441a3f27168a009f5ec04} 
+void Menu\+::incomplete\+Toy (\begin{DoxyParamCaption}\item[{unsigned int}]{src}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_aef9edee86d2ea460606361c92e061583}\index{Menu@{Menu}!mainMenu@{mainMenu}}
+\index{mainMenu@{mainMenu}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{mainMenu()}{mainMenu()}}
+{\footnotesize\ttfamily \label{classMenu_aef9edee86d2ea460606361c92e061583} 
+void Menu\+::main\+Menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_a267a5024f00482319357adac1dde4d6e}\index{Menu@{Menu}!triangularApproximationRealWorld@{triangularApproximationRealWorld}}
+\index{triangularApproximationRealWorld@{triangularApproximationRealWorld}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{triangularApproximationRealWorld()}{triangularApproximationRealWorld()}}
+{\footnotesize\ttfamily \label{classMenu_a267a5024f00482319357adac1dde4d6e} 
+void Menu\+::triangular\+Approximation\+Real\+World (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_aa8918c0cf26eec9cd395177a13627dda}\index{Menu@{Menu}!triangularApproximationToy@{triangularApproximationToy}}
+\index{triangularApproximationToy@{triangularApproximationToy}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{triangularApproximationToy()}{triangularApproximationToy()}}
+{\footnotesize\ttfamily \label{classMenu_aa8918c0cf26eec9cd395177a13627dda} 
+void Menu\+::triangular\+Approximation\+Toy (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{classMenu_ad1f72a0a3a1a07b5e7aedfb62ca88ed0}\index{Menu@{Menu}!upperCase@{upperCase}}
+\index{upperCase@{upperCase}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{upperCase()}{upperCase()}}
+{\footnotesize\ttfamily \label{classMenu_ad1f72a0a3a1a07b5e7aedfb62ca88ed0} 
+std\+::string Menu\+::upper\+Case (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{str}{}\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classMenu_a28382fd395c0090686463a57fe930695}\index{Menu@{Menu}!approxReal1@{approxReal1}}
+\index{approxReal1@{approxReal1}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{approxReal1}{approxReal1}}
+{\footnotesize\ttfamily \label{classMenu_a28382fd395c0090686463a57fe930695} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::approx\+Real1\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_afc7e0788ce09ed3ae9dd3826049f7fe6}\index{Menu@{Menu}!approxReal2@{approxReal2}}
+\index{approxReal2@{approxReal2}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{approxReal2}{approxReal2}}
+{\footnotesize\ttfamily \label{classMenu_afc7e0788ce09ed3ae9dd3826049f7fe6} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::approx\+Real2\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a30132cb1b334eef8dd88b79e6cee48f2}\index{Menu@{Menu}!approxReal3@{approxReal3}}
+\index{approxReal3@{approxReal3}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{approxReal3}{approxReal3}}
+{\footnotesize\ttfamily \label{classMenu_a30132cb1b334eef8dd88b79e6cee48f2} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::approx\+Real3\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_acaaf03e71547dacba46f77d4bf2d0b39}\index{Menu@{Menu}!approxStadiums@{approxStadiums}}
+\index{approxStadiums@{approxStadiums}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{approxStadiums}{approxStadiums}}
+{\footnotesize\ttfamily \label{classMenu_acaaf03e71547dacba46f77d4bf2d0b39} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::approx\+Stadiums\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_aa0df27e8b4be05cbedc5dc0a6595be4d}\index{Menu@{Menu}!approxTourism@{approxTourism}}
+\index{approxTourism@{approxTourism}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{approxTourism}{approxTourism}}
+{\footnotesize\ttfamily \label{classMenu_aa0df27e8b4be05cbedc5dc0a6595be4d} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::approx\+Tourism\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a11b100e719943b0cb8604f69756e0233}\index{Menu@{Menu}!btShipping@{btShipping}}
+\index{btShipping@{btShipping}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{btShipping}{btShipping}}
+{\footnotesize\ttfamily \label{classMenu_a11b100e719943b0cb8604f69756e0233} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::bt\+Shipping\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a22276319bf7feddb069b1274b2c9b07c}\index{Menu@{Menu}!btStadiums@{btStadiums}}
+\index{btStadiums@{btStadiums}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{btStadiums}{btStadiums}}
+{\footnotesize\ttfamily \label{classMenu_a22276319bf7feddb069b1274b2c9b07c} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::bt\+Stadiums\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a98a428ea6426b0e37d76685fc0a4ac11}\index{Menu@{Menu}!btTourism@{btTourism}}
+\index{btTourism@{btTourism}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{btTourism}{btTourism}}
+{\footnotesize\ttfamily \label{classMenu_a98a428ea6426b0e37d76685fc0a4ac11} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::bt\+Tourism\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_ae6664dc984c15df62fedbcd3a34edcee}\index{Menu@{Menu}!greedyReal1@{greedyReal1}}
+\index{greedyReal1@{greedyReal1}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyReal1}{greedyReal1}}
+{\footnotesize\ttfamily \label{classMenu_ae6664dc984c15df62fedbcd3a34edcee} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::greedy\+Real1\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_ad07e63e6cd90d61cc96dc738c2ec2892}\index{Menu@{Menu}!greedyReal2@{greedyReal2}}
+\index{greedyReal2@{greedyReal2}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyReal2}{greedyReal2}}
+{\footnotesize\ttfamily \label{classMenu_ad07e63e6cd90d61cc96dc738c2ec2892} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::greedy\+Real2\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a00e9c66d1e05d793c65e198977aeda13}\index{Menu@{Menu}!greedyReal3@{greedyReal3}}
+\index{greedyReal3@{greedyReal3}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyReal3}{greedyReal3}}
+{\footnotesize\ttfamily \label{classMenu_a00e9c66d1e05d793c65e198977aeda13} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::greedy\+Real3\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a4399bcffd6dcf4dc94945b82b0fe1be8}\index{Menu@{Menu}!greedyStadiums@{greedyStadiums}}
+\index{greedyStadiums@{greedyStadiums}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyStadiums}{greedyStadiums}}
+{\footnotesize\ttfamily \label{classMenu_a4399bcffd6dcf4dc94945b82b0fe1be8} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::greedy\+Stadiums\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_aaa5490037b93283f9bb4e3f00ed6a057}\index{Menu@{Menu}!greedyTourism@{greedyTourism}}
+\index{greedyTourism@{greedyTourism}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{greedyTourism}{greedyTourism}}
+{\footnotesize\ttfamily \label{classMenu_aaa5490037b93283f9bb4e3f00ed6a057} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::greedy\+Tourism\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_aa35f029418b599ee583e0f8c7f66588d}\index{Menu@{Menu}!incompleteReal1@{incompleteReal1}}
+\index{incompleteReal1@{incompleteReal1}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteReal1}{incompleteReal1}}
+{\footnotesize\ttfamily \label{classMenu_aa35f029418b599ee583e0f8c7f66588d} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::incomplete\+Real1\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a5f72521ac2dcdc54c7e9a44f49ae599a}\index{Menu@{Menu}!incompleteReal2@{incompleteReal2}}
+\index{incompleteReal2@{incompleteReal2}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteReal2}{incompleteReal2}}
+{\footnotesize\ttfamily \label{classMenu_a5f72521ac2dcdc54c7e9a44f49ae599a} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::incomplete\+Real2\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a529d77e2147f0813eb204970a7d787bd}\index{Menu@{Menu}!incompleteReal3@{incompleteReal3}}
+\index{incompleteReal3@{incompleteReal3}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteReal3}{incompleteReal3}}
+{\footnotesize\ttfamily \label{classMenu_a529d77e2147f0813eb204970a7d787bd} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::incomplete\+Real3\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a2e95990beec54ae383f3d5e831665fff}\index{Menu@{Menu}!incompleteShipping@{incompleteShipping}}
+\index{incompleteShipping@{incompleteShipping}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteShipping}{incompleteShipping}}
+{\footnotesize\ttfamily \label{classMenu_a2e95990beec54ae383f3d5e831665fff} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::incomplete\+Shipping\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a475621e80777390529d8808398f89775}\index{Menu@{Menu}!incompleteStadiums@{incompleteStadiums}}
+\index{incompleteStadiums@{incompleteStadiums}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteStadiums}{incompleteStadiums}}
+{\footnotesize\ttfamily \label{classMenu_a475621e80777390529d8808398f89775} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::incomplete\+Stadiums\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_af463e7b7ef107d4edbfb92c5628c4103}\index{Menu@{Menu}!incompleteTourism@{incompleteTourism}}
+\index{incompleteTourism@{incompleteTourism}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{incompleteTourism}{incompleteTourism}}
+{\footnotesize\ttfamily \label{classMenu_af463e7b7ef107d4edbfb92c5628c4103} 
+std\+::pair$<$double, std\+::chrono\+::microseconds$>$ Menu\+::incomplete\+Tourism\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a4a8f723b17984e3b9000fecf77ca780b}\index{Menu@{Menu}!runnedApproxRealWorldFlag@{runnedApproxRealWorldFlag}}
+\index{runnedApproxRealWorldFlag@{runnedApproxRealWorldFlag}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{runnedApproxRealWorldFlag}{runnedApproxRealWorldFlag}}
+{\footnotesize\ttfamily \label{classMenu_a4a8f723b17984e3b9000fecf77ca780b} 
+bool Menu\+::runned\+Approx\+Real\+World\+Flag = false\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a881092964cbc1fa6036c1f843c356bae}\index{Menu@{Menu}!runnedApproxToyFlag@{runnedApproxToyFlag}}
+\index{runnedApproxToyFlag@{runnedApproxToyFlag}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{runnedApproxToyFlag}{runnedApproxToyFlag}}
+{\footnotesize\ttfamily \label{classMenu_a881092964cbc1fa6036c1f843c356bae} 
+bool Menu\+::runned\+Approx\+Toy\+Flag\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_a357587c799a2dd258794f60892d6e1a8}\index{Menu@{Menu}!runnedBacktrackingToyFlag@{runnedBacktrackingToyFlag}}
+\index{runnedBacktrackingToyFlag@{runnedBacktrackingToyFlag}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{runnedBacktrackingToyFlag}{runnedBacktrackingToyFlag}}
+{\footnotesize\ttfamily \label{classMenu_a357587c799a2dd258794f60892d6e1a8} 
+bool Menu\+::runned\+Backtracking\+Toy\+Flag = false\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classMenu_aa48c12c1301ed0e406e1381489b9852d}\index{Menu@{Menu}!tspNetwork@{tspNetwork}}
+\index{tspNetwork@{tspNetwork}!Menu@{Menu}}
+\doxysubsubsection{\texorpdfstring{tspNetwork}{tspNetwork}}
+{\footnotesize\ttfamily \label{classMenu_aa48c12c1301ed0e406e1381489b9852d} 
+\mbox{\hyperlink{classTSP}{TSP}} Menu\+::tsp\+Network\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+inc/\mbox{\hyperlink{Menu_8hpp}{Menu.\+hpp}}\item 
+src/\mbox{\hyperlink{Menu_8cpp}{Menu.\+cpp}}\end{DoxyCompactItemize}

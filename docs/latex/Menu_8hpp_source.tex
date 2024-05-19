@@ -1,0 +1,48 @@
+\doxysection{Menu.\+hpp}
+\hypertarget{Menu_8hpp_source}{}\label{Menu_8hpp_source}\index{inc/Menu.hpp@{inc/Menu.hpp}}
+\mbox{\hyperlink{Menu_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MENU\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MENU\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{TSP_8hpp}{TSP.hpp}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <chrono>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMenu}{Menu}}}
+\DoxyCodeLine{00008\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \mbox{\hyperlink{classMenu_ad466dd83355124a6ed958430450bfe94}{Menu}}();}
+\DoxyCodeLine{00011\ \ \ \ \ std::string\ \mbox{\hyperlink{classMenu_ad1f72a0a3a1a07b5e7aedfb62ca88ed0}{upperCase}}(\textcolor{keyword}{const}\ std::string\ \&str);}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_aef9edee86d2ea460606361c92e061583}{mainMenu}}();}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_a03c553539620a55cccdbe8490a442c3c}{goBackMainMenu}}();}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_a8cc733599a53dbf31e3086936e4cc70a}{backtrackingToy}}();}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_aa8918c0cf26eec9cd395177a13627dda}{triangularApproximationToy}}();}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_a267a5024f00482319357adac1dde4d6e}{triangularApproximationRealWorld}}();}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_aa475abcd1590094db5701417d6407fcc}{greedyToy}}();}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_a7647a87beafbf234226118461fbf4a59}{greedyRealWorld}}();}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_ace2e06bba7d441a3f27168a009f5ec04}{incompleteToy}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ src);}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMenu_a0b498daef23177200861cfa952f582f9}{incompleteRealWorld}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ src);}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{classTSP}{TSP}}\ \mbox{\hyperlink{classMenu_aa48c12c1301ed0e406e1381489b9852d}{tspNetwork}};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classMenu_a357587c799a2dd258794f60892d6e1a8}{runnedBacktrackingToyFlag}}\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classMenu_a881092964cbc1fa6036c1f843c356bae}{runnedApproxToyFlag}},\ \mbox{\hyperlink{classMenu_a4a8f723b17984e3b9000fecf77ca780b}{runnedApproxRealWorldFlag}}\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_a11b100e719943b0cb8604f69756e0233}{btShipping}},\ \mbox{\hyperlink{classMenu_a22276319bf7feddb069b1274b2c9b07c}{btStadiums}},\ \mbox{\hyperlink{classMenu_a98a428ea6426b0e37d76685fc0a4ac11}{btTourism}};}
+\DoxyCodeLine{00029\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_acaaf03e71547dacba46f77d4bf2d0b39}{approxStadiums}},\ \mbox{\hyperlink{classMenu_aa0df27e8b4be05cbedc5dc0a6595be4d}{approxTourism}};}
+\DoxyCodeLine{00030\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_a28382fd395c0090686463a57fe930695}{approxReal1}},\ \mbox{\hyperlink{classMenu_afc7e0788ce09ed3ae9dd3826049f7fe6}{approxReal2}},\ \mbox{\hyperlink{classMenu_a30132cb1b334eef8dd88b79e6cee48f2}{approxReal3}};}
+\DoxyCodeLine{00031\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_a4399bcffd6dcf4dc94945b82b0fe1be8}{greedyStadiums}},\ \mbox{\hyperlink{classMenu_aaa5490037b93283f9bb4e3f00ed6a057}{greedyTourism}};}
+\DoxyCodeLine{00032\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_ae6664dc984c15df62fedbcd3a34edcee}{greedyReal1}},\ \mbox{\hyperlink{classMenu_ad07e63e6cd90d61cc96dc738c2ec2892}{greedyReal2}},\ \mbox{\hyperlink{classMenu_a00e9c66d1e05d793c65e198977aeda13}{greedyReal3}};}
+\DoxyCodeLine{00033\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_a475621e80777390529d8808398f89775}{incompleteStadiums}},\ \mbox{\hyperlink{classMenu_af463e7b7ef107d4edbfb92c5628c4103}{incompleteTourism}},\ \mbox{\hyperlink{classMenu_a2e95990beec54ae383f3d5e831665fff}{incompleteShipping}};}
+\DoxyCodeLine{00034\ \ \ \ \ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{classMenu_aa35f029418b599ee583e0f8c7f66588d}{incompleteReal1}},\ \mbox{\hyperlink{classMenu_a5f72521ac2dcdc54c7e9a44f49ae599a}{incompleteReal2}},\ \mbox{\hyperlink{classMenu_a529d77e2147f0813eb204970a7d787bd}{incompleteReal3}};}
+\DoxyCodeLine{00035\ \};}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{Menu_8hpp_a047ce2b5ec46d89540b94d5a7a25d9be}{printBtMenu}}(\mbox{\hyperlink{classTSP}{TSP}}\ \&tsp);}
+\DoxyCodeLine{00038\ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{Menu_8hpp_a9116da5c674ed252b9442c5c03b8d022}{printApproxMenu}}(\mbox{\hyperlink{classTSP}{TSP}}\ \&tsp,\ \textcolor{keywordtype}{bool}\ showPath);}
+\DoxyCodeLine{00039\ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{Menu_8hpp_a75e5f761a9bfaf2a9072fbf1ff3e0a0c}{printGreedyMenu}}(\mbox{\hyperlink{classTSP}{TSP}}\ \&tsp,\ \textcolor{keywordtype}{bool}\ showPath);}
+\DoxyCodeLine{00040\ std::pair<double,\ std::chrono::microseconds>\ \mbox{\hyperlink{Menu_8hpp_a0de14d0cfd08c97afcf70c231741adea}{printIncompleteMenu}}(\mbox{\hyperlink{classTSP}{TSP}}\ \&tsp,\ \mbox{\hyperlink{classVertex}{Vertex<Node>}}*\ src,\ \textcolor{keywordtype}{bool}\ showPath);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MENU\_HPP}}
+
+\end{DoxyCode}

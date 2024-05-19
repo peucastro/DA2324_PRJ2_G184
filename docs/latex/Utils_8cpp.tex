@@ -1,0 +1,136 @@
+\doxysection{src/\+Utils.cpp File Reference}
+\hypertarget{Utils_8cpp}{}\label{Utils_8cpp}\index{src/Utils.cpp@{src/Utils.cpp}}
+{\ttfamily \#include "{}../inc/\+Utils.\+hpp"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+vector$<$ vector$<$ double $>$ $>$ \mbox{\hyperlink{Utils_8cpp_a0daa2023aa914a33dfeccc0b88190dc0}{create\+Adjacency\+Matrix}} (const \mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*}g)
+\begin{DoxyCompactList}\small\item\em Creates an adjacency matrix for a given graph. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{Utils_8cpp_a0d20e28cf77b0d413213b3c62a74ce95}{tsp\+Rec}} (vector$<$ vector$<$ double $>$ $>$ dists, unsigned int n, unsigned int curI, double cur\+Dist, vector$<$ unsigned int $>$ cur\+Path, double \&min\+Dist, vector$<$ unsigned int $>$ \&path)
+\item 
+double \mbox{\hyperlink{Utils_8cpp_ae8b1f9c1793fb1626fb141b9fdf126e2}{haversine\+Distance}} (double lat1, double lon1, double lat2, double lon2)
+\begin{DoxyCompactList}\small\item\em Calculates the Haversine distance between two geographical points. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{Utils_8cpp_af6bbc14ada77b2687c78f486b4d6961d}{prim}} (\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*}g)
+\begin{DoxyCompactList}\small\item\em Computes the Minimum Spanning Tree (MST) of a graph using Prim\textquotesingle{}s algorithm. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{Utils_8cpp_a0daa2023aa914a33dfeccc0b88190dc0}\index{Utils.cpp@{Utils.cpp}!createAdjacencyMatrix@{createAdjacencyMatrix}}
+\index{createAdjacencyMatrix@{createAdjacencyMatrix}!Utils.cpp@{Utils.cpp}}
+\doxysubsubsection{\texorpdfstring{createAdjacencyMatrix()}{createAdjacencyMatrix()}}
+{\footnotesize\ttfamily \label{Utils_8cpp_a0daa2023aa914a33dfeccc0b88190dc0} 
+vector$<$ vector$<$ double $>$ $>$ create\+Adjacency\+Matrix (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*}}]{g}{}\end{DoxyParamCaption})}
+
+
+
+Creates an adjacency matrix for a given graph. 
+
+This function constructs an adjacency matrix representation of the input graph. The adjacency matrix is a 2D vector where the element at position (i, j) represents the distance from node i to node j. If there is no direct edge between node i and node j, the distance is set to infinity (INF).
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Initialize a 2D vector {\ttfamily adj\+Matrix} with dimensions equal to the number of vertices in the graph. Set all elements to infinity (INF) to indicate no direct edges initially.
+\item Iterate through all vertices in the graph.
+\item For each vertex, iterate through its adjacent edges.
+\item For each edge, update the corresponding element in the adjacency matrix with the edge\textquotesingle{}s distance.
+\item Return the populated adjacency matrix.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em g} & A pointer to the graph object. The graph is assumed to have methods {\ttfamily get\+Num\+Vertex}, {\ttfamily get\+Vertex\+Set}, and the vertex and edge classes are assumed to have methods {\ttfamily get\+Adj}, {\ttfamily get\+Info}, {\ttfamily get\+Id}, {\ttfamily get\+Dest}, and {\ttfamily get\+Distance}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A 2D vector representing the adjacency matrix of the graph. {\ttfamily adj\+Matrix\mbox{[}i\mbox{]}\mbox{[}j\mbox{]}} will contain the distance from node i to node j.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O(V + E), where V is the number of vertices and E is the number of edges in the graph. This is because each vertex and each edge is visited exactly once during the construction of the adjacency matrix. 
+\end{DoxyNote}
+\Hypertarget{Utils_8cpp_ae8b1f9c1793fb1626fb141b9fdf126e2}\index{Utils.cpp@{Utils.cpp}!haversineDistance@{haversineDistance}}
+\index{haversineDistance@{haversineDistance}!Utils.cpp@{Utils.cpp}}
+\doxysubsubsection{\texorpdfstring{haversineDistance()}{haversineDistance()}}
+{\footnotesize\ttfamily \label{Utils_8cpp_ae8b1f9c1793fb1626fb141b9fdf126e2} 
+double haversine\+Distance (\begin{DoxyParamCaption}\item[{double}]{lat1}{, }\item[{double}]{lon1}{, }\item[{double}]{lat2}{, }\item[{double}]{lon2}{}\end{DoxyParamCaption})}
+
+
+
+Calculates the Haversine distance between two geographical points. 
+
+This function computes the Haversine distance, which is the shortest distance over the earth\textquotesingle{}s surface between two points specified by their latitude and longitude. The formula accounts for the spherical shape of the Earth.
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Convert the latitude and longitude values from degrees to radians.
+\item Compute the differences in latitude and longitude.
+\item Apply the Haversine formula to calculate the distance.
+\item Return the distance in kilometers.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em lat1} & Latitude of the first point in degrees. \\
+\hline
+{\em lon1} & Longitude of the first point in degrees. \\
+\hline
+{\em lat2} & Latitude of the second point in degrees. \\
+\hline
+{\em lon2} & Longitude of the second point in degrees. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The Haversine distance between the two points in kilometers.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O(1) since the calculations involve a constant number of mathematical operations. 
+\end{DoxyNote}
+\Hypertarget{Utils_8cpp_af6bbc14ada77b2687c78f486b4d6961d}\index{Utils.cpp@{Utils.cpp}!prim@{prim}}
+\index{prim@{prim}!Utils.cpp@{Utils.cpp}}
+\doxysubsubsection{\texorpdfstring{prim()}{prim()}}
+{\footnotesize\ttfamily \label{Utils_8cpp_af6bbc14ada77b2687c78f486b4d6961d} 
+\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*} prim (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classGraph}{Graph}}$<$ \mbox{\hyperlink{classNode}{Node}} $>$ \texorpdfstring{$\ast$}{*}}]{g}{}\end{DoxyParamCaption})}
+
+
+
+Computes the Minimum Spanning Tree (MST) of a graph using Prim\textquotesingle{}s algorithm. 
+
+This function implements Prim\textquotesingle{}s algorithm to find the MST of the input graph. The MST is a subset of the graph that connects all the vertices together, without any cycles, and with the minimum possible total edge weight.
+
+Steps\+:
+\begin{DoxyEnumerate}
+\item Check if the input graph is empty. If it is, return nullptr.
+\item Initialize a new graph to store the MST.
+\item Set the distance of all vertices in the graph to infinity (INF), set their path to nullptr, and mark them as not visited.
+\item Select an arbitrary starting vertex and set its distance to 0.
+\item Insert the starting vertex into a mutable priority queue.
+\item While the priority queue is not empty\+:
+\begin{DoxyItemize}
+\item Extract the vertex with the minimum distance from the priority queue.
+\item Mark this vertex as visited and add it to the MST.
+\item For each adjacent edge of this vertex, if the destination vertex is not visited and the edge weight is less than the current distance of the destination vertex\+:
+\begin{DoxyItemize}
+\item Update the path and distance of the destination vertex.
+\item Insert the destination vertex into the priority queue.
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item After all vertices have been processed, add the edges to the MST based on the path information stored in each vertex.
+\item Return the graph representing the MST.
+\end{DoxyEnumerate}
+
+
+\begin{DoxyParams}{Parameters}
+{\em g} & A pointer to the input graph for which the MST is to be computed. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the graph representing the MST, or nullptr if the input graph is empty.
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+The time complexity of this function is O((V + E) log V), where V is the number of vertices and E is the number of edges. This complexity arises from the operations of inserting and extracting vertices from the priority queue. 
+\end{DoxyNote}
+\Hypertarget{Utils_8cpp_a0d20e28cf77b0d413213b3c62a74ce95}\index{Utils.cpp@{Utils.cpp}!tspRec@{tspRec}}
+\index{tspRec@{tspRec}!Utils.cpp@{Utils.cpp}}
+\doxysubsubsection{\texorpdfstring{tspRec()}{tspRec()}}
+{\footnotesize\ttfamily \label{Utils_8cpp_a0d20e28cf77b0d413213b3c62a74ce95} 
+void tsp\+Rec (\begin{DoxyParamCaption}\item[{vector$<$ vector$<$ double $>$ $>$}]{dists}{, }\item[{unsigned int}]{n}{, }\item[{unsigned int}]{curI}{, }\item[{double}]{cur\+Dist}{, }\item[{vector$<$ unsigned int $>$}]{cur\+Path}{, }\item[{double \&}]{min\+Dist}{, }\item[{vector$<$ unsigned int $>$ \&}]{path}{}\end{DoxyParamCaption})}
+

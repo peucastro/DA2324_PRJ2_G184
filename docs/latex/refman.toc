@@ -1,0 +1,235 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}Routing Tool for Ocean Shipping and Urban Deliveries}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Problem Statement}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Running}{1}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Usage}{2}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Loading and Parsing Datasets\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:}{2}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Backtracking Algorithm\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:}{2}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Triangular Approximation Heuristic\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:}{2}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Custom Heuristics\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:}{2}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}TSP in Real-\/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}World Graphs\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}:}{2}{subsection.1.4.5}%
+\contentsline {subsubsection}{\numberline {1.4.5.1}Authors}{2}{subsubsection.1.4.5.1}%
+\contentsline {chapter}{\numberline {2}Class Index}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Class List}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}File Index}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}File List}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Class Documentation}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Edge$<$ T $>$ Class Template Reference}{7}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Constructor \& Destructor Documentation}{7}{subsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.1.1}Edge()}{7}{subsubsection.4.1.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Member Function Documentation}{8}{subsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.2.1}getDest()}{8}{subsubsection.4.1.2.1}%
+\contentsline {subsubsection}{\numberline {4.1.2.2}getDistance()}{8}{subsubsection.4.1.2.2}%
+\contentsline {subsubsection}{\numberline {4.1.2.3}getFlow()}{8}{subsubsection.4.1.2.3}%
+\contentsline {subsubsection}{\numberline {4.1.2.4}getOrig()}{8}{subsubsection.4.1.2.4}%
+\contentsline {subsubsection}{\numberline {4.1.2.5}getReverse()}{8}{subsubsection.4.1.2.5}%
+\contentsline {subsubsection}{\numberline {4.1.2.6}isSelected()}{8}{subsubsection.4.1.2.6}%
+\contentsline {subsubsection}{\numberline {4.1.2.7}operator$<$()}{8}{subsubsection.4.1.2.7}%
+\contentsline {subsubsection}{\numberline {4.1.2.8}setDistance()}{8}{subsubsection.4.1.2.8}%
+\contentsline {subsubsection}{\numberline {4.1.2.9}setFlow()}{9}{subsubsection.4.1.2.9}%
+\contentsline {subsubsection}{\numberline {4.1.2.10}setReverse()}{9}{subsubsection.4.1.2.10}%
+\contentsline {subsubsection}{\numberline {4.1.2.11}setSelected()}{9}{subsubsection.4.1.2.11}%
+\contentsline {subsection}{\numberline {4.1.3}Member Data Documentation}{9}{subsection.4.1.3}%
+\contentsline {subsubsection}{\numberline {4.1.3.1}dest}{9}{subsubsection.4.1.3.1}%
+\contentsline {subsubsection}{\numberline {4.1.3.2}distance}{9}{subsubsection.4.1.3.2}%
+\contentsline {subsubsection}{\numberline {4.1.3.3}flow}{9}{subsubsection.4.1.3.3}%
+\contentsline {subsubsection}{\numberline {4.1.3.4}orig}{9}{subsubsection.4.1.3.4}%
+\contentsline {subsubsection}{\numberline {4.1.3.5}reverse}{9}{subsubsection.4.1.3.5}%
+\contentsline {subsubsection}{\numberline {4.1.3.6}selected}{10}{subsubsection.4.1.3.6}%
+\contentsline {section}{\numberline {4.2}Graph$<$ T $>$ Class Template Reference}{10}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Member Function Documentation}{10}{subsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.1.1}addBidirectionalEdge()}{10}{subsubsection.4.2.1.1}%
+\contentsline {subsubsection}{\numberline {4.2.1.2}addEdge()}{11}{subsubsection.4.2.1.2}%
+\contentsline {subsubsection}{\numberline {4.2.1.3}addVertex()}{11}{subsubsection.4.2.1.3}%
+\contentsline {subsubsection}{\numberline {4.2.1.4}bfs()}{11}{subsubsection.4.2.1.4}%
+\contentsline {subsubsection}{\numberline {4.2.1.5}dfs()\hspace {0.1cm}{\footnotesize \ttfamily [1/2]}}{11}{subsubsection.4.2.1.5}%
+\contentsline {subsubsection}{\numberline {4.2.1.6}dfs()\hspace {0.1cm}{\footnotesize \ttfamily [2/2]}}{11}{subsubsection.4.2.1.6}%
+\contentsline {subsubsection}{\numberline {4.2.1.7}dfsIsDAG()}{11}{subsubsection.4.2.1.7}%
+\contentsline {subsubsection}{\numberline {4.2.1.8}dfsVisit()}{11}{subsubsection.4.2.1.8}%
+\contentsline {subsubsection}{\numberline {4.2.1.9}findVertex()}{12}{subsubsection.4.2.1.9}%
+\contentsline {subsubsection}{\numberline {4.2.1.10}findVertexIdx()}{12}{subsubsection.4.2.1.10}%
+\contentsline {subsubsection}{\numberline {4.2.1.11}getNumVertex()}{12}{subsubsection.4.2.1.11}%
+\contentsline {subsubsection}{\numberline {4.2.1.12}getVertexSet()}{12}{subsubsection.4.2.1.12}%
+\contentsline {subsubsection}{\numberline {4.2.1.13}isDAG()}{12}{subsubsection.4.2.1.13}%
+\contentsline {subsubsection}{\numberline {4.2.1.14}removeEdge()}{12}{subsubsection.4.2.1.14}%
+\contentsline {subsubsection}{\numberline {4.2.1.15}removeVertex()}{12}{subsubsection.4.2.1.15}%
+\contentsline {subsubsection}{\numberline {4.2.1.16}topsort()}{12}{subsubsection.4.2.1.16}%
+\contentsline {subsection}{\numberline {4.2.2}Member Data Documentation}{13}{subsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.2.1}vertexMap}{13}{subsubsection.4.2.2.1}%
+\contentsline {section}{\numberline {4.3}Menu Class Reference}{13}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Constructor \& Destructor Documentation}{14}{subsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.1.1}Menu()}{14}{subsubsection.4.3.1.1}%
+\contentsline {subsection}{\numberline {4.3.2}Member Function Documentation}{14}{subsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.2.1}backtrackingToy()}{14}{subsubsection.4.3.2.1}%
+\contentsline {subsubsection}{\numberline {4.3.2.2}goBackMainMenu()}{14}{subsubsection.4.3.2.2}%
+\contentsline {subsubsection}{\numberline {4.3.2.3}greedyRealWorld()}{14}{subsubsection.4.3.2.3}%
+\contentsline {subsubsection}{\numberline {4.3.2.4}greedyToy()}{14}{subsubsection.4.3.2.4}%
+\contentsline {subsubsection}{\numberline {4.3.2.5}incompleteRealWorld()}{14}{subsubsection.4.3.2.5}%
+\contentsline {subsubsection}{\numberline {4.3.2.6}incompleteToy()}{14}{subsubsection.4.3.2.6}%
+\contentsline {subsubsection}{\numberline {4.3.2.7}mainMenu()}{14}{subsubsection.4.3.2.7}%
+\contentsline {subsubsection}{\numberline {4.3.2.8}triangularApproximationRealWorld()}{14}{subsubsection.4.3.2.8}%
+\contentsline {subsubsection}{\numberline {4.3.2.9}triangularApproximationToy()}{15}{subsubsection.4.3.2.9}%
+\contentsline {subsubsection}{\numberline {4.3.2.10}upperCase()}{15}{subsubsection.4.3.2.10}%
+\contentsline {subsection}{\numberline {4.3.3}Member Data Documentation}{15}{subsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.3.1}approxReal1}{15}{subsubsection.4.3.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.3.2}approxReal2}{15}{subsubsection.4.3.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3.3}approxReal3}{15}{subsubsection.4.3.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.3.4}approxStadiums}{15}{subsubsection.4.3.3.4}%
+\contentsline {subsubsection}{\numberline {4.3.3.5}approxTourism}{15}{subsubsection.4.3.3.5}%
+\contentsline {subsubsection}{\numberline {4.3.3.6}btShipping}{15}{subsubsection.4.3.3.6}%
+\contentsline {subsubsection}{\numberline {4.3.3.7}btStadiums}{15}{subsubsection.4.3.3.7}%
+\contentsline {subsubsection}{\numberline {4.3.3.8}btTourism}{15}{subsubsection.4.3.3.8}%
+\contentsline {subsubsection}{\numberline {4.3.3.9}greedyReal1}{16}{subsubsection.4.3.3.9}%
+\contentsline {subsubsection}{\numberline {4.3.3.10}greedyReal2}{16}{subsubsection.4.3.3.10}%
+\contentsline {subsubsection}{\numberline {4.3.3.11}greedyReal3}{16}{subsubsection.4.3.3.11}%
+\contentsline {subsubsection}{\numberline {4.3.3.12}greedyStadiums}{16}{subsubsection.4.3.3.12}%
+\contentsline {subsubsection}{\numberline {4.3.3.13}greedyTourism}{16}{subsubsection.4.3.3.13}%
+\contentsline {subsubsection}{\numberline {4.3.3.14}incompleteReal1}{16}{subsubsection.4.3.3.14}%
+\contentsline {subsubsection}{\numberline {4.3.3.15}incompleteReal2}{16}{subsubsection.4.3.3.15}%
+\contentsline {subsubsection}{\numberline {4.3.3.16}incompleteReal3}{16}{subsubsection.4.3.3.16}%
+\contentsline {subsubsection}{\numberline {4.3.3.17}incompleteShipping}{16}{subsubsection.4.3.3.17}%
+\contentsline {subsubsection}{\numberline {4.3.3.18}incompleteStadiums}{16}{subsubsection.4.3.3.18}%
+\contentsline {subsubsection}{\numberline {4.3.3.19}incompleteTourism}{17}{subsubsection.4.3.3.19}%
+\contentsline {subsubsection}{\numberline {4.3.3.20}runnedApproxRealWorldFlag}{17}{subsubsection.4.3.3.20}%
+\contentsline {subsubsection}{\numberline {4.3.3.21}runnedApproxToyFlag}{17}{subsubsection.4.3.3.21}%
+\contentsline {subsubsection}{\numberline {4.3.3.22}runnedBacktrackingToyFlag}{17}{subsubsection.4.3.3.22}%
+\contentsline {subsubsection}{\numberline {4.3.3.23}tspNetwork}{17}{subsubsection.4.3.3.23}%
+\contentsline {section}{\numberline {4.4}Mutable\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Priority\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Queue$<$ T $>$ Class Template Reference}{17}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Detailed Description}{18}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Constructor \& Destructor Documentation}{18}{subsection.4.4.2}%
+\contentsline {subsubsection}{\numberline {4.4.2.1}MutablePriorityQueue()}{18}{subsubsection.4.4.2.1}%
+\contentsline {subsection}{\numberline {4.4.3}Member Function Documentation}{18}{subsection.4.4.3}%
+\contentsline {subsubsection}{\numberline {4.4.3.1}decreaseKey()}{18}{subsubsection.4.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.4.3.2}empty()}{18}{subsubsection.4.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.4.3.3}extractMin()}{18}{subsubsection.4.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.4.3.4}heapifyDown()}{18}{subsubsection.4.4.3.4}%
+\contentsline {subsubsection}{\numberline {4.4.3.5}heapifyUp()}{19}{subsubsection.4.4.3.5}%
+\contentsline {subsubsection}{\numberline {4.4.3.6}insert()}{19}{subsubsection.4.4.3.6}%
+\contentsline {subsubsection}{\numberline {4.4.3.7}set()}{19}{subsubsection.4.4.3.7}%
+\contentsline {subsection}{\numberline {4.4.4}Member Data Documentation}{19}{subsection.4.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.4.1}H}{19}{subsubsection.4.4.4.1}%
+\contentsline {section}{\numberline {4.5}Node Class Reference}{19}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Detailed Description}{20}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Constructor \& Destructor Documentation}{20}{subsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {4.5.2.1}Node()\hspace {0.1cm}{\footnotesize \ttfamily [1/4]}}{20}{subsubsection.4.5.2.1}%
+\contentsline {subsubsection}{\numberline {4.5.2.2}Node()\hspace {0.1cm}{\footnotesize \ttfamily [2/4]}}{20}{subsubsection.4.5.2.2}%
+\contentsline {subsubsection}{\numberline {4.5.2.3}Node()\hspace {0.1cm}{\footnotesize \ttfamily [3/4]}}{21}{subsubsection.4.5.2.3}%
+\contentsline {subsubsection}{\numberline {4.5.2.4}Node()\hspace {0.1cm}{\footnotesize \ttfamily [4/4]}}{21}{subsubsection.4.5.2.4}%
+\contentsline {subsection}{\numberline {4.5.3}Member Function Documentation}{21}{subsection.4.5.3}%
+\contentsline {subsubsection}{\numberline {4.5.3.1}getId()}{21}{subsubsection.4.5.3.1}%
+\contentsline {subsubsection}{\numberline {4.5.3.2}getLabel()}{22}{subsubsection.4.5.3.2}%
+\contentsline {subsubsection}{\numberline {4.5.3.3}getLatitude()}{22}{subsubsection.4.5.3.3}%
+\contentsline {subsubsection}{\numberline {4.5.3.4}getLongitude()}{22}{subsubsection.4.5.3.4}%
+\contentsline {subsubsection}{\numberline {4.5.3.5}operator$<$()}{22}{subsubsection.4.5.3.5}%
+\contentsline {subsubsection}{\numberline {4.5.3.6}operator==()}{22}{subsubsection.4.5.3.6}%
+\contentsline {subsection}{\numberline {4.5.4}Member Data Documentation}{23}{subsection.4.5.4}%
+\contentsline {subsubsection}{\numberline {4.5.4.1}id}{23}{subsubsection.4.5.4.1}%
+\contentsline {subsubsection}{\numberline {4.5.4.2}label}{23}{subsubsection.4.5.4.2}%
+\contentsline {subsubsection}{\numberline {4.5.4.3}latitude}{23}{subsubsection.4.5.4.3}%
+\contentsline {subsubsection}{\numberline {4.5.4.4}longitude}{23}{subsubsection.4.5.4.4}%
+\contentsline {section}{\numberline {4.6}TSP Class Reference}{23}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}Detailed Description}{24}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.6.2}Constructor \& Destructor Documentation}{24}{subsection.4.6.2}%
+\contentsline {subsubsection}{\numberline {4.6.2.1}TSP()\hspace {0.1cm}{\footnotesize \ttfamily [1/4]}}{24}{subsubsection.4.6.2.1}%
+\contentsline {subsubsection}{\numberline {4.6.2.2}TSP()\hspace {0.1cm}{\footnotesize \ttfamily [2/4]}}{24}{subsubsection.4.6.2.2}%
+\contentsline {subsubsection}{\numberline {4.6.2.3}TSP()\hspace {0.1cm}{\footnotesize \ttfamily [3/4]}}{25}{subsubsection.4.6.2.3}%
+\contentsline {subsubsection}{\numberline {4.6.2.4}TSP()\hspace {0.1cm}{\footnotesize \ttfamily [4/4]}}{25}{subsubsection.4.6.2.4}%
+\contentsline {subsubsection}{\numberline {4.6.2.5}$\sim $TSP()}{26}{subsubsection.4.6.2.5}%
+\contentsline {subsection}{\numberline {4.6.3}Member Function Documentation}{26}{subsection.4.6.3}%
+\contentsline {subsubsection}{\numberline {4.6.3.1}backtracking()}{26}{subsubsection.4.6.3.1}%
+\contentsline {subsubsection}{\numberline {4.6.3.2}getNetworkGraph()}{27}{subsubsection.4.6.3.2}%
+\contentsline {subsubsection}{\numberline {4.6.3.3}t\_Approximation()}{27}{subsubsection.4.6.3.3}%
+\contentsline {subsubsection}{\numberline {4.6.3.4}tsp\_greedy()}{28}{subsubsection.4.6.3.4}%
+\contentsline {subsubsection}{\numberline {4.6.3.5}tsp\_incomplete()}{29}{subsubsection.4.6.3.5}%
+\contentsline {subsection}{\numberline {4.6.4}Member Data Documentation}{30}{subsection.4.6.4}%
+\contentsline {subsubsection}{\numberline {4.6.4.1}network}{30}{subsubsection.4.6.4.1}%
+\contentsline {section}{\numberline {4.7}Vertex$<$ T $>$ Class Template Reference}{30}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Constructor \& Destructor Documentation}{31}{subsection.4.7.1}%
+\contentsline {subsubsection}{\numberline {4.7.1.1}Vertex()}{31}{subsubsection.4.7.1.1}%
+\contentsline {subsection}{\numberline {4.7.2}Member Function Documentation}{31}{subsection.4.7.2}%
+\contentsline {subsubsection}{\numberline {4.7.2.1}addEdge()}{31}{subsubsection.4.7.2.1}%
+\contentsline {subsubsection}{\numberline {4.7.2.2}deleteEdge()}{31}{subsubsection.4.7.2.2}%
+\contentsline {subsubsection}{\numberline {4.7.2.3}getAdj()}{31}{subsubsection.4.7.2.3}%
+\contentsline {subsubsection}{\numberline {4.7.2.4}getCurrentFlow()}{32}{subsubsection.4.7.2.4}%
+\contentsline {subsubsection}{\numberline {4.7.2.5}getDist()}{32}{subsubsection.4.7.2.5}%
+\contentsline {subsubsection}{\numberline {4.7.2.6}getIncoming()}{32}{subsubsection.4.7.2.6}%
+\contentsline {subsubsection}{\numberline {4.7.2.7}getIndegree()}{32}{subsubsection.4.7.2.7}%
+\contentsline {subsubsection}{\numberline {4.7.2.8}getInfo()}{32}{subsubsection.4.7.2.8}%
+\contentsline {subsubsection}{\numberline {4.7.2.9}getPath()}{32}{subsubsection.4.7.2.9}%
+\contentsline {subsubsection}{\numberline {4.7.2.10}getUsedDelivery()}{32}{subsubsection.4.7.2.10}%
+\contentsline {subsubsection}{\numberline {4.7.2.11}isProcessing()}{32}{subsubsection.4.7.2.11}%
+\contentsline {subsubsection}{\numberline {4.7.2.12}isVisited()}{32}{subsubsection.4.7.2.12}%
+\contentsline {subsubsection}{\numberline {4.7.2.13}operator$<$()}{33}{subsubsection.4.7.2.13}%
+\contentsline {subsubsection}{\numberline {4.7.2.14}removeEdge()}{33}{subsubsection.4.7.2.14}%
+\contentsline {subsubsection}{\numberline {4.7.2.15}removeOutgoingEdges()}{33}{subsubsection.4.7.2.15}%
+\contentsline {subsubsection}{\numberline {4.7.2.16}setCurrentFlow()}{33}{subsubsection.4.7.2.16}%
+\contentsline {subsubsection}{\numberline {4.7.2.17}setDist()}{33}{subsubsection.4.7.2.17}%
+\contentsline {subsubsection}{\numberline {4.7.2.18}setIndegree()}{33}{subsubsection.4.7.2.18}%
+\contentsline {subsubsection}{\numberline {4.7.2.19}setInfo()}{33}{subsubsection.4.7.2.19}%
+\contentsline {subsubsection}{\numberline {4.7.2.20}setPath()}{33}{subsubsection.4.7.2.20}%
+\contentsline {subsubsection}{\numberline {4.7.2.21}setProcesssing()}{34}{subsubsection.4.7.2.21}%
+\contentsline {subsubsection}{\numberline {4.7.2.22}setUsedDelivery()}{34}{subsubsection.4.7.2.22}%
+\contentsline {subsubsection}{\numberline {4.7.2.23}setVisited()}{34}{subsubsection.4.7.2.23}%
+\contentsline {subsection}{\numberline {4.7.3}Friends And Related Symbol Documentation}{34}{subsection.4.7.3}%
+\contentsline {subsubsection}{\numberline {4.7.3.1}MutablePriorityQueue$<$ Vertex $>$}{34}{subsubsection.4.7.3.1}%
+\contentsline {subsection}{\numberline {4.7.4}Member Data Documentation}{34}{subsection.4.7.4}%
+\contentsline {subsubsection}{\numberline {4.7.4.1}adj}{34}{subsubsection.4.7.4.1}%
+\contentsline {subsubsection}{\numberline {4.7.4.2}currentFlow}{34}{subsubsection.4.7.4.2}%
+\contentsline {subsubsection}{\numberline {4.7.4.3}dist}{34}{subsubsection.4.7.4.3}%
+\contentsline {subsubsection}{\numberline {4.7.4.4}incoming}{35}{subsubsection.4.7.4.4}%
+\contentsline {subsubsection}{\numberline {4.7.4.5}indegree}{35}{subsubsection.4.7.4.5}%
+\contentsline {subsubsection}{\numberline {4.7.4.6}info}{35}{subsubsection.4.7.4.6}%
+\contentsline {subsubsection}{\numberline {4.7.4.7}path}{35}{subsubsection.4.7.4.7}%
+\contentsline {subsubsection}{\numberline {4.7.4.8}processing}{35}{subsubsection.4.7.4.8}%
+\contentsline {subsubsection}{\numberline {4.7.4.9}queueIndex}{35}{subsubsection.4.7.4.9}%
+\contentsline {subsubsection}{\numberline {4.7.4.10}usedDelivery}{35}{subsubsection.4.7.4.10}%
+\contentsline {subsubsection}{\numberline {4.7.4.11}visited}{35}{subsubsection.4.7.4.11}%
+\contentsline {chapter}{\numberline {5}File Documentation}{37}{chapter.5}%
+\contentsline {section}{\numberline {5.1}inc/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Graph.hpp File Reference}{37}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Macro Definition Documentation}{37}{subsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.1.1}INF}{37}{subsubsection.5.1.1.1}%
+\contentsline {section}{\numberline {5.2}Graph.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}hpp}{38}{section.5.2}%
+\contentsline {section}{\numberline {5.3}inc/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Menu.hpp File Reference}{47}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Function Documentation}{47}{subsection.5.3.1}%
+\contentsline {subsubsection}{\numberline {5.3.1.1}printApproxMenu()}{47}{subsubsection.5.3.1.1}%
+\contentsline {subsubsection}{\numberline {5.3.1.2}printBtMenu()}{47}{subsubsection.5.3.1.2}%
+\contentsline {subsubsection}{\numberline {5.3.1.3}printGreedyMenu()}{47}{subsubsection.5.3.1.3}%
+\contentsline {subsubsection}{\numberline {5.3.1.4}printIncompleteMenu()}{47}{subsubsection.5.3.1.4}%
+\contentsline {section}{\numberline {5.4}Menu.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}hpp}{48}{section.5.4}%
+\contentsline {section}{\numberline {5.5}inc/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Mutable\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Priority.hpp File Reference}{48}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Macro Definition Documentation}{48}{subsection.5.5.1}%
+\contentsline {subsubsection}{\numberline {5.5.1.1}leftChild}{48}{subsubsection.5.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.5.1.2}parent}{49}{subsubsection.5.5.1.2}%
+\contentsline {section}{\numberline {5.6}Mutable\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Priority.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}hpp}{49}{section.5.6}%
+\contentsline {section}{\numberline {5.7}inc/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Node.hpp File Reference}{50}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Node.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}hpp}{50}{section.5.8}%
+\contentsline {section}{\numberline {5.9}inc/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}TSP.hpp File Reference}{51}{section.5.9}%
+\contentsline {section}{\numberline {5.10}TSP.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}hpp}{51}{section.5.10}%
+\contentsline {section}{\numberline {5.11}inc/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Utils.hpp File Reference}{52}{section.5.11}%
+\contentsline {subsection}{\numberline {5.11.1}Function Documentation}{52}{subsection.5.11.1}%
+\contentsline {subsubsection}{\numberline {5.11.1.1}createAdjacencyMatrix()}{52}{subsubsection.5.11.1.1}%
+\contentsline {subsubsection}{\numberline {5.11.1.2}haversineDistance()}{53}{subsubsection.5.11.1.2}%
+\contentsline {subsubsection}{\numberline {5.11.1.3}prim()}{54}{subsubsection.5.11.1.3}%
+\contentsline {subsubsection}{\numberline {5.11.1.4}tspRec()}{55}{subsubsection.5.11.1.4}%
+\contentsline {section}{\numberline {5.12}Utils.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}hpp}{56}{section.5.12}%
+\contentsline {section}{\numberline {5.13}README.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}md File Reference}{56}{section.5.13}%
+\contentsline {section}{\numberline {5.14}src/main.cpp File Reference}{56}{section.5.14}%
+\contentsline {subsection}{\numberline {5.14.1}Function Documentation}{56}{subsection.5.14.1}%
+\contentsline {subsubsection}{\numberline {5.14.1.1}main()}{56}{subsubsection.5.14.1.1}%
+\contentsline {section}{\numberline {5.15}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Menu.cpp File Reference}{56}{section.5.15}%
+\contentsline {subsection}{\numberline {5.15.1}Function Documentation}{57}{subsection.5.15.1}%
+\contentsline {subsubsection}{\numberline {5.15.1.1}clearScreen()}{57}{subsubsection.5.15.1.1}%
+\contentsline {subsubsection}{\numberline {5.15.1.2}printApproxMenu()}{57}{subsubsection.5.15.1.2}%
+\contentsline {subsubsection}{\numberline {5.15.1.3}printBtMenu()}{57}{subsubsection.5.15.1.3}%
+\contentsline {subsubsection}{\numberline {5.15.1.4}printGreedyMenu()}{57}{subsubsection.5.15.1.4}%
+\contentsline {subsubsection}{\numberline {5.15.1.5}printIncompleteMenu()}{57}{subsubsection.5.15.1.5}%
+\contentsline {section}{\numberline {5.16}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Node.cpp File Reference}{57}{section.5.16}%
+\contentsline {section}{\numberline {5.17}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}TSP.cpp File Reference}{57}{section.5.17}%
+\contentsline {section}{\numberline {5.18}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Utils.cpp File Reference}{57}{section.5.18}%
+\contentsline {subsection}{\numberline {5.18.1}Function Documentation}{58}{subsection.5.18.1}%
+\contentsline {subsubsection}{\numberline {5.18.1.1}createAdjacencyMatrix()}{58}{subsubsection.5.18.1.1}%
+\contentsline {subsubsection}{\numberline {5.18.1.2}haversineDistance()}{59}{subsubsection.5.18.1.2}%
+\contentsline {subsubsection}{\numberline {5.18.1.3}prim()}{59}{subsubsection.5.18.1.3}%
+\contentsline {subsubsection}{\numberline {5.18.1.4}tspRec()}{60}{subsubsection.5.18.1.4}%
+\contentsline {chapter}{Index}{61}{section*.32}%

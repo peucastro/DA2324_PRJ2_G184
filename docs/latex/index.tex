@@ -1,0 +1,55 @@
+\chapter{Routing Tool for Ocean Shipping and Urban Deliveries}
+\hypertarget{index}{}\label{index}\index{Routing Tool for Ocean Shipping and Urban Deliveries@{Routing Tool for Ocean Shipping and Urban Deliveries}}
+\label{index_md_README}%
+\Hypertarget{index_md_README}%
+ This project is a part of the Design of Algorithms course (DA) in Spring 2024.\hypertarget{index_autotoc_md1}{}\doxysection{\texorpdfstring{Introduction}{Introduction}}\label{index_autotoc_md1}
+This project aims to design efficient algorithms to solve the Travelling Salesperson Problem (\doxylink{classTSP}{TSP}) in the contexts of ocean shipping and urban deliveries. The project consists of developing both an exhaustive approach and several heuristic algorithms to find optimal or near-\/optimal routes, emphasizing the trade-\/offs between optimality and efficiency.\hypertarget{index_autotoc_md2}{}\doxysection{\texorpdfstring{Problem Statement}{Problem Statement}}\label{index_autotoc_md2}
+The \doxylink{classTSP}{TSP} is a well-\/known NP-\/hard problem where the goal is to find the shortest possible route that visits a set of nodes exactly once and returns to the starting node. Given the intractability of \doxylink{classTSP}{TSP}, this project focuses on developing heuristic solutions that provide good approximations in a reasonable time frame. The project involves\+:
+
+
+\begin{DoxyEnumerate}
+\item Implementing a backtracking algorithm to find the optimal solution for small graphs.
+\item Developing a triangular approximation heuristic with a guaranteed approximation bound for certain graph classes.
+\item Creating additional heuristics to solve \doxylink{classTSP}{TSP} efficiently on large graphs.
+\item Addressing \doxylink{classTSP}{TSP} in real-\/world scenarios with graphs that are not fully connected.
+\end{DoxyEnumerate}\hypertarget{index_autotoc_md3}{}\doxysection{\texorpdfstring{Running}{Running}}\label{index_autotoc_md3}
+To run the Routing Tool, please follow these steps\+: 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{mkdir\ build}
+\DoxyCodeLine{cd\ build}
+\DoxyCodeLine{cmake\ ..}
+\DoxyCodeLine{make}
+\DoxyCodeLine{./DA2324\_PRJ"{}\_G184}
+
+\end{DoxyCode}
+\hypertarget{index_autotoc_md4}{}\doxysection{\texorpdfstring{Usage}{Usage}}\label{index_autotoc_md4}
+The tool provides the following functionalities\+:\hypertarget{index_autotoc_md5}{}\doxysubsection{\texorpdfstring{Loading and Parsing Datasets\+:}{Loading and Parsing Datasets\+:}}\label{index_autotoc_md5}
+
+\begin{DoxyItemize}
+\item Load dataset files containing graphs for urban deliveries and ocean shipping.
+\item Parse the files to extract nodes and edges, creating appropriate graph representations.
+\end{DoxyItemize}\hypertarget{index_autotoc_md6}{}\doxysubsection{\texorpdfstring{Backtracking Algorithm\+:}{Backtracking Algorithm\+:}}\label{index_autotoc_md6}
+
+\begin{DoxyItemize}
+\item Implement a backtracking algorithm to find the optimal \doxylink{classTSP}{TSP} solution for small graphs.
+\item Evaluate the feasibility and execution time for larger graphs using this approach.
+\end{DoxyItemize}\hypertarget{index_autotoc_md7}{}\doxysubsection{\texorpdfstring{Triangular Approximation Heuristic\+:}{Triangular Approximation Heuristic\+:}}\label{index_autotoc_md7}
+
+\begin{DoxyItemize}
+\item Implement a 2-\/approximation algorithm for \doxylink{classTSP}{TSP} based on the triangular inequality.
+\item Compare the performance and optimality of this heuristic against the backtracking algorithm.
+\end{DoxyItemize}\hypertarget{index_autotoc_md8}{}\doxysubsection{\texorpdfstring{Custom Heuristics\+:}{Custom Heuristics\+:}}\label{index_autotoc_md8}
+
+\begin{DoxyItemize}
+\item Develop and implement additional heuristics to solve \doxylink{classTSP}{TSP} efficiently for larger graphs.
+\item Compare the quality and runtime performance of these heuristics against the triangular approximation algorithm.
+\end{DoxyItemize}\hypertarget{index_autotoc_md9}{}\doxysubsection{\texorpdfstring{TSP in Real-\/\+World Graphs\+:}{TSP in Real-\/\+World Graphs\+:}}\label{index_autotoc_md9}
+
+\begin{DoxyItemize}
+\item Develop an algorithm to solve \doxylink{classTSP}{TSP} for real-\/world graphs that are not fully connected.
+\item Handle cases where a complete tour is not possible and strive for near-\/optimal solutions when feasible.
+\end{DoxyItemize}\hypertarget{index_autotoc_md10}{}\doxysubsubsection{\texorpdfstring{Authors}{Authors}}\label{index_autotoc_md10}
+Amanda Tartarotti~\newline
+ Marcel Medeiros~\newline
+ Pedro Castro~\newline
+ 

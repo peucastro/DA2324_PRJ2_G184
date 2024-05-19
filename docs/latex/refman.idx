@@ -1,0 +1,346 @@
+\indexentry{Routing Tool for Ocean Shipping and Urban Deliveries@{Routing Tool for Ocean Shipping and Urban Deliveries}|hyperpage}{1}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{7}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!Edge@{Edge}|hyperpage}{7}
+\indexentry{Edge@{Edge}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{7}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!getDest@{getDest}|hyperpage}{8}
+\indexentry{getDest@{getDest}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!getDistance@{getDistance}|hyperpage}{8}
+\indexentry{getDistance@{getDistance}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!getFlow@{getFlow}|hyperpage}{8}
+\indexentry{getFlow@{getFlow}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!getOrig@{getOrig}|hyperpage}{8}
+\indexentry{getOrig@{getOrig}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!getReverse@{getReverse}|hyperpage}{8}
+\indexentry{getReverse@{getReverse}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!isSelected@{isSelected}|hyperpage}{8}
+\indexentry{isSelected@{isSelected}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!operator$<$@{operator$<$}|hyperpage}{8}
+\indexentry{operator$<$@{operator$<$}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!setDistance@{setDistance}|hyperpage}{8}
+\indexentry{setDistance@{setDistance}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!setFlow@{setFlow}|hyperpage}{8}
+\indexentry{setFlow@{setFlow}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{8}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!setReverse@{setReverse}|hyperpage}{9}
+\indexentry{setReverse@{setReverse}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!setSelected@{setSelected}|hyperpage}{9}
+\indexentry{setSelected@{setSelected}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!dest@{dest}|hyperpage}{9}
+\indexentry{dest@{dest}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!distance@{distance}|hyperpage}{9}
+\indexentry{distance@{distance}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!flow@{flow}|hyperpage}{9}
+\indexentry{flow@{flow}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!orig@{orig}|hyperpage}{9}
+\indexentry{orig@{orig}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!reverse@{reverse}|hyperpage}{9}
+\indexentry{reverse@{reverse}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Edge$<$ T $>$@{Edge$<$ T $>$}!selected@{selected}|hyperpage}{9}
+\indexentry{selected@{selected}!Edge$<$ T $>$@{Edge$<$ T $>$}|hyperpage}{9}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{10}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!addBidirectionalEdge@{addBidirectionalEdge}|hyperpage}{10}
+\indexentry{addBidirectionalEdge@{addBidirectionalEdge}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{10}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!addEdge@{addEdge}|hyperpage}{10}
+\indexentry{addEdge@{addEdge}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{10}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!addVertex@{addVertex}|hyperpage}{11}
+\indexentry{addVertex@{addVertex}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!bfs@{bfs}|hyperpage}{11}
+\indexentry{bfs@{bfs}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!dfs@{dfs}|hyperpage}{11}
+\indexentry{dfs@{dfs}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!dfs@{dfs}|hyperpage}{11}
+\indexentry{dfs@{dfs}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!dfsIsDAG@{dfsIsDAG}|hyperpage}{11}
+\indexentry{dfsIsDAG@{dfsIsDAG}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!dfsVisit@{dfsVisit}|hyperpage}{11}
+\indexentry{dfsVisit@{dfsVisit}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!findVertex@{findVertex}|hyperpage}{11}
+\indexentry{findVertex@{findVertex}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{11}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!findVertexIdx@{findVertexIdx}|hyperpage}{12}
+\indexentry{findVertexIdx@{findVertexIdx}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!getNumVertex@{getNumVertex}|hyperpage}{12}
+\indexentry{getNumVertex@{getNumVertex}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!getVertexSet@{getVertexSet}|hyperpage}{12}
+\indexentry{getVertexSet@{getVertexSet}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!isDAG@{isDAG}|hyperpage}{12}
+\indexentry{isDAG@{isDAG}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!removeEdge@{removeEdge}|hyperpage}{12}
+\indexentry{removeEdge@{removeEdge}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!removeVertex@{removeVertex}|hyperpage}{12}
+\indexentry{removeVertex@{removeVertex}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!topsort@{topsort}|hyperpage}{12}
+\indexentry{topsort@{topsort}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{12}
+\indexentry{Graph$<$ T $>$@{Graph$<$ T $>$}!vertexMap@{vertexMap}|hyperpage}{13}
+\indexentry{vertexMap@{vertexMap}!Graph$<$ T $>$@{Graph$<$ T $>$}|hyperpage}{13}
+\indexentry{Menu@{Menu}|hyperpage}{13}
+\indexentry{Menu@{Menu}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!backtrackingToy@{backtrackingToy}|hyperpage}{14}
+\indexentry{backtrackingToy@{backtrackingToy}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!goBackMainMenu@{goBackMainMenu}|hyperpage}{14}
+\indexentry{goBackMainMenu@{goBackMainMenu}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!greedyRealWorld@{greedyRealWorld}|hyperpage}{14}
+\indexentry{greedyRealWorld@{greedyRealWorld}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!greedyToy@{greedyToy}|hyperpage}{14}
+\indexentry{greedyToy@{greedyToy}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!incompleteRealWorld@{incompleteRealWorld}|hyperpage}{14}
+\indexentry{incompleteRealWorld@{incompleteRealWorld}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!incompleteToy@{incompleteToy}|hyperpage}{14}
+\indexentry{incompleteToy@{incompleteToy}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!mainMenu@{mainMenu}|hyperpage}{14}
+\indexentry{mainMenu@{mainMenu}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!triangularApproximationRealWorld@{triangularApproximationRealWorld}|hyperpage}{14}
+\indexentry{triangularApproximationRealWorld@{triangularApproximationRealWorld}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!triangularApproximationToy@{triangularApproximationToy}|hyperpage}{14}
+\indexentry{triangularApproximationToy@{triangularApproximationToy}!Menu@{Menu}|hyperpage}{14}
+\indexentry{Menu@{Menu}!upperCase@{upperCase}|hyperpage}{15}
+\indexentry{upperCase@{upperCase}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!approxReal1@{approxReal1}|hyperpage}{15}
+\indexentry{approxReal1@{approxReal1}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!approxReal2@{approxReal2}|hyperpage}{15}
+\indexentry{approxReal2@{approxReal2}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!approxReal3@{approxReal3}|hyperpage}{15}
+\indexentry{approxReal3@{approxReal3}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!approxStadiums@{approxStadiums}|hyperpage}{15}
+\indexentry{approxStadiums@{approxStadiums}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!approxTourism@{approxTourism}|hyperpage}{15}
+\indexentry{approxTourism@{approxTourism}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!btShipping@{btShipping}|hyperpage}{15}
+\indexentry{btShipping@{btShipping}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!btStadiums@{btStadiums}|hyperpage}{15}
+\indexentry{btStadiums@{btStadiums}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!btTourism@{btTourism}|hyperpage}{15}
+\indexentry{btTourism@{btTourism}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!greedyReal1@{greedyReal1}|hyperpage}{15}
+\indexentry{greedyReal1@{greedyReal1}!Menu@{Menu}|hyperpage}{15}
+\indexentry{Menu@{Menu}!greedyReal2@{greedyReal2}|hyperpage}{16}
+\indexentry{greedyReal2@{greedyReal2}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!greedyReal3@{greedyReal3}|hyperpage}{16}
+\indexentry{greedyReal3@{greedyReal3}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!greedyStadiums@{greedyStadiums}|hyperpage}{16}
+\indexentry{greedyStadiums@{greedyStadiums}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!greedyTourism@{greedyTourism}|hyperpage}{16}
+\indexentry{greedyTourism@{greedyTourism}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!incompleteReal1@{incompleteReal1}|hyperpage}{16}
+\indexentry{incompleteReal1@{incompleteReal1}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!incompleteReal2@{incompleteReal2}|hyperpage}{16}
+\indexentry{incompleteReal2@{incompleteReal2}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!incompleteReal3@{incompleteReal3}|hyperpage}{16}
+\indexentry{incompleteReal3@{incompleteReal3}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!incompleteShipping@{incompleteShipping}|hyperpage}{16}
+\indexentry{incompleteShipping@{incompleteShipping}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!incompleteStadiums@{incompleteStadiums}|hyperpage}{16}
+\indexentry{incompleteStadiums@{incompleteStadiums}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!incompleteTourism@{incompleteTourism}|hyperpage}{16}
+\indexentry{incompleteTourism@{incompleteTourism}!Menu@{Menu}|hyperpage}{16}
+\indexentry{Menu@{Menu}!runnedApproxRealWorldFlag@{runnedApproxRealWorldFlag}|hyperpage}{17}
+\indexentry{runnedApproxRealWorldFlag@{runnedApproxRealWorldFlag}!Menu@{Menu}|hyperpage}{17}
+\indexentry{Menu@{Menu}!runnedApproxToyFlag@{runnedApproxToyFlag}|hyperpage}{17}
+\indexentry{runnedApproxToyFlag@{runnedApproxToyFlag}!Menu@{Menu}|hyperpage}{17}
+\indexentry{Menu@{Menu}!runnedBacktrackingToyFlag@{runnedBacktrackingToyFlag}|hyperpage}{17}
+\indexentry{runnedBacktrackingToyFlag@{runnedBacktrackingToyFlag}!Menu@{Menu}|hyperpage}{17}
+\indexentry{Menu@{Menu}!tspNetwork@{tspNetwork}|hyperpage}{17}
+\indexentry{tspNetwork@{tspNetwork}!Menu@{Menu}|hyperpage}{17}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{17}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!MutablePriorityQueue@{MutablePriorityQueue}|hyperpage}{18}
+\indexentry{MutablePriorityQueue@{MutablePriorityQueue}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{18}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!decreaseKey@{decreaseKey}|hyperpage}{18}
+\indexentry{decreaseKey@{decreaseKey}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{18}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!empty@{empty}|hyperpage}{18}
+\indexentry{empty@{empty}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{18}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!extractMin@{extractMin}|hyperpage}{18}
+\indexentry{extractMin@{extractMin}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{18}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!heapifyDown@{heapifyDown}|hyperpage}{18}
+\indexentry{heapifyDown@{heapifyDown}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{18}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!heapifyUp@{heapifyUp}|hyperpage}{18}
+\indexentry{heapifyUp@{heapifyUp}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{18}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!insert@{insert}|hyperpage}{19}
+\indexentry{insert@{insert}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{19}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!set@{set}|hyperpage}{19}
+\indexentry{set@{set}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{19}
+\indexentry{MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}!H@{H}|hyperpage}{19}
+\indexentry{H@{H}!MutablePriorityQueue$<$ T $>$@{MutablePriorityQueue$<$ T $>$}|hyperpage}{19}
+\indexentry{Node@{Node}|hyperpage}{19}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{20}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{20}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{20}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{20}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{21}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{21}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{21}
+\indexentry{Node@{Node}!Node@{Node}|hyperpage}{21}
+\indexentry{Node@{Node}!getId@{getId}|hyperpage}{21}
+\indexentry{getId@{getId}!Node@{Node}|hyperpage}{21}
+\indexentry{Node@{Node}!getLabel@{getLabel}|hyperpage}{21}
+\indexentry{getLabel@{getLabel}!Node@{Node}|hyperpage}{21}
+\indexentry{Node@{Node}!getLatitude@{getLatitude}|hyperpage}{22}
+\indexentry{getLatitude@{getLatitude}!Node@{Node}|hyperpage}{22}
+\indexentry{Node@{Node}!getLongitude@{getLongitude}|hyperpage}{22}
+\indexentry{getLongitude@{getLongitude}!Node@{Node}|hyperpage}{22}
+\indexentry{Node@{Node}!operator$<$@{operator$<$}|hyperpage}{22}
+\indexentry{operator$<$@{operator$<$}!Node@{Node}|hyperpage}{22}
+\indexentry{Node@{Node}!operator==@{operator==}|hyperpage}{22}
+\indexentry{operator==@{operator==}!Node@{Node}|hyperpage}{22}
+\indexentry{Node@{Node}!id@{id}|hyperpage}{23}
+\indexentry{id@{id}!Node@{Node}|hyperpage}{23}
+\indexentry{Node@{Node}!label@{label}|hyperpage}{23}
+\indexentry{label@{label}!Node@{Node}|hyperpage}{23}
+\indexentry{Node@{Node}!latitude@{latitude}|hyperpage}{23}
+\indexentry{latitude@{latitude}!Node@{Node}|hyperpage}{23}
+\indexentry{Node@{Node}!longitude@{longitude}|hyperpage}{23}
+\indexentry{longitude@{longitude}!Node@{Node}|hyperpage}{23}
+\indexentry{TSP@{TSP}|hyperpage}{23}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{24}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{24}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{24}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{24}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{25}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{25}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{25}
+\indexentry{TSP@{TSP}!TSP@{TSP}|hyperpage}{25}
+\indexentry{TSP@{TSP}!````~TSP@{\texorpdfstring{$\sim$}{\string~}TSP}|hyperpage}{25}
+\indexentry{````~TSP@{\texorpdfstring{$\sim$}{\string~}TSP}!TSP@{TSP}|hyperpage}{25}
+\indexentry{TSP@{TSP}!backtracking@{backtracking}|hyperpage}{26}
+\indexentry{backtracking@{backtracking}!TSP@{TSP}|hyperpage}{26}
+\indexentry{TSP@{TSP}!getNetworkGraph@{getNetworkGraph}|hyperpage}{26}
+\indexentry{getNetworkGraph@{getNetworkGraph}!TSP@{TSP}|hyperpage}{26}
+\indexentry{TSP@{TSP}!t\_Approximation@{t\_Approximation}|hyperpage}{27}
+\indexentry{t\_Approximation@{t\_Approximation}!TSP@{TSP}|hyperpage}{27}
+\indexentry{TSP@{TSP}!tsp\_greedy@{tsp\_greedy}|hyperpage}{27}
+\indexentry{tsp\_greedy@{tsp\_greedy}!TSP@{TSP}|hyperpage}{27}
+\indexentry{TSP@{TSP}!tsp\_incomplete@{tsp\_incomplete}|hyperpage}{28}
+\indexentry{tsp\_incomplete@{tsp\_incomplete}!TSP@{TSP}|hyperpage}{28}
+\indexentry{TSP@{TSP}!network@{network}|hyperpage}{30}
+\indexentry{network@{network}!TSP@{TSP}|hyperpage}{30}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{30}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!Vertex@{Vertex}|hyperpage}{31}
+\indexentry{Vertex@{Vertex}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{31}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!addEdge@{addEdge}|hyperpage}{31}
+\indexentry{addEdge@{addEdge}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{31}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!deleteEdge@{deleteEdge}|hyperpage}{31}
+\indexentry{deleteEdge@{deleteEdge}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{31}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getAdj@{getAdj}|hyperpage}{31}
+\indexentry{getAdj@{getAdj}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{31}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getCurrentFlow@{getCurrentFlow}|hyperpage}{31}
+\indexentry{getCurrentFlow@{getCurrentFlow}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{31}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getDist@{getDist}|hyperpage}{32}
+\indexentry{getDist@{getDist}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getIncoming@{getIncoming}|hyperpage}{32}
+\indexentry{getIncoming@{getIncoming}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getIndegree@{getIndegree}|hyperpage}{32}
+\indexentry{getIndegree@{getIndegree}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getInfo@{getInfo}|hyperpage}{32}
+\indexentry{getInfo@{getInfo}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getPath@{getPath}|hyperpage}{32}
+\indexentry{getPath@{getPath}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!getUsedDelivery@{getUsedDelivery}|hyperpage}{32}
+\indexentry{getUsedDelivery@{getUsedDelivery}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!isProcessing@{isProcessing}|hyperpage}{32}
+\indexentry{isProcessing@{isProcessing}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!isVisited@{isVisited}|hyperpage}{32}
+\indexentry{isVisited@{isVisited}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!operator$<$@{operator$<$}|hyperpage}{32}
+\indexentry{operator$<$@{operator$<$}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{32}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!removeEdge@{removeEdge}|hyperpage}{33}
+\indexentry{removeEdge@{removeEdge}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!removeOutgoingEdges@{removeOutgoingEdges}|hyperpage}{33}
+\indexentry{removeOutgoingEdges@{removeOutgoingEdges}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setCurrentFlow@{setCurrentFlow}|hyperpage}{33}
+\indexentry{setCurrentFlow@{setCurrentFlow}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setDist@{setDist}|hyperpage}{33}
+\indexentry{setDist@{setDist}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setIndegree@{setIndegree}|hyperpage}{33}
+\indexentry{setIndegree@{setIndegree}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setInfo@{setInfo}|hyperpage}{33}
+\indexentry{setInfo@{setInfo}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setPath@{setPath}|hyperpage}{33}
+\indexentry{setPath@{setPath}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setProcesssing@{setProcesssing}|hyperpage}{33}
+\indexentry{setProcesssing@{setProcesssing}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{33}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setUsedDelivery@{setUsedDelivery}|hyperpage}{34}
+\indexentry{setUsedDelivery@{setUsedDelivery}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!setVisited@{setVisited}|hyperpage}{34}
+\indexentry{setVisited@{setVisited}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!MutablePriorityQueue$<$ Vertex $>$@{MutablePriorityQueue$<$ Vertex $>$}|hyperpage}{34}
+\indexentry{MutablePriorityQueue$<$ Vertex $>$@{MutablePriorityQueue$<$ Vertex $>$}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!adj@{adj}|hyperpage}{34}
+\indexentry{adj@{adj}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!currentFlow@{currentFlow}|hyperpage}{34}
+\indexentry{currentFlow@{currentFlow}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!dist@{dist}|hyperpage}{34}
+\indexentry{dist@{dist}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!incoming@{incoming}|hyperpage}{34}
+\indexentry{incoming@{incoming}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{34}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!indegree@{indegree}|hyperpage}{35}
+\indexentry{indegree@{indegree}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!info@{info}|hyperpage}{35}
+\indexentry{info@{info}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!path@{path}|hyperpage}{35}
+\indexentry{path@{path}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!processing@{processing}|hyperpage}{35}
+\indexentry{processing@{processing}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!queueIndex@{queueIndex}|hyperpage}{35}
+\indexentry{queueIndex@{queueIndex}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!usedDelivery@{usedDelivery}|hyperpage}{35}
+\indexentry{usedDelivery@{usedDelivery}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{Vertex$<$ T $>$@{Vertex$<$ T $>$}!visited@{visited}|hyperpage}{35}
+\indexentry{visited@{visited}!Vertex$<$ T $>$@{Vertex$<$ T $>$}|hyperpage}{35}
+\indexentry{inc/Graph.hpp@{inc/Graph.hpp}|hyperpage}{37}
+\indexentry{Graph.hpp@{Graph.hpp}!INF@{INF}|hyperpage}{37}
+\indexentry{INF@{INF}!Graph.hpp@{Graph.hpp}|hyperpage}{37}
+\indexentry{inc/Graph.hpp@{inc/Graph.hpp}|hyperpage}{38}
+\indexentry{inc/Menu.hpp@{inc/Menu.hpp}|hyperpage}{47}
+\indexentry{Menu.hpp@{Menu.hpp}!printApproxMenu@{printApproxMenu}|hyperpage}{47}
+\indexentry{printApproxMenu@{printApproxMenu}!Menu.hpp@{Menu.hpp}|hyperpage}{47}
+\indexentry{Menu.hpp@{Menu.hpp}!printBtMenu@{printBtMenu}|hyperpage}{47}
+\indexentry{printBtMenu@{printBtMenu}!Menu.hpp@{Menu.hpp}|hyperpage}{47}
+\indexentry{Menu.hpp@{Menu.hpp}!printGreedyMenu@{printGreedyMenu}|hyperpage}{47}
+\indexentry{printGreedyMenu@{printGreedyMenu}!Menu.hpp@{Menu.hpp}|hyperpage}{47}
+\indexentry{Menu.hpp@{Menu.hpp}!printIncompleteMenu@{printIncompleteMenu}|hyperpage}{47}
+\indexentry{printIncompleteMenu@{printIncompleteMenu}!Menu.hpp@{Menu.hpp}|hyperpage}{47}
+\indexentry{inc/Menu.hpp@{inc/Menu.hpp}|hyperpage}{48}
+\indexentry{inc/MutablePriority.hpp@{inc/MutablePriority.hpp}|hyperpage}{48}
+\indexentry{MutablePriority.hpp@{MutablePriority.hpp}!leftChild@{leftChild}|hyperpage}{48}
+\indexentry{leftChild@{leftChild}!MutablePriority.hpp@{MutablePriority.hpp}|hyperpage}{48}
+\indexentry{MutablePriority.hpp@{MutablePriority.hpp}!parent@{parent}|hyperpage}{48}
+\indexentry{parent@{parent}!MutablePriority.hpp@{MutablePriority.hpp}|hyperpage}{48}
+\indexentry{inc/MutablePriority.hpp@{inc/MutablePriority.hpp}|hyperpage}{49}
+\indexentry{inc/Node.hpp@{inc/Node.hpp}|hyperpage}{50}
+\indexentry{inc/Node.hpp@{inc/Node.hpp}|hyperpage}{50}
+\indexentry{inc/TSP.hpp@{inc/TSP.hpp}|hyperpage}{51}
+\indexentry{inc/TSP.hpp@{inc/TSP.hpp}|hyperpage}{51}
+\indexentry{inc/Utils.hpp@{inc/Utils.hpp}|hyperpage}{52}
+\indexentry{Utils.hpp@{Utils.hpp}!createAdjacencyMatrix@{createAdjacencyMatrix}|hyperpage}{52}
+\indexentry{createAdjacencyMatrix@{createAdjacencyMatrix}!Utils.hpp@{Utils.hpp}|hyperpage}{52}
+\indexentry{Utils.hpp@{Utils.hpp}!haversineDistance@{haversineDistance}|hyperpage}{53}
+\indexentry{haversineDistance@{haversineDistance}!Utils.hpp@{Utils.hpp}|hyperpage}{53}
+\indexentry{Utils.hpp@{Utils.hpp}!prim@{prim}|hyperpage}{53}
+\indexentry{prim@{prim}!Utils.hpp@{Utils.hpp}|hyperpage}{53}
+\indexentry{Utils.hpp@{Utils.hpp}!tspRec@{tspRec}|hyperpage}{54}
+\indexentry{tspRec@{tspRec}!Utils.hpp@{Utils.hpp}|hyperpage}{54}
+\indexentry{inc/Utils.hpp@{inc/Utils.hpp}|hyperpage}{56}
+\indexentry{README.md@{README.md}|hyperpage}{56}
+\indexentry{src/main.cpp@{src/main.cpp}|hyperpage}{56}
+\indexentry{main.cpp@{main.cpp}!main@{main}|hyperpage}{56}
+\indexentry{main@{main}!main.cpp@{main.cpp}|hyperpage}{56}
+\indexentry{src/Menu.cpp@{src/Menu.cpp}|hyperpage}{56}
+\indexentry{Menu.cpp@{Menu.cpp}!clearScreen@{clearScreen}|hyperpage}{57}
+\indexentry{clearScreen@{clearScreen}!Menu.cpp@{Menu.cpp}|hyperpage}{57}
+\indexentry{Menu.cpp@{Menu.cpp}!printApproxMenu@{printApproxMenu}|hyperpage}{57}
+\indexentry{printApproxMenu@{printApproxMenu}!Menu.cpp@{Menu.cpp}|hyperpage}{57}
+\indexentry{Menu.cpp@{Menu.cpp}!printBtMenu@{printBtMenu}|hyperpage}{57}
+\indexentry{printBtMenu@{printBtMenu}!Menu.cpp@{Menu.cpp}|hyperpage}{57}
+\indexentry{Menu.cpp@{Menu.cpp}!printGreedyMenu@{printGreedyMenu}|hyperpage}{57}
+\indexentry{printGreedyMenu@{printGreedyMenu}!Menu.cpp@{Menu.cpp}|hyperpage}{57}
+\indexentry{Menu.cpp@{Menu.cpp}!printIncompleteMenu@{printIncompleteMenu}|hyperpage}{57}
+\indexentry{printIncompleteMenu@{printIncompleteMenu}!Menu.cpp@{Menu.cpp}|hyperpage}{57}
+\indexentry{src/Node.cpp@{src/Node.cpp}|hyperpage}{57}
+\indexentry{src/TSP.cpp@{src/TSP.cpp}|hyperpage}{57}
+\indexentry{src/Utils.cpp@{src/Utils.cpp}|hyperpage}{57}
+\indexentry{Utils.cpp@{Utils.cpp}!createAdjacencyMatrix@{createAdjacencyMatrix}|hyperpage}{58}
+\indexentry{createAdjacencyMatrix@{createAdjacencyMatrix}!Utils.cpp@{Utils.cpp}|hyperpage}{58}
+\indexentry{Utils.cpp@{Utils.cpp}!haversineDistance@{haversineDistance}|hyperpage}{58}
+\indexentry{haversineDistance@{haversineDistance}!Utils.cpp@{Utils.cpp}|hyperpage}{58}
+\indexentry{Utils.cpp@{Utils.cpp}!prim@{prim}|hyperpage}{59}
+\indexentry{prim@{prim}!Utils.cpp@{Utils.cpp}|hyperpage}{59}
+\indexentry{Utils.cpp@{Utils.cpp}!tspRec@{tspRec}|hyperpage}{60}
+\indexentry{tspRec@{tspRec}!Utils.cpp@{Utils.cpp}|hyperpage}{60}

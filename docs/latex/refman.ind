@@ -1,0 +1,533 @@
+\begin{theindex}
+
+  \item {\texorpdfstring{$\sim$}{\string~}TSP}
+    \subitem {TSP}, \hyperpage{25}
+
+  \indexspace
+
+  \item {addBidirectionalEdge}
+    \subitem {Graph$<$ T $>$}, \hyperpage{10}
+  \item {addEdge}
+    \subitem {Graph$<$ T $>$}, \hyperpage{10}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{31}
+  \item {addVertex}
+    \subitem {Graph$<$ T $>$}, \hyperpage{11}
+  \item {adj}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+  \item {approxReal1}
+    \subitem {Menu}, \hyperpage{15}
+  \item {approxReal2}
+    \subitem {Menu}, \hyperpage{15}
+  \item {approxReal3}
+    \subitem {Menu}, \hyperpage{15}
+  \item {approxStadiums}
+    \subitem {Menu}, \hyperpage{15}
+  \item {approxTourism}
+    \subitem {Menu}, \hyperpage{15}
+
+  \indexspace
+
+  \item {backtracking}
+    \subitem {TSP}, \hyperpage{26}
+  \item {backtrackingToy}
+    \subitem {Menu}, \hyperpage{14}
+  \item {bfs}
+    \subitem {Graph$<$ T $>$}, \hyperpage{11}
+  \item {btShipping}
+    \subitem {Menu}, \hyperpage{15}
+  \item {btStadiums}
+    \subitem {Menu}, \hyperpage{15}
+  \item {btTourism}
+    \subitem {Menu}, \hyperpage{15}
+
+  \indexspace
+
+  \item {clearScreen}
+    \subitem {Menu.cpp}, \hyperpage{57}
+  \item {createAdjacencyMatrix}
+    \subitem {Utils.cpp}, \hyperpage{58}
+    \subitem {Utils.hpp}, \hyperpage{52}
+  \item {currentFlow}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+
+  \indexspace
+
+  \item {decreaseKey}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{18}
+  \item {deleteEdge}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{31}
+  \item {dest}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+  \item {dfs}
+    \subitem {Graph$<$ T $>$}, \hyperpage{11}
+  \item {dfsIsDAG}
+    \subitem {Graph$<$ T $>$}, \hyperpage{11}
+  \item {dfsVisit}
+    \subitem {Graph$<$ T $>$}, \hyperpage{11}
+  \item {dist}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+  \item {distance}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+
+  \indexspace
+
+  \item {Edge}
+    \subitem {Edge$<$ T $>$}, \hyperpage{7}
+  \item {Edge$<$ T $>$}, \hyperpage{7}
+    \subitem {dest}, \hyperpage{9}
+    \subitem {distance}, \hyperpage{9}
+    \subitem {Edge}, \hyperpage{7}
+    \subitem {flow}, \hyperpage{9}
+    \subitem {getDest}, \hyperpage{8}
+    \subitem {getDistance}, \hyperpage{8}
+    \subitem {getFlow}, \hyperpage{8}
+    \subitem {getOrig}, \hyperpage{8}
+    \subitem {getReverse}, \hyperpage{8}
+    \subitem {isSelected}, \hyperpage{8}
+    \subitem {operator$<$}, \hyperpage{8}
+    \subitem {orig}, \hyperpage{9}
+    \subitem {reverse}, \hyperpage{9}
+    \subitem {selected}, \hyperpage{9}
+    \subitem {setDistance}, \hyperpage{8}
+    \subitem {setFlow}, \hyperpage{8}
+    \subitem {setReverse}, \hyperpage{9}
+    \subitem {setSelected}, \hyperpage{9}
+  \item {empty}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{18}
+  \item {extractMin}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{18}
+
+  \indexspace
+
+  \item {findVertex}
+    \subitem {Graph$<$ T $>$}, \hyperpage{11}
+  \item {findVertexIdx}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+  \item {flow}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+
+  \indexspace
+
+  \item {getAdj}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{31}
+  \item {getCurrentFlow}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{31}
+  \item {getDest}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {getDist}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {getDistance}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {getFlow}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {getId}
+    \subitem {Node}, \hyperpage{21}
+  \item {getIncoming}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {getIndegree}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {getInfo}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {getLabel}
+    \subitem {Node}, \hyperpage{21}
+  \item {getLatitude}
+    \subitem {Node}, \hyperpage{22}
+  \item {getLongitude}
+    \subitem {Node}, \hyperpage{22}
+  \item {getNetworkGraph}
+    \subitem {TSP}, \hyperpage{26}
+  \item {getNumVertex}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+  \item {getOrig}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {getPath}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {getReverse}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {getUsedDelivery}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {getVertexSet}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+  \item {goBackMainMenu}
+    \subitem {Menu}, \hyperpage{14}
+  \item {Graph$<$ T $>$}, \hyperpage{10}
+    \subitem {addBidirectionalEdge}, \hyperpage{10}
+    \subitem {addEdge}, \hyperpage{10}
+    \subitem {addVertex}, \hyperpage{11}
+    \subitem {bfs}, \hyperpage{11}
+    \subitem {dfs}, \hyperpage{11}
+    \subitem {dfsIsDAG}, \hyperpage{11}
+    \subitem {dfsVisit}, \hyperpage{11}
+    \subitem {findVertex}, \hyperpage{11}
+    \subitem {findVertexIdx}, \hyperpage{12}
+    \subitem {getNumVertex}, \hyperpage{12}
+    \subitem {getVertexSet}, \hyperpage{12}
+    \subitem {isDAG}, \hyperpage{12}
+    \subitem {removeEdge}, \hyperpage{12}
+    \subitem {removeVertex}, \hyperpage{12}
+    \subitem {topsort}, \hyperpage{12}
+    \subitem {vertexMap}, \hyperpage{13}
+  \item {Graph.hpp}
+    \subitem {INF}, \hyperpage{37}
+  \item {greedyReal1}
+    \subitem {Menu}, \hyperpage{15}
+  \item {greedyReal2}
+    \subitem {Menu}, \hyperpage{16}
+  \item {greedyReal3}
+    \subitem {Menu}, \hyperpage{16}
+  \item {greedyRealWorld}
+    \subitem {Menu}, \hyperpage{14}
+  \item {greedyStadiums}
+    \subitem {Menu}, \hyperpage{16}
+  \item {greedyTourism}
+    \subitem {Menu}, \hyperpage{16}
+  \item {greedyToy}
+    \subitem {Menu}, \hyperpage{14}
+
+  \indexspace
+
+  \item {H}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{19}
+  \item {haversineDistance}
+    \subitem {Utils.cpp}, \hyperpage{58}
+    \subitem {Utils.hpp}, \hyperpage{53}
+  \item {heapifyDown}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{18}
+  \item {heapifyUp}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{18}
+
+  \indexspace
+
+  \item {id}
+    \subitem {Node}, \hyperpage{23}
+  \item {inc/Graph.hpp}, \hyperpage{37, 38}
+  \item {inc/Menu.hpp}, \hyperpage{47, 48}
+  \item {inc/MutablePriority.hpp}, \hyperpage{48, 49}
+  \item {inc/Node.hpp}, \hyperpage{50}
+  \item {inc/TSP.hpp}, \hyperpage{51}
+  \item {inc/Utils.hpp}, \hyperpage{52}, \hyperpage{56}
+  \item {incoming}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+  \item {incompleteReal1}
+    \subitem {Menu}, \hyperpage{16}
+  \item {incompleteReal2}
+    \subitem {Menu}, \hyperpage{16}
+  \item {incompleteReal3}
+    \subitem {Menu}, \hyperpage{16}
+  \item {incompleteRealWorld}
+    \subitem {Menu}, \hyperpage{14}
+  \item {incompleteShipping}
+    \subitem {Menu}, \hyperpage{16}
+  \item {incompleteStadiums}
+    \subitem {Menu}, \hyperpage{16}
+  \item {incompleteTourism}
+    \subitem {Menu}, \hyperpage{16}
+  \item {incompleteToy}
+    \subitem {Menu}, \hyperpage{14}
+  \item {indegree}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+  \item {INF}
+    \subitem {Graph.hpp}, \hyperpage{37}
+  \item {info}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+  \item {insert}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{19}
+  \item {isDAG}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+  \item {isProcessing}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {isSelected}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {isVisited}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+
+  \indexspace
+
+  \item {label}
+    \subitem {Node}, \hyperpage{23}
+  \item {latitude}
+    \subitem {Node}, \hyperpage{23}
+  \item {leftChild}
+    \subitem {MutablePriority.hpp}, \hyperpage{48}
+  \item {longitude}
+    \subitem {Node}, \hyperpage{23}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{56}
+  \item {main.cpp}
+    \subitem {main}, \hyperpage{56}
+  \item {mainMenu}
+    \subitem {Menu}, \hyperpage{14}
+  \item {Menu}, \hyperpage{13}
+    \subitem {approxReal1}, \hyperpage{15}
+    \subitem {approxReal2}, \hyperpage{15}
+    \subitem {approxReal3}, \hyperpage{15}
+    \subitem {approxStadiums}, \hyperpage{15}
+    \subitem {approxTourism}, \hyperpage{15}
+    \subitem {backtrackingToy}, \hyperpage{14}
+    \subitem {btShipping}, \hyperpage{15}
+    \subitem {btStadiums}, \hyperpage{15}
+    \subitem {btTourism}, \hyperpage{15}
+    \subitem {goBackMainMenu}, \hyperpage{14}
+    \subitem {greedyReal1}, \hyperpage{15}
+    \subitem {greedyReal2}, \hyperpage{16}
+    \subitem {greedyReal3}, \hyperpage{16}
+    \subitem {greedyRealWorld}, \hyperpage{14}
+    \subitem {greedyStadiums}, \hyperpage{16}
+    \subitem {greedyTourism}, \hyperpage{16}
+    \subitem {greedyToy}, \hyperpage{14}
+    \subitem {incompleteReal1}, \hyperpage{16}
+    \subitem {incompleteReal2}, \hyperpage{16}
+    \subitem {incompleteReal3}, \hyperpage{16}
+    \subitem {incompleteRealWorld}, \hyperpage{14}
+    \subitem {incompleteShipping}, \hyperpage{16}
+    \subitem {incompleteStadiums}, \hyperpage{16}
+    \subitem {incompleteTourism}, \hyperpage{16}
+    \subitem {incompleteToy}, \hyperpage{14}
+    \subitem {mainMenu}, \hyperpage{14}
+    \subitem {Menu}, \hyperpage{14}
+    \subitem {runnedApproxRealWorldFlag}, \hyperpage{17}
+    \subitem {runnedApproxToyFlag}, \hyperpage{17}
+    \subitem {runnedBacktrackingToyFlag}, \hyperpage{17}
+    \subitem {triangularApproximationRealWorld}, \hyperpage{14}
+    \subitem {triangularApproximationToy}, \hyperpage{14}
+    \subitem {tspNetwork}, \hyperpage{17}
+    \subitem {upperCase}, \hyperpage{15}
+  \item {Menu.cpp}
+    \subitem {clearScreen}, \hyperpage{57}
+    \subitem {printApproxMenu}, \hyperpage{57}
+    \subitem {printBtMenu}, \hyperpage{57}
+    \subitem {printGreedyMenu}, \hyperpage{57}
+    \subitem {printIncompleteMenu}, \hyperpage{57}
+  \item {Menu.hpp}
+    \subitem {printApproxMenu}, \hyperpage{47}
+    \subitem {printBtMenu}, \hyperpage{47}
+    \subitem {printGreedyMenu}, \hyperpage{47}
+    \subitem {printIncompleteMenu}, \hyperpage{47}
+  \item {MutablePriority.hpp}
+    \subitem {leftChild}, \hyperpage{48}
+    \subitem {parent}, \hyperpage{48}
+  \item {MutablePriorityQueue}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{18}
+  \item {MutablePriorityQueue$<$ T $>$}, \hyperpage{17}
+    \subitem {decreaseKey}, \hyperpage{18}
+    \subitem {empty}, \hyperpage{18}
+    \subitem {extractMin}, \hyperpage{18}
+    \subitem {H}, \hyperpage{19}
+    \subitem {heapifyDown}, \hyperpage{18}
+    \subitem {heapifyUp}, \hyperpage{18}
+    \subitem {insert}, \hyperpage{19}
+    \subitem {MutablePriorityQueue}, \hyperpage{18}
+    \subitem {set}, \hyperpage{19}
+  \item {MutablePriorityQueue$<$ Vertex $>$}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+
+  \indexspace
+
+  \item {network}
+    \subitem {TSP}, \hyperpage{30}
+  \item {Node}, \hyperpage{19}
+    \subitem {getId}, \hyperpage{21}
+    \subitem {getLabel}, \hyperpage{21}
+    \subitem {getLatitude}, \hyperpage{22}
+    \subitem {getLongitude}, \hyperpage{22}
+    \subitem {id}, \hyperpage{23}
+    \subitem {label}, \hyperpage{23}
+    \subitem {latitude}, \hyperpage{23}
+    \subitem {longitude}, \hyperpage{23}
+    \subitem {Node}, \hyperpage{20, 21}
+    \subitem {operator$<$}, \hyperpage{22}
+    \subitem {operator==}, \hyperpage{22}
+
+  \indexspace
+
+  \item {operator$<$}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+    \subitem {Node}, \hyperpage{22}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{32}
+  \item {operator==}
+    \subitem {Node}, \hyperpage{22}
+  \item {orig}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+
+  \indexspace
+
+  \item {parent}
+    \subitem {MutablePriority.hpp}, \hyperpage{48}
+  \item {path}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+  \item {prim}
+    \subitem {Utils.cpp}, \hyperpage{59}
+    \subitem {Utils.hpp}, \hyperpage{53}
+  \item {printApproxMenu}
+    \subitem {Menu.cpp}, \hyperpage{57}
+    \subitem {Menu.hpp}, \hyperpage{47}
+  \item {printBtMenu}
+    \subitem {Menu.cpp}, \hyperpage{57}
+    \subitem {Menu.hpp}, \hyperpage{47}
+  \item {printGreedyMenu}
+    \subitem {Menu.cpp}, \hyperpage{57}
+    \subitem {Menu.hpp}, \hyperpage{47}
+  \item {printIncompleteMenu}
+    \subitem {Menu.cpp}, \hyperpage{57}
+    \subitem {Menu.hpp}, \hyperpage{47}
+  \item {processing}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+
+  \indexspace
+
+  \item {queueIndex}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+
+  \indexspace
+
+  \item {README.md}, \hyperpage{56}
+  \item {removeEdge}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {removeOutgoingEdges}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {removeVertex}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+  \item {reverse}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+  \item {Routing Tool for Ocean Shipping and Urban Deliveries}, 
+		\hyperpage{1}
+  \item {runnedApproxRealWorldFlag}
+    \subitem {Menu}, \hyperpage{17}
+  \item {runnedApproxToyFlag}
+    \subitem {Menu}, \hyperpage{17}
+  \item {runnedBacktrackingToyFlag}
+    \subitem {Menu}, \hyperpage{17}
+
+  \indexspace
+
+  \item {selected}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+  \item {set}
+    \subitem {MutablePriorityQueue$<$ T $>$}, \hyperpage{19}
+  \item {setCurrentFlow}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {setDist}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {setDistance}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {setFlow}
+    \subitem {Edge$<$ T $>$}, \hyperpage{8}
+  \item {setIndegree}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {setInfo}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {setPath}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {setProcesssing}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{33}
+  \item {setReverse}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+  \item {setSelected}
+    \subitem {Edge$<$ T $>$}, \hyperpage{9}
+  \item {setUsedDelivery}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+  \item {setVisited}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{34}
+  \item {src/main.cpp}, \hyperpage{56}
+  \item {src/Menu.cpp}, \hyperpage{56}
+  \item {src/Node.cpp}, \hyperpage{57}
+  \item {src/TSP.cpp}, \hyperpage{57}
+  \item {src/Utils.cpp}, \hyperpage{57}
+
+  \indexspace
+
+  \item {t\_Approximation}
+    \subitem {TSP}, \hyperpage{27}
+  \item {topsort}
+    \subitem {Graph$<$ T $>$}, \hyperpage{12}
+  \item {triangularApproximationRealWorld}
+    \subitem {Menu}, \hyperpage{14}
+  \item {triangularApproximationToy}
+    \subitem {Menu}, \hyperpage{14}
+  \item {TSP}, \hyperpage{23}
+    \subitem {\texorpdfstring{$\sim$}{\string~}TSP}, \hyperpage{25}
+    \subitem {backtracking}, \hyperpage{26}
+    \subitem {getNetworkGraph}, \hyperpage{26}
+    \subitem {network}, \hyperpage{30}
+    \subitem {t\_Approximation}, \hyperpage{27}
+    \subitem {TSP}, \hyperpage{24, 25}
+    \subitem {tsp\_greedy}, \hyperpage{27}
+    \subitem {tsp\_incomplete}, \hyperpage{28}
+  \item {tsp\_greedy}
+    \subitem {TSP}, \hyperpage{27}
+  \item {tsp\_incomplete}
+    \subitem {TSP}, \hyperpage{28}
+  \item {tspNetwork}
+    \subitem {Menu}, \hyperpage{17}
+  \item {tspRec}
+    \subitem {Utils.cpp}, \hyperpage{60}
+    \subitem {Utils.hpp}, \hyperpage{54}
+
+  \indexspace
+
+  \item {upperCase}
+    \subitem {Menu}, \hyperpage{15}
+  \item {usedDelivery}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+  \item {Utils.cpp}
+    \subitem {createAdjacencyMatrix}, \hyperpage{58}
+    \subitem {haversineDistance}, \hyperpage{58}
+    \subitem {prim}, \hyperpage{59}
+    \subitem {tspRec}, \hyperpage{60}
+  \item {Utils.hpp}
+    \subitem {createAdjacencyMatrix}, \hyperpage{52}
+    \subitem {haversineDistance}, \hyperpage{53}
+    \subitem {prim}, \hyperpage{53}
+    \subitem {tspRec}, \hyperpage{54}
+
+  \indexspace
+
+  \item {Vertex}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{31}
+  \item {Vertex$<$ T $>$}, \hyperpage{30}
+    \subitem {addEdge}, \hyperpage{31}
+    \subitem {adj}, \hyperpage{34}
+    \subitem {currentFlow}, \hyperpage{34}
+    \subitem {deleteEdge}, \hyperpage{31}
+    \subitem {dist}, \hyperpage{34}
+    \subitem {getAdj}, \hyperpage{31}
+    \subitem {getCurrentFlow}, \hyperpage{31}
+    \subitem {getDist}, \hyperpage{32}
+    \subitem {getIncoming}, \hyperpage{32}
+    \subitem {getIndegree}, \hyperpage{32}
+    \subitem {getInfo}, \hyperpage{32}
+    \subitem {getPath}, \hyperpage{32}
+    \subitem {getUsedDelivery}, \hyperpage{32}
+    \subitem {incoming}, \hyperpage{34}
+    \subitem {indegree}, \hyperpage{35}
+    \subitem {info}, \hyperpage{35}
+    \subitem {isProcessing}, \hyperpage{32}
+    \subitem {isVisited}, \hyperpage{32}
+    \subitem {MutablePriorityQueue$<$ Vertex $>$}, \hyperpage{34}
+    \subitem {operator$<$}, \hyperpage{32}
+    \subitem {path}, \hyperpage{35}
+    \subitem {processing}, \hyperpage{35}
+    \subitem {queueIndex}, \hyperpage{35}
+    \subitem {removeEdge}, \hyperpage{33}
+    \subitem {removeOutgoingEdges}, \hyperpage{33}
+    \subitem {setCurrentFlow}, \hyperpage{33}
+    \subitem {setDist}, \hyperpage{33}
+    \subitem {setIndegree}, \hyperpage{33}
+    \subitem {setInfo}, \hyperpage{33}
+    \subitem {setPath}, \hyperpage{33}
+    \subitem {setProcesssing}, \hyperpage{33}
+    \subitem {setUsedDelivery}, \hyperpage{34}
+    \subitem {setVisited}, \hyperpage{34}
+    \subitem {usedDelivery}, \hyperpage{35}
+    \subitem {Vertex}, \hyperpage{31}
+    \subitem {visited}, \hyperpage{35}
+  \item {vertexMap}
+    \subitem {Graph$<$ T $>$}, \hyperpage{13}
+  \item {visited}
+    \subitem {Vertex$<$ T $>$}, \hyperpage{35}
+
+\end{theindex}

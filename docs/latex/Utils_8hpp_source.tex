@@ -1,0 +1,20 @@
+\doxysection{Utils.\+hpp}
+\hypertarget{Utils_8hpp_source}{}\label{Utils_8hpp_source}\index{inc/Utils.hpp@{inc/Utils.hpp}}
+\mbox{\hyperlink{Utils_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#include\ <math.h>}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <limits.h>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Node_8hpp}{Node.hpp}}"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Graph_8hpp}{Graph.hpp}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{MutablePriority_8hpp}{MutablePriority.hpp}}"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00029\ std::vector<std::vector<double>>\ \mbox{\hyperlink{Utils_8hpp_aeb0d2497b66205ff4701681409ab8764}{createAdjacencyMatrix}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classGraph}{Graph<Node>}}\ *g);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00057\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{Utils_8hpp_a845f4c1390914fa14830d93043bff8a9}{tspRec}}(std::vector<std::vector<double>>\ dists,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ n,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ curI,\ \textcolor{keywordtype}{double}\ curDist,\ std::vector<unsigned\ int>\ curPath,}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \&minDist,\ std::vector<unsigned\ int>\ \&path);}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00080\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{Utils_8hpp_ae8b1f9c1793fb1626fb141b9fdf126e2}{haversineDistance}}(\textcolor{keywordtype}{double}\ lat1,\ \textcolor{keywordtype}{double}\ lon1,\ \textcolor{keywordtype}{double}\ lat2,\ \textcolor{keywordtype}{double}\ lon2);}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00109\ \mbox{\hyperlink{classGraph}{Graph<Node>}}\ *\mbox{\hyperlink{Utils_8hpp_af6bbc14ada77b2687c78f486b4d6961d}{prim}}(\mbox{\hyperlink{classGraph}{Graph<Node>}}\ *g);}
+
+\end{DoxyCode}

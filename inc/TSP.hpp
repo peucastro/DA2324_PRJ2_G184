@@ -11,6 +11,10 @@
 #include <set>
 #include <stack>
 
+/**
+ * @class TSP
+ * @brief The set of functions developed in this project.
+*/
 class TSP
 {
 public:
@@ -145,7 +149,7 @@ public:
      * @param path A reference to a vector that will store the greedy approximated path. The path will start and end at node 0.
      * @return The total distance of the approximated TSP tour using the greedy heuristic.
      *
-     * @note The time complexity of this function is O(n^2), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node.
+     * @note The time complexity of this function is O(n^2 * log2(2)), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node.
      */
     double tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
@@ -176,7 +180,7 @@ public:
      * @param path A reference to a vector that will store the approximated path. The path will start and end at the source node.
      * @return The total distance of the approximated TSP tour. If no valid tour is found, it returns the distance of the incomplete tour.
      *
-     * @note The time complexity of this function is O(n^2), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node.
+     * @note The time complexity of this function is O(n^2 * log2(n)), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node.
      */
     double tsp_incomplete(Vertex<Node> *src, std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
