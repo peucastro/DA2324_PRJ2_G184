@@ -40,6 +40,7 @@ void Menu::mainMenu()
          << "[4] Check the greedy algorithmic approach to the TSP for the small graphs." << endl
          << "[5] Check the greedy algorithmic approach to the TSP for the real world graphs." << endl
          << "[6] Check the incomplete graphs approach to the TSP for the toy graphs." << endl
+         << "[7] Check the incomplete graphs approach to the TSP for the real world graphs." << endl
          << "[0] Exit" << endl
          << "=================================================================================================" << endl
          << "-> ";
@@ -86,6 +87,16 @@ void Menu::mainMenu()
         cin >> src;
         clearScreen();
         incompleteToy(src);
+        break;
+    }
+    case 7:
+    {
+        clearScreen();
+        cout << "Choose the origin node:" << endl;
+        unsigned int src;
+        cin >> src;
+        clearScreen();
+        incompleteRealWorld(src);
         break;
     }
     case 0:
@@ -331,6 +342,7 @@ void Menu::greedyRealWorld()
     goBackMainMenu();
 }
 void Menu::incompleteToy(unsigned int src){
+    TSP tspShipping("../data/Toy-Graphs/shipping.csv");
     TSP tspStadiums("../data/Toy-Graphs/stadiums.csv");
     TSP tspTourism("../data/Toy-Graphs/tourism.csv");
 
@@ -342,6 +354,7 @@ void Menu::incompleteToy(unsigned int src){
         goBackMainMenu();
     }
 
+
     cout << "=================================================================================================\n\n"
          << "Stadiums:\n\n";
     incompleteStadiums = printIncompleteMenu(tspStadiums, origin ,true);
@@ -349,6 +362,37 @@ void Menu::incompleteToy(unsigned int src){
          << "Tourism:\n\n";
     incompleteTourism = printIncompleteMenu(tspTourism, origin ,true);
     cout << "\n=================================================================================================\n";
+    cout << "=================================================================================================\n\n"
+         << "Shipping:\n\n";
+    incompleteShipping = printIncompleteMenu(tspShipping, origin ,true);
+    cout << "\n=================================================================================================\n";
+
+    goBackMainMenu();
+}
+void Menu::incompleteRealWorld(unsigned int src){
+    TSP tspRealWorld1("../data/Real-world-Graphs/graph1/nodes.csv", "../data/Real-world-Graphs/graph1/edges.csv");
+    TSP tspRealWorld2("../data/Real-world-Graphs/graph2/nodes.csv", "../data/Real-world-Graphs/graph2/edges.csv");
+    TSP tspRealWorld3("../data/Real-world-Graphs/graph3/nodes.csv", "../data/Real-world-Graphs/graph3/edges.csv");
+
+    Node source(src);
+    Vertex<Node>* origin = tspRealWorld1.getNetworkGraph()->findVertex(source);
+    if(origin == nullptr){
+        clearScreen();
+        cout << "Invalid node!" << endl;
+        goBackMainMenu();
+    }
+
+    cout << "=================================================================================================\n\n"
+         << "Real World 1:\n\n";
+    incompleteReal1 = printIncompleteMenu(tspRealWorld1, origin ,false);
+    cout << "=================================================================================================\n\n"
+         << "Real World 2:\n\n";
+    incompleteReal2= printIncompleteMenu(tspRealWorld2, origin ,false);
+    cout << "=================================================================================================\n\n"
+         << "Shipping:\n\n";
+    incompleteReal3 = printIncompleteMenu(tspRealWorld3, origin ,false);
+    cout << "\n=================================================================================================\n";
+
 
     goBackMainMenu();
 }
