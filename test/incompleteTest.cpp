@@ -8,7 +8,8 @@ using namespace std;
 void incomplete(TSP &tsp){
     vector<vector<double>> dists = createAdjacencyMatrix(tsp.getNetworkGraph());
     vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
-    double cost  = tsp.tsp_incomplete(dists, tsp.getNetworkGraph()->getNumVertex(), path);
+    Vertex<Node> *src = tsp.getNetworkGraph()->findVertex(Node(0));
+    double cost = tsp.tsp_incomplete(src, dists, tsp.getNetworkGraph()->getNumVertex(), path);
     cout << "COST = " << cost << '\n';
     for (int i=0; i< (path.size() - 1); i++)
         cout << path[i] << " -> ";
@@ -27,9 +28,9 @@ int main()
         incomplete(tspExtra25);
 
         //meu pc nn tankou
-        /*cout << "real world 1:\n";
-        TSP tspRealWorld1("../data/Real-world-Graphs/graph1/nodes.csv", "../data/Real-world-Graphs/graph1/edges.csv");
-        incomplete(tspRealWorld1);*/
+        cout << "real world 2:\n";
+        TSP tspRealWorld2("../data/Real-world-Graphs/graph2/nodes.csv", "../data/Real-world-Graphs/graph2/edges.csv");
+        incomplete(tspRealWorld2);
     }
     catch (const exception &e)
     {

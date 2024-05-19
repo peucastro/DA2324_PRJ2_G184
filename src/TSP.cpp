@@ -39,13 +39,9 @@ TSP::TSP(const string &graph_filename)
         Vertex<Node> *v1 = network->findVertex(Node(origin));
         Vertex<Node> *v2 = network->findVertex(Node(dest));
 
-        Edge<Node> edge_temp(v1, v2, dist);
-        Edge<Node> edge_temp_(v2, v1, dist);
-        edges.insert(edge_temp);
-        edges.insert(edge_temp_);
-        network->addEdge(Node(origin), Node(dest), dist);
-        network->addEdge(Node(dest), Node(origin), dist);
+        network->addBidirectionalEdge(Node(origin), Node(dest), dist);
     }
+
     graph_file.close();
 }
 
@@ -98,16 +94,7 @@ TSP::TSP(const string &nodes_filename, const string &edges_filename)
         dest = stoi(dest_str);
         dist = stod(dist_str);
 
-        network->addEdge(Node(origin), Node(dest), dist);
-        network->addEdge(Node(dest), Node(origin), dist);
-
-        Vertex<Node> *v1 = network->findVertex(Node(origin));
-        Vertex<Node> *v2 = network->findVertex(Node(dest));
-
-        Edge<Node> edge_temp(v1, v2, dist);
-        Edge<Node> edge_temp_(v2, v1, dist);
-        edges.insert(edge_temp);
-        edges.insert(edge_temp_);
+        network->addBidirectionalEdge(Node(origin), Node(dest), dist);
     }
 
     nodes_file.close();
@@ -229,15 +216,14 @@ double TSP::t_Approximation(std::vector<std::vector<double>> dists, unsigned int
 
     return minDist;
 }
+
 double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path)
 {
     double sum = 0;
-    std::map<int, int> visitedRouteList;
     std::vector<int> currPath;
     int i = 0;
 
-    visitedRouteList[0] = 1;
-
+    network->findVertex(Node(0))->setVisited(true);
     currPath.push_back(0);
 
     while (currPath.size() < n)
@@ -247,7 +233,7 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
 
         for (int k = 0; k < n; ++k)
         {
-            if (k != i && visitedRouteList[k] == 0 && dists[i][k] < min)
+            if (k != i && !network->findVertex(Node(k))->isVisited() && dists[i][k] < min)
             {
                 min = dists[i][k];
                 j = k;
@@ -258,7 +244,7 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
         {
             for (int k = 0; k < n; ++k)
             {
-                if (visitedRouteList[k] == 0 && dists[i][k] < min)
+                if (!network->findVertex(Node(k))->isVisited() && dists[i][k] < min)
                 {
                     min = dists[i][k];
                     j = k;
@@ -272,7 +258,7 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
             for (int k = 0; k < n; ++k)
             {
                 currDist = INF;
-                if (visitedRouteList[k] == 0)
+                if (!network->findVertex(Node(k))->isVisited())
                 {
                     Vertex<Node> *src = network->findVertex(Node(i));
                     Vertex<Node> *dest = network->findVertex(Node(k));
@@ -288,15 +274,9 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
             }
         }
 
-        if (min == INF)
-        {
-            throw runtime_error("NO SUITABLE TOUR FOUND!");
-            return -1;
-        }
-
         currPath.push_back(j);
         sum += min;
-        visitedRouteList[j] = 1;
+        network->findVertex(Node(j))->setVisited(true);
         i = j;
     }
 
@@ -320,94 +300,67 @@ double TSP::tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, s
     return sum;
 }
 
-bool TSP::recursive_visit(int start_node, int n, std::vector<std::vector<double>> edgeVisit, std::map<int, bool> visitedRouteList, std::vector<std::vector<double>> dists, Vertex<Node> *cur_node, stack <unsigned int>& rote){
+double TSP::tsp_incomplete(Vertex<Node> *src, vector<vector<double>> dists, unsigned int n, vector<unsigned int> &path)
+{
+    double sum = 0;
+    vector<unsigned int> currPath;
+    int i = 0;
 
-    int stack_size = rote.size();
+    src->setVisited(true);
+    currPath.push_back(src->getInfo().getId());
 
-    std::stack<unsigned int> copy = rote;
+    unsigned int aux = 0;
+    while (aux < n)
+    {
+        double j = -1;
+        double min = INF;
 
-    //caso base
-    if(stack_size == n){
-
-        //check if connects to zero
-        for(auto edge : cur_node->getAdj()) {
-            if (edge->getDest()->getInfo().getId() == start_node) {
-                rote.push(start_node);
-                return true;
+        for (int k = 0; k < n; ++k)
+        {
+            if (k != i && !network->findVertex(Node(k))->isVisited() && dists[i][k] < min)
+            {
+                min = dists[i][k];
+                j = k;
             }
         }
-    }
 
-    int node_id = cur_node->getInfo().getId();
-    visitedRouteList[node_id] = true;
-
-    int nearest_node = -1;
-    double nearest_distance = INF;
-
-    for(auto edge : cur_node->getAdj()) {
-        int neighbor_id = edge->getDest()->getInfo().getId();
-
-        //if the path is available
-        if (!visitedRouteList[neighbor_id]){
-            //and the neighbor is not yet visited
-            if(!edgeVisit[node_id][neighbor_id]) {
-
-                double distance = dists[node_id][neighbor_id];
-                if (distance < nearest_distance) {
-                    nearest_distance = distance;
-                    nearest_node = neighbor_id;
+        if (j == -1)
+        {
+            for (int k = 0; k < n; ++k)
+            {
+                if (!network->findVertex(Node(k))->isVisited() && dists[i][k] < min)
+                {
+                    min = dists[i][k];
+                    j = k;
                 }
             }
         }
-    }
 
-    if(nearest_node != -1) {
-        edgeVisit[node_id][nearest_node] = 1;
-        rote.push(nearest_node);
-        Vertex<Node> *near_node = network->findVertex(nearest_node);
-
-        if (recursive_visit(start_node ,n, edgeVisit, visitedRouteList, dists, near_node, rote)) {
-            return true;
-        } else {
-            rote.pop();
-            visitedRouteList[node_id] = false;
-            if(recursive_visit(start_node, n, edgeVisit, visitedRouteList, dists, cur_node, rote))
-                return true;
+        if (min < INF)
+        {
+            currPath.push_back(j);
+            sum += min;
+            network->findVertex(Node(j))->setVisited(true);
+            i = j;
         }
+
+        ++aux;
     }
 
-    return false;
-}
-
-double TSP::tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path){
-
-    double total_distance = 0;
-    std::vector<std::vector<double>> edgeVisit(n, vector<double>(n, 0));
-    std::map<int, bool> visitedRouteList;
-    std::stack <unsigned int> rote;
-
-    unsigned int start_node = 0;
-
-    unsigned int current_node = start_node;
-    rote.push(start_node);
-
-    Vertex<Node> *cur_node = network->findVertex(current_node);
-
-    if (!recursive_visit(start_node, n, edgeVisit, visitedRouteList, dists, cur_node, rote)){
-        cout << "No viable path is available";
-        return -1;
+    while (dists[i][src->getInfo().getId()] == INF)
+    {
+        currPath.pop_back();
+        --i;
     }
 
-    int counter = 0;
-    while(!rote.empty()){
-        path[counter] = rote.top();
-        counter++;
-        rote.pop();
+    currPath.push_back(src->getInfo().getId());
+    sum += dists[i][src->getInfo().getId()];
+
+    path.clear();
+    for (int vertex : currPath)
+    {
+        path.push_back(vertex);
     }
 
-    for(int i = 0; i < path.size(); ++i){
-        total_distance += dists[i][i+1];
-    }
-
-    return total_distance;
+    return sum;
 }

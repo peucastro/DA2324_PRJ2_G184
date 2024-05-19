@@ -118,13 +118,41 @@ public:
      *       This is due to the combination of Prim's algorithm and the DFS traversal.
      */
     double t_Approximation(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
+
+    /**
+     * @brief Implements a greedy heuristic algorithm for the Traveling Salesman Problem (TSP).
+     *
+     * This function uses a greedy approach to solve the TSP, starting and ending the tour at the node with the zero-identifier label.
+     * The emphasis is on efficiency, making it feasible even for large graphs. The algorithm repeatedly selects the nearest unvisited
+     * node until all nodes are visited, forming a tour.
+     *
+     * Steps:
+     * 1. Initialize the total distance sum to 0.
+     * 2. Mark the starting node (node 0) as visited and add it to the current path.
+     * 3. While the current path does not include all nodes:
+     *    - Find the nearest unvisited node from the current node.
+     *    - If a direct edge exists, use its distance. Otherwise, compute the Haversine distance.
+     *    - Update the total distance sum.
+     *    - Mark the nearest unvisited node as visited and add it to the current path.
+     *    - Move to the nearest unvisited node.
+     * 4. After all nodes are visited, return to the starting node (node 0).
+     * 5. Update the total distance sum with the distance from the last visited node back to node 0.
+     * 6. Clear the input path and populate it with the nodes in the order they were visited.
+     * 7. Return the total distance of the tour.
+     *
+     * @param dists A 2D vector containing the distances between nodes. `dists[i][j]` represents the distance from node `i` to node `j`.
+     * @param n The total number of nodes in the graph.
+     * @param path A reference to a vector that will store the greedy approximated path. The path will start and end at node 0.
+     * @return The total distance of the approximated TSP tour using the greedy heuristic.
+     *
+     * @note The time complexity of this function is O(n^2), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node.
+     */
     double tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
-    double tsp_incomplete(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
-    bool recursive_visit(int start_node, int n, std::vector<std::vector<double>> edgeVisit, std::map<int, bool> visitedRouteList, std::vector<std::vector<double>> dists, Vertex<Node> *cur_node, std::stack<unsigned int> &rote);
+
+    double tsp_incomplete(Vertex<Node> *src, std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
 private:
-    Graph<Node> *network;
-    std::set<Edge<Node>> edges;
+    Graph<Node> *network; //**< The network Graph */
 };
 
 #endif // TSP_HPP
