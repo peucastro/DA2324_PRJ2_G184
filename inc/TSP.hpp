@@ -149,6 +149,35 @@ public:
      */
     double tsp_greedy(std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
+    /**
+     * @brief Approximates the solution to the Traveling Salesman Problem (TSP) for graphs that are not fully connected.
+     *
+     * This function implements a heuristic approach to solve the TSP even in graphs that are not guaranteed to be fully connected.
+     * The algorithm ensures that it provides a solution starting from a given source node by ignoring the nodes that
+     * prevent the tour from returning to the origin Node.
+     *
+     * Steps:
+     * 1. Initialize the total distance sum to 0 and set the starting node (source) as visited.
+     * 2. Add the starting node to the current path.
+     * 3. While not all nodes have been visited:
+     *    - Find the nearest unvisited node from the current node.
+     *    - If no direct edge exists, compute the Haversine distance.
+     *    - Update the total distance sum.
+     *    - Mark the nearest unvisited node as visited and add it to the current path.
+     *    - Move to the nearest unvisited node.
+     * 4. If the last visited node cannot directly return to the starting node, backtrack until a node that can is found.
+     * 5. Update the total distance sum with the distance from the last visited node back to the starting node.
+     * 6. Clear the input path and populate it with the nodes in the order they were visited.
+     * 7. Return the total distance of the approximated TSP tour.
+     *
+     * @param src A pointer to the starting Vertex<Node>.
+     * @param dists A 2D vector containing the distances between nodes. `dists[i][j]` represents the distance from node `i` to node `j`.
+     * @param n The total number of nodes in the graph.
+     * @param path A reference to a vector that will store the approximated path. The path will start and end at the source node.
+     * @return The total distance of the approximated TSP tour. If no valid tour is found, it returns the distance of the incomplete tour.
+     *
+     * @note The time complexity of this function is O(n^2), where n is the number of nodes. This arises because for each node, the algorithm checks all other nodes to find the nearest unvisited node.
+     */
     double tsp_incomplete(Vertex<Node> *src, std::vector<std::vector<double>> dists, unsigned int n, std::vector<unsigned int> &path);
 
 private:
