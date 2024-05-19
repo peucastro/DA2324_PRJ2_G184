@@ -85,7 +85,7 @@ void Menu::mainMenu()
         unsigned int src;
         cin >> src;
         clearScreen();
-        incompleteToy(option);
+        incompleteToy(src);
         break;
     }
     case 0:
