@@ -37,8 +37,9 @@ void Menu::mainMenu()
          << "[1] Check the backtracking algorithmic approach to the TSP for the small graphs." << endl
          << "[2] Check the triangular approximation algorithmic approach to the TSP for the small graphs." << endl
          << "[3] Check the triangular approximation algorithmic approach to the TSP for the real world graphs." << endl
-         << "[4] Check the greeedy algorithmic approach to the TSP for the small graphs." << endl
-         << "[5] Check the greeedy algorithmic approach to the TSP for the real world graphs." << endl
+         << "[4] Check the greedy algorithmic approach to the TSP for the small graphs." << endl
+         << "[5] Check the greedy algorithmic approach to the TSP for the real world graphs." << endl
+         << "[6] Check the incomplete graphs approach to the TSP for the toy graphs." << endl
          << "[0] Exit" << endl
          << "=================================================================================================" << endl
          << "-> ";
@@ -75,6 +76,16 @@ void Menu::mainMenu()
     {
         clearScreen();
         greedyRealWorld();
+        break;
+    }
+    case 6:
+    {
+        clearScreen();
+        cout << "Choose the origin node:" << endl;
+        unsigned int src;
+        cin >> src;
+        clearScreen();
+        incompleteToy(option);
         break;
     }
     case 0:
@@ -318,4 +329,45 @@ void Menu::greedyRealWorld()
     cout << "\n=================================================================================================\n";
 
     goBackMainMenu();
+}
+void Menu::incompleteToy(unsigned int src){
+    TSP tspStadiums("../data/Toy-Graphs/stadiums.csv");
+    TSP tspTourism("../data/Toy-Graphs/tourism.csv");
+
+    Node source(src);
+    Vertex<Node>* origin = tspStadiums.getNetworkGraph()->findVertex(source);
+    if(origin == nullptr){
+        clearScreen();
+        cout << "Invalid node!" << endl;
+        goBackMainMenu();
+    }
+
+    cout << "=================================================================================================\n\n"
+         << "Stadiums:\n\n";
+    incompleteStadiums = printIncompleteMenu(tspStadiums, origin ,true);
+    cout << "=================================================================================================\n\n"
+         << "Tourism:\n\n";
+    incompleteTourism = printIncompleteMenu(tspTourism, origin ,true);
+    cout << "\n=================================================================================================\n";
+
+    goBackMainMenu();
+}
+std::pair<double, std::chrono::microseconds> printIncompleteMenu(TSP &tsp, Vertex<Node>* src, bool showPath){
+
+    vector<vector<double>> dists = createAdjacencyMatrix(tsp.getNetworkGraph());
+    vector<unsigned int> path(tsp.getNetworkGraph()->getNumVertex());
+    auto t1 = chrono::high_resolution_clock::now();
+    double cost = tsp.tsp_incomplete(src,dists, tsp.getNetworkGraph()->getNumVertex(), path);
+    auto t2 = chrono::high_resolution_clock::now();
+    auto duration = chrono::duration_cast<chrono::microseconds>(t2 - t1);
+    cout << "COST = " << cost << '\n';
+    if(showPath)
+    {cout << "Tour: ";
+    for (unsigned int i : path)
+        cout << i << " -> ";
+        cout << path[0] << '\n';}
+    cout << "Plot time = " << duration.count() << " µs\n\n";
+
+    return make_pair(cost, duration);
+
 }
